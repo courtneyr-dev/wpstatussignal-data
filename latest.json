@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T12:24:45.607Z",
+  "generatedAt": "2026-11-28T15:20:35.890Z",
   "items": [
     {
       "id": "make:core:127286",
@@ -2007,6 +2007,20 @@
       "confidence": 1
     },
     {
+      "id": "make:polyglots:76736",
+      "source": "make",
+      "teams": [
+        "polyglots"
+      ],
+      "type": "post",
+      "title": "Hello Polyglots, I am the…",
+      "url": "https://make.wordpress.org/polyglots/2026/11/28/hello-polyglots-i-am-the-660/",
+      "time": "2026-11-28T12:33:46Z",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "make:polyglots:76727",
       "source": "make",
       "teams": [
@@ -2408,20 +2422,6 @@
       "title": "PTE Request for Facilo Botón…",
       "url": "https://make.wordpress.org/polyglots/2026/11/27/pte-request-for-facilo-boton/",
       "time": "2026-11-27T10:21:29Z",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "make:polyglots:76612",
-      "source": "make",
-      "teams": [
-        "polyglots"
-      ],
-      "type": "post",
-      "title": "PTE Request for TPVStream for WooCommerce",
-      "url": "https://make.wordpress.org/polyglots/2026/11/27/pte-request-for-tpvstream-for-woocommerce/",
-      "time": "2026-11-27T10:21:20Z",
       "ask": "none",
       "personas": [],
       "confidence": 1
@@ -11210,6 +11210,221 @@
       "ask": "none",
       "personas": [],
       "confidence": 1,
+      "time": "2026-11-28T14:51:57.000Z",
+      "id": "trac:core:ticket:66707",
+      "type": "ticket",
+      "title": "#66707 Add live AI provider tests for the core abilities",
+      "status": "closed",
+      "url": "https://core.trac.wordpress.org/ticket/66707#comment:4"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
+      "time": "2026-11-28T14:51:56.000Z",
+      "id": "trac:core:changeset:65819",
+      "type": "commit",
+      "title": "[65819] Tests: Add opt-in checks for core abilities with live AI providers.  ...",
+      "url": "https://core.trac.wordpress.org/changeset/65819"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
+      "time": "2026-11-28T14:50:53.000Z",
+      "id": "trac:core:ticket:64003",
+      "type": "ticket",
+      "title": "#64003 Generate a list of changed files when a new version is tagged",
+      "status": "closed",
+      "url": "https://core.trac.wordpress.org/ticket/64003#comment:9"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
+      "time": "2026-11-28T14:50:52.000Z",
+      "id": "trac:core:changeset:65818",
+      "type": "commit",
+      "title": "[65818] Build/Test Tools: Generate a changed-file list for release tags.  ...",
+      "url": "https://core.trac.wordpress.org/changeset/65818"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
+      "time": "2026-11-28T14:49:09.000Z",
+      "id": "trac:core:changeset:65817",
+      "type": "commit",
+      "title": "[65817] Tests: Initialize the script registries for the core entity field ...",
+      "url": "https://core.trac.wordpress.org/changeset/65817"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
+      "time": "2026-11-28T14:47:51.000Z",
+      "id": "trac:core:ticket:66838",
+      "type": "ticket",
+      "title": "#66838 Tests: Fix invalid JSON in the block-theme-non-latin test theme",
+      "status": "closed",
+      "url": "https://core.trac.wordpress.org/ticket/66838#comment:3"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
+      "time": "2026-11-28T14:47:51.000Z",
+      "id": "trac:core:changeset:65816",
+      "type": "commit",
+      "title": "[65816] Tests: Fix invalid JSON in the non-Latin block theme fixture.  Remove ...",
+      "url": "https://core.trac.wordpress.org/changeset/65816"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
+      "time": "2026-11-28T14:46:49.000Z",
+      "id": "trac:core:changeset:65815",
+      "type": "commit",
+      "title": "[65815] Tests: Remove duplicate post type and taxonomy cleanup from five test ...",
+      "url": "https://core.trac.wordpress.org/changeset/65815"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
+      "time": "2026-11-28T14:45:19.000Z",
+      "id": "trac:core:changeset:65814",
+      "type": "commit",
+      "title": "[65814] Tests: Restore the active theme after template REST requests.  Switch ...",
+      "url": "https://core.trac.wordpress.org/changeset/65814"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
+      "time": "2026-11-28T14:43:38.000Z",
+      "id": "trac:core:changeset:65813",
+      "type": "commit",
+      "title": "[65813] Tests: Reset the entity action registry before each entity action ...",
+      "url": "https://core.trac.wordpress.org/changeset/65813"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
+      "time": "2026-11-28T14:42:14.000Z",
+      "id": "trac:core:changeset:65812",
+      "type": "commit",
+      "title": "[65812] Tests: Preserve block style variations in multisite revision fixtures. ...",
+      "url": "https://core.trac.wordpress.org/changeset/65812"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
+      "time": "2026-11-28T14:36:06.000Z",
+      "id": "trac:core:changeset:65811",
+      "type": "commit",
+      "title": "[65811] Tests: Clear the unloaded markers for the two translation fixture ...",
+      "url": "https://core.trac.wordpress.org/changeset/65811"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
+      "time": "2026-11-28T14:34:30.000Z",
+      "id": "trac:core:ticket:62196",
+      "type": "ticket",
+      "title": "#62196 Improve documentation for using the local Docker environment on Windows",
+      "status": "closed",
+      "url": "https://core.trac.wordpress.org/ticket/62196#comment:17"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
+      "time": "2026-11-28T14:34:29.000Z",
+      "id": "trac:core:changeset:65810",
+      "type": "commit",
+      "title": "[65810] Build/Test Tools: Document where to keep a WSL checkout.  Explain that ...",
+      "url": "https://core.trac.wordpress.org/changeset/65810"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
+      "time": "2026-11-28T13:23:55.000Z",
+      "id": "trac:core:ticket:66858",
+      "type": "ticket",
+      "title": "#66858 REST API: Allow custom schema formats through filters",
+      "status": "created",
+      "url": "https://core.trac.wordpress.org/ticket/66858"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
       "time": "2026-11-27T23:22:54.000Z",
       "id": "trac:core:ticket:66609",
       "type": "ticket",
@@ -11574,21 +11789,6 @@
       "title": "#66839 Formatting: excerpt_remove_footnotes() pre-check does not recognize ...",
       "status": "created",
       "url": "https://core.trac.wordpress.org/ticket/66839"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-11-27T05:11:25.000Z",
-      "id": "trac:core:ticket:66838",
-      "type": "ticket",
-      "title": "#66838 Tests: Fix invalid JSON in the block-theme-non-latin test theme",
-      "status": "created",
-      "url": "https://core.trac.wordpress.org/ticket/66838"
     },
     {
       "source": "trac",
@@ -12345,210 +12545,6 @@
       "type": "commit",
       "title": "[65784] Tests: Clear the Customizer manager between tests.  Reset ...",
       "url": "https://core.trac.wordpress.org/changeset/65784"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-11-25T17:42:33.000Z",
-      "id": "trac:core:changeset:65783",
-      "type": "commit",
-      "title": "[65783] Code Quality: Fix the `$args` types of `wp_get_recent_posts()`.  The ...",
-      "url": "https://core.trac.wordpress.org/changeset/65783"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-11-25T17:29:15.000Z",
-      "id": "trac:core:ticket:66823",
-      "type": "ticket",
-      "title": "#66823 Test how get_theme_root_uri() maps registered theme directories to URLs",
-      "status": "created",
-      "url": "https://core.trac.wordpress.org/ticket/66823"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-11-25T16:41:08.000Z",
-      "id": "trac:core:ticket:66822",
-      "type": "ticket",
-      "title": "#66822 Test the assets loaded by wp_enqueue_editor()",
-      "status": "created",
-      "url": "https://core.trac.wordpress.org/ticket/66822"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-11-25T16:41:06.000Z",
-      "id": "trac:core:ticket:66821",
-      "type": "ticket",
-      "title": "#66821 Test how theme support and filters control feed discovery links",
-      "status": "created",
-      "url": "https://core.trac.wordpress.org/ticket/66821"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-11-25T16:41:04.000Z",
-      "id": "trac:core:ticket:66820",
-      "type": "ticket",
-      "title": "#66820 Test Heartbeat settings on a logged-in admin screen",
-      "status": "created",
-      "url": "https://core.trac.wordpress.org/ticket/66820"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-11-25T16:40:24.000Z",
-      "id": "trac:core:ticket:66818",
-      "type": "ticket",
-      "title": "#66818 Test the default editor when a saved editor preference is invalid",
-      "status": "created",
-      "url": "https://core.trac.wordpress.org/ticket/66818"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-11-25T15:48:38.000Z",
-      "id": "trac:core:changeset:65782",
-      "type": "commit",
-      "title": "[65782] Editor: Keep the entity fields registry immutable when its init action ...",
-      "url": "https://core.trac.wordpress.org/changeset/65782"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-11-25T15:42:10.000Z",
-      "id": "trac:core:ticket:66703",
-      "type": "ticket",
-      "title": "#66703 WP_Entity_Fields_Registry::doing_entity_fields_api_init() uses ...",
-      "status": "closed",
-      "url": "https://core.trac.wordpress.org/ticket/66703#comment:13"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-11-25T15:42:09.000Z",
-      "id": "trac:core:changeset:65781",
-      "type": "commit",
-      "title": "[65781] Editor: Keep the entity fields registry immutable when its init action ...",
-      "url": "https://core.trac.wordpress.org/changeset/65781"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-11-25T15:12:34.000Z",
-      "id": "trac:core:changeset:65780",
-      "type": "commit",
-      "title": "[65780] Tests: Clear the theme JSON cache before each theme test using ...",
-      "url": "https://core.trac.wordpress.org/changeset/65780"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-11-25T14:33:41.000Z",
-      "id": "trac:core:ticket:59131",
-      "type": "ticket",
-      "title": "#59131 Introduce filters to modify/inspect the blocks returned by `do_blocks()`",
-      "status": "closed",
-      "url": "https://core.trac.wordpress.org/ticket/59131#comment:41"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-11-25T13:31:28.000Z",
-      "id": "trac:core:changeset:65779",
-      "type": "commit",
-      "title": "[65779] Build/Test Tools: Filter E2E lists to test-owned rows.  Filter comment ...",
-      "url": "https://core.trac.wordpress.org/changeset/65779"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-11-25T11:43:55.000Z",
-      "id": "trac:core:ticket:66339",
-      "type": "ticket",
-      "title": "#66339 Editor: Update the post editor preload paths for the DataForm inspector",
-      "status": "closed",
-      "url": "https://core.trac.wordpress.org/ticket/66339#comment:18"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-11-25T11:43:54.000Z",
-      "id": "trac:core:changeset:65778",
-      "type": "commit",
-      "title": "[65778] Editor: Update the post editor preload paths for the DataForm ...",
-      "url": "https://core.trac.wordpress.org/changeset/65778"
     },
     {
       "source": "trac",
@@ -13971,6 +13967,156 @@
       "url": "https://meta.trac.wordpress.org/changeset/15642"
     },
     {
+      "id": "github:WordPress/wordpress-develop#16283",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Tests: Set up the scripts before checking the script modules of the core fields.",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16283",
+      "time": "2026-11-28T14:53:29.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#15455",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Tests: Clean up custom post type in Tests_AdminBar",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/15455",
+      "time": "2026-11-28T14:53:19.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#16262",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Tests: Preserve development state during E2E runs",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16262",
+      "time": "2026-11-28T14:21:04.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#16286",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Tests: Add baseline tests for sticky handling in edit_post() and mw_editPost()",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16286",
+      "time": "2026-11-28T14:20:48.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#2817",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Added tests for Referer functions",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/2817",
+      "time": "2026-11-28T14:20:02.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#16236",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Tests: Cover `wp_enqueue_editor()` default asset enqueue",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16236",
+      "time": "2026-11-28T14:15:21.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#5924",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Add tests for wp_spaces_regexp function",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/5924",
+      "time": "2026-11-28T14:10:40.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#15910",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Posts, Post Types: Leave out excluded terms in `get_boundary_post()`",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/15910",
+      "time": "2026-11-28T14:05:06.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#5831",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Add PHPUnit tests for wp_maybe_load_widgets function",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/5831",
+      "time": "2026-11-28T14:04:12.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#5603",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "test for wp_delete_file_from_directory and update to Function to stop…",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/5603",
+      "time": "2026-11-28T14:04:10.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/wordpress-develop#16260",
       "source": "github",
       "teams": [
@@ -13980,21 +14126,6 @@
       "title": "Code Quality: Type wpdb query results from the columns selected",
       "url": "https://github.com/WordPress/wordpress-develop/pull/16260",
       "time": "2026-11-28T08:58:05.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#12068",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Build/Test Tools: Add a workflow to generate a list of changed files when a new version is tagged",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/12068",
-      "time": "2026-11-28T08:57:01.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -14061,137 +14192,47 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#16300",
+      "id": "github:WordPress/gutenberg#87589",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
       ],
       "type": "pull",
-      "title": "Menus: Avoid triggering postmeta queries in `Walker_Nav_Menu_Checklist::start_el()`",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16300",
-      "time": "2026-11-28T01:02:08.000Z",
+      "title": "PHP: Add missing `@package` tags in some files",
+      "url": "https://github.com/WordPress/gutenberg/pull/87589",
+      "time": "2026-11-28T15:15:23.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#16207",
+      "id": "github:WordPress/gutenberg#87596",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
       ],
       "type": "pull",
-      "title": "REST API: Limit the `show_on_front` and `start_of_week` settings to the values they accept",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16207",
-      "time": "2026-11-28T00:48:48.000Z",
+      "title": "Block Library: Convert Comment Content block to TypeScript",
+      "url": "https://github.com/WordPress/gutenberg/pull/87596",
+      "time": "2026-11-28T14:34:07.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#14767",
+      "id": "github:WordPress/gutenberg#67691",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
       ],
-      "type": "pull",
-      "title": "Media: Remove inline event handlers from the image editor",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/14767",
-      "time": "2026-11-27T22:56:42.000Z",
+      "type": "issue",
+      "title": "Convert packages to TypeScript",
+      "url": "https://github.com/WordPress/gutenberg/issues/67691",
+      "time": "2026-11-28T13:57:12.000Z",
       "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#16293",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Administration: Use script helper for settings screen JS",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16293",
-      "time": "2026-11-27T22:48:11.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#16299",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Taxonomy: Add a pre_update_term filter to wp_update_term()",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16299",
-      "time": "2026-11-27T22:32:32.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#16298",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": " Themes: Allow repeating the same theme search after the search field is cleared.",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16298",
-      "time": "2026-11-27T19:30:03.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#16210",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Upgrade/Install: Count each translation update in the update counts.",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16210",
-      "time": "2026-11-27T18:43:17.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#16119",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "REST API: Skip main file conversion for client side media uploads",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16119",
-      "time": "2026-11-27T17:38:53.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#16297",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Administration: Print font faces only on block editor screens.",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16297",
-      "time": "2026-11-27T17:34:09.000Z",
-      "status": "open",
-      "ask": "none",
+      "ask": "join",
       "personas": [],
       "confidence": 1
     },
@@ -14301,21 +14342,6 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#87589",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "PHP: Add missing `@package` tags in some files",
-      "url": "https://github.com/WordPress/gutenberg/pull/87589",
-      "time": "2026-11-28T08:39:23.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
       "id": "github:WordPress/gutenberg#86848",
       "source": "github",
       "teams": [
@@ -14391,30 +14417,15 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#85056",
+      "id": "github:WordPress/performance#2598",
       "source": "github",
       "teams": [
-        "core-editor"
+        "core-performance"
       ],
       "type": "pull",
-      "title": "Editor: Open the save panel for synced pattern changes",
-      "url": "https://github.com/WordPress/gutenberg/pull/85056",
-      "time": "2026-11-28T08:23:20.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#84673",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Core Data: Save only edited post metadata keys",
-      "url": "https://github.com/WordPress/gutenberg/pull/84673",
-      "time": "2026-11-28T08:16:16.000Z",
+      "title": "Improve Accessibility and Functionality",
+      "url": "https://github.com/WordPress/performance/pull/2598",
+      "time": "2026-11-28T12:53:29.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -14445,21 +14456,6 @@
       "title": "Add AI Performance Advisor plugin",
       "url": "https://github.com/WordPress/performance/pull/2504",
       "time": "2026-11-28T06:12:01.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/performance#2598",
-      "source": "github",
-      "teams": [
-        "core-performance"
-      ],
-      "type": "pull",
-      "title": "Improve Accessibility and Functionality",
-      "url": "https://github.com/WordPress/performance/pull/2598",
-      "time": "2026-11-28T05:01:26.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
