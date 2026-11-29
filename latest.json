@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T21:20:27.198Z",
+  "generatedAt": "2026-11-29T00:43:21.914Z",
   "items": [
     {
       "id": "make:core:127286",
@@ -10520,6 +10520,110 @@
       "ask": "none",
       "personas": [],
       "confidence": 1,
+      "time": "2026-11-29T00:09:06.000Z",
+      "id": "trac:core:ticket:66865",
+      "type": "ticket",
+      "title": "#66865 REST API: Add a route to restore a revision",
+      "status": "created",
+      "url": "https://core.trac.wordpress.org/ticket/66865"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
+      "time": "2026-11-28T23:47:11.000Z",
+      "id": "trac:core:ticket:66864",
+      "type": "ticket",
+      "title": "#66864 options.php empties options whose name contains a dot or a space",
+      "status": "created",
+      "url": "https://core.trac.wordpress.org/ticket/66864"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
+      "time": "2026-11-28T23:39:35.000Z",
+      "id": "trac:core:ticket:66610",
+      "type": "ticket",
+      "title": "#66610 Tests: Add unit test coverage for wp_rel_callback()",
+      "status": "closed",
+      "url": "https://core.trac.wordpress.org/ticket/66610#comment:3"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
+      "time": "2026-11-28T23:39:34.000Z",
+      "id": "trac:core:changeset:65820",
+      "type": "commit",
+      "title": "[65820] Tests: Cover `wp_rel_callback()`.  Verify: - Adding a `rel` attribute ...",
+      "url": "https://core.trac.wordpress.org/changeset/65820"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
+      "time": "2026-11-28T23:29:55.000Z",
+      "id": "trac:core:ticket:66863",
+      "type": "ticket",
+      "title": "#66863 options.php: \"did not appear to be a valid URL\" errors on save when ...",
+      "status": "created",
+      "url": "https://core.trac.wordpress.org/ticket/66863"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
+      "time": "2026-11-28T22:27:01.000Z",
+      "id": "trac:core:ticket:66862",
+      "type": "ticket",
+      "title": "#66862 Update jQuery Form to version 4.6.1",
+      "status": "created",
+      "url": "https://core.trac.wordpress.org/ticket/66862"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
+      "time": "2026-11-28T21:59:23.000Z",
+      "id": "trac:core:ticket:36786",
+      "type": "ticket",
+      "title": "#36786 Can't pass filter names to `MockAction::get_call_count()`",
+      "status": "closed",
+      "url": "https://core.trac.wordpress.org/ticket/36786#comment:12"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
       "time": "2026-11-28T20:26:26.000Z",
       "id": "trac:core:ticket:66861",
       "type": "ticket",
@@ -11803,107 +11907,6 @@
       "type": "commit",
       "title": "[65792] Code Quality: Resolve the identical.alwaysFalse PHPStan errors.  In ...",
       "url": "https://core.trac.wordpress.org/changeset/65792"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-11-25T19:55:46.000Z",
-      "id": "trac:core:changeset:65791",
-      "type": "commit",
-      "title": "[65791] Code Quality: Correct the type of `WP_Theme::$update`.  The property ...",
-      "url": "https://core.trac.wordpress.org/changeset/65791"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-11-25T19:33:38.000Z",
-      "id": "trac:core:ticket:66095",
-      "type": "ticket",
-      "title": "#66095 Opening the revisions screen for a page with very long lines may cause ...",
-      "status": "closed",
-      "url": "https://core.trac.wordpress.org/ticket/66095#comment:14"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-11-25T19:33:37.000Z",
-      "id": "trac:core:changeset:65790",
-      "type": "commit",
-      "title": "[65790] Revisions: Bound comparisons when rendering large diffs.  Skip word ...",
-      "url": "https://core.trac.wordpress.org/changeset/65790"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-11-25T19:12:17.000Z",
-      "id": "trac:core:changeset:65789",
-      "type": "commit",
-      "title": "[65789] Code Quality: Resolve the empty.variable PHPStan errors.  In ...",
-      "url": "https://core.trac.wordpress.org/changeset/65789"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-11-25T18:34:24.000Z",
-      "id": "trac:core:changeset:65788",
-      "type": "commit",
-      "title": "[65788] Code Quality: Resolve the notIdentical.alwaysTrue PHPStan errors.  In ...",
-      "url": "https://core.trac.wordpress.org/changeset/65788"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-11-25T18:25:47.000Z",
-      "id": "trac:core:ticket:66819",
-      "type": "ticket",
-      "title": "#66819 Test the default editor when a saved editor preference is invalid",
-      "status": "closed",
-      "url": "https://core.trac.wordpress.org/ticket/66819#comment:1"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-11-25T18:06:55.000Z",
-      "id": "trac:core:ticket:66826",
-      "type": "ticket",
-      "title": "#66826 Cover registering and removing default header images",
-      "status": "closed",
-      "url": "https://core.trac.wordpress.org/ticket/66826#comment:2"
     },
     {
       "source": "trac",
@@ -13326,6 +13329,51 @@
       "url": "https://meta.trac.wordpress.org/changeset/15642"
     },
     {
+      "id": "github:WordPress/wordpress-develop#16314",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Revisions: Store the restored meta in the revision of a restore",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16314",
+      "time": "2026-11-29T00:41:54.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#11757",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Add unit tests for wp_refresh_post_nonces() in wp-admin/includes/misc…",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/11757",
+      "time": "2026-11-29T00:37:34.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#16315",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "REST API: Add a route to restore a revision",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16315",
+      "time": "2026-11-29T00:26:29.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/wordpress-develop#14016",
       "source": "github",
       "teams": [
@@ -13350,21 +13398,6 @@
       "title": "65237 ajax actions wp ajax fetch list",
       "url": "https://github.com/WordPress/wordpress-develop/pull/11827",
       "time": "2026-11-28T20:25:56.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#11962",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Tests: Fix MockAction::get_call_count() for filters",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/11962",
-      "time": "2026-11-28T20:22:02.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13521,30 +13554,120 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#16312",
+      "id": "github:WordPress/gutenberg#86834",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
       ],
       "type": "pull",
-      "title": "General: Use a nowdoc for the block theme activation nonce script",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16312",
-      "time": "2026-11-28T17:34:00.000Z",
+      "title": "Upload Media: warn when an image uploads without all of its sizes, and keep it when the site is out of storage space.",
+      "url": "https://github.com/WordPress/gutenberg/pull/86834",
+      "time": "2026-11-29T00:43:24.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#16311",
+      "id": "github:WordPress/gutenberg#82158",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
       ],
       "type": "pull",
-      "title": "Updates: Use nowdocs for core update inline scripts",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16311",
-      "time": "2026-11-28T17:24:21.000Z",
+      "title": "Editor: Restore revisions on the server",
+      "url": "https://github.com/WordPress/gutenberg/pull/82158",
+      "time": "2026-11-29T00:36:13.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#87441",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Notes: Select only blocks with notes in useNoteThreads",
+      "url": "https://github.com/WordPress/gutenberg/pull/87441",
+      "time": "2026-11-29T00:31:59.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#86496",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Validate sub-size against maxUploadFileSize before sideloading",
+      "url": "https://github.com/WordPress/gutenberg/pull/86496",
+      "time": "2026-11-29T00:23:31.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#86628",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "RTC: Fix note metadata overwrites",
+      "url": "https://github.com/WordPress/gutenberg/pull/86628",
+      "time": "2026-11-29T00:13:29.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#27540",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Inline inserter: Can't insert into top position",
+      "url": "https://github.com/WordPress/gutenberg/issues/27540",
+      "time": "2026-11-28T23:25:37.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#87432",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Suggestion Mode: suggestions for captions don't appear in line in certain circumstances",
+      "url": "https://github.com/WordPress/gutenberg/issues/87432",
+      "time": "2026-11-28T22:37:34.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#87433",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Suggestion Mode: improve messaging for free form image resizing",
+      "url": "https://github.com/WordPress/gutenberg/issues/87433",
+      "time": "2026-11-28T22:36:34.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13560,21 +13683,6 @@
       "title": "Block Bindings: Render innerBlocks bindings on the server",
       "url": "https://github.com/WordPress/gutenberg/pull/85568",
       "time": "2026-11-28T19:03:21.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#82158",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Editor: Restore revisions on the server",
-      "url": "https://github.com/WordPress/gutenberg/pull/82158",
-      "time": "2026-11-28T18:49:44.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13665,111 +13773,6 @@
       "title": "Block Library: Convert Query Total block to TypeScript",
       "url": "https://github.com/WordPress/gutenberg/pull/87605",
       "time": "2026-11-28T17:09:41.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#87602",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Block Library: Convert Comment Template block to TypeScript",
-      "url": "https://github.com/WordPress/gutenberg/pull/87602",
-      "time": "2026-11-28T17:09:01.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#87601",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Block Library: Convert Comments Pagination block to TypeScript",
-      "url": "https://github.com/WordPress/gutenberg/pull/87601",
-      "time": "2026-11-28T17:07:25.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#87606",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Block Library: Convert Query Pagination block to TypeScript",
-      "url": "https://github.com/WordPress/gutenberg/pull/87606",
-      "time": "2026-11-28T17:06:55.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#87604",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Block Library: Convert Query Pagination Numbers block to TypeScript",
-      "url": "https://github.com/WordPress/gutenberg/pull/87604",
-      "time": "2026-11-28T17:09:36.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#87603",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Block Library: Convert Post Comment block to TypeScript",
-      "url": "https://github.com/WordPress/gutenberg/pull/87603",
-      "time": "2026-11-28T17:08:31.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#67691",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Convert packages to TypeScript",
-      "url": "https://github.com/WordPress/gutenberg/issues/67691",
-      "time": "2026-11-28T17:05:06.000Z",
-      "status": "open",
-      "ask": "join",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#87178",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Cover: Add Hover reveal block style",
-      "url": "https://github.com/WordPress/gutenberg/pull/87178",
-      "time": "2026-11-28T16:47:20.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -14459,7 +14462,7 @@
       "type": "issue",
       "title": "Dependency Dashboard",
       "url": "https://github.com/WordPress/openverse/issues/255",
-      "time": "2026-11-28T18:13:07.000Z",
+      "time": "2026-11-29T00:29:36.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
