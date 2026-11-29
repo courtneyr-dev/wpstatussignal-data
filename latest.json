@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T18:22:37.127Z",
+  "generatedAt": "2026-11-29T21:19:53.437Z",
   "items": [
     {
       "id": "make:core:127286",
@@ -2007,6 +2007,20 @@
       "confidence": 1
     },
     {
+      "id": "make:polyglots:76856",
+      "source": "make",
+      "teams": [
+        "polyglots"
+      ],
+      "type": "post",
+      "title": "PTE Request for Germeo",
+      "url": "https://make.wordpress.org/polyglots/2026/11/29/pte-request-for-germeo/",
+      "time": "2026-11-29T18:24:35Z",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "make:polyglots:76848",
       "source": "make",
       "teams": [
@@ -2408,20 +2422,6 @@
       "title": "PTE Request for Fines Finest Booking",
       "url": "https://make.wordpress.org/polyglots/2026/11/28/pte-request-for-fines-finest-booking/",
       "time": "2026-11-28T20:21:47Z",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "make:polyglots:76740",
-      "source": "make",
-      "teams": [
-        "polyglots"
-      ],
-      "type": "post",
-      "title": "PTE Request for Kind of…",
-      "url": "https://make.wordpress.org/polyglots/2026/11/28/pte-request-for-kind-of/",
-      "time": "2026-11-28T20:21:41Z",
       "ask": "none",
       "personas": [],
       "confidence": 1
@@ -10505,6 +10505,36 @@
       "ask": "none",
       "personas": [],
       "confidence": 1,
+      "time": "2026-11-29T19:30:05.000Z",
+      "id": "trac:core:ticket:66872",
+      "type": "ticket",
+      "title": "#66872 Blank \"New User Registration\" email is sent to the admin when Add User ...",
+      "status": "created",
+      "url": "https://core.trac.wordpress.org/ticket/66872"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
+      "time": "2026-11-29T19:16:57.000Z",
+      "id": "trac:core:ticket:66871",
+      "type": "ticket",
+      "title": "#66871 REST API: Validation skips additional matching patternProperties schemas",
+      "status": "created",
+      "url": "https://core.trac.wordpress.org/ticket/66871"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
       "time": "2026-11-29T18:10:58.000Z",
       "id": "trac:core:changeset:65822",
       "type": "commit",
@@ -11851,35 +11881,6 @@
       "title": "#66828 Tests: Cover `wp_enqueue_code_editor()` false return when syntax ...",
       "status": "reopened",
       "url": "https://core.trac.wordpress.org/ticket/66828#comment:4"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-11-26T04:06:12.000Z",
-      "id": "trac:core:ticket:66827",
-      "type": "ticket",
-      "title": "#66827 Tests: Cover paginate_links() early return when total is less than 2",
-      "status": "created",
-      "url": "https://core.trac.wordpress.org/ticket/66827"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-11-26T03:54:29.000Z",
-      "id": "trac:core:changeset:65797",
-      "type": "commit",
-      "title": "[65797] Help/About: Optimize about page header images.  Updates the ten About ...",
-      "url": "https://core.trac.wordpress.org/changeset/65797"
     },
     {
       "source": "trac",
@@ -13302,6 +13303,81 @@
       "url": "https://meta.trac.wordpress.org/changeset/15642"
     },
     {
+      "id": "github:WordPress/wordpress-develop#9354",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "feat: Add default avatar image locally for users without an email hash",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/9354",
+      "time": "2026-11-29T20:26:37.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#16327",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Users: Do not send new user notifications for a user that does not exist",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16327",
+      "time": "2026-11-29T19:48:20.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#15510",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "General: Show the week in the title of weekly archives.",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/15510",
+      "time": "2026-11-29T19:28:45.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#12949",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Formatting: match CSS function names case-insensitively in safecss_fi…",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/12949",
+      "time": "2026-11-29T19:09:59.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#16165",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Plugins: Reduce the height of the plugin card dependency notice.",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16165",
+      "time": "2026-11-29T18:37:10.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/wordpress-develop#14145",
       "source": "github",
       "teams": [
@@ -13452,75 +13528,60 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#13152",
+      "id": "github:WordPress/gutenberg#87368",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
       ],
       "type": "pull",
-      "title": "Add some whimsical fun with an easter egg",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/13152",
-      "time": "2026-11-29T07:29:46.000Z",
+      "title": "Editor: Show undo and redo on phones",
+      "url": "https://github.com/WordPress/gutenberg/pull/87368",
+      "time": "2026-11-29T19:29:29.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#7555",
+      "id": "github:WordPress/gutenberg#49774",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
       ],
-      "type": "pull",
-      "title": "REST API: Add author filtering to autosave collections.",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/7555",
-      "time": "2026-11-29T07:29:45.000Z",
+      "type": "issue",
+      "title": "Undo/redo buttons not visible on smaller screen sizes",
+      "url": "https://github.com/WordPress/gutenberg/issues/49774",
+      "time": "2026-11-29T19:26:40.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#15985",
+      "id": "github:WordPress/gutenberg#60525",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
       ],
-      "type": "pull",
-      "title": "REST API: Compare note reaction keys exactly instead of stripping tags",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/15985",
-      "time": "2026-11-29T07:26:58.000Z",
+      "type": "issue",
+      "title": "Parsing error: -- is parsed as – when pasting block markup from VS Code",
+      "url": "https://github.com/WordPress/gutenberg/issues/60525",
+      "time": "2026-11-29T18:36:58.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#16324",
+      "id": "github:WordPress/gutenberg#87628",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
       ],
       "type": "pull",
-      "title": "Administration: Use script helpers and nowdocs in upgrade, setup-config, and customize",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16324",
-      "time": "2026-11-29T07:24:07.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#16323",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Administration: Use `wp_print_inline_script_tag()` for global variable one-liners",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16323",
-      "time": "2026-11-29T07:20:21.000Z",
+      "title": "Paste handling: Paste block markup copied from code editors as blocks",
+      "url": "https://github.com/WordPress/gutenberg/pull/87628",
+      "time": "2026-11-29T18:36:38.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13686,66 +13747,6 @@
       "title": "Widgets: Migrate the Options menu to `Menu` from `@wordpress/ui`",
       "url": "https://github.com/WordPress/gutenberg/pull/87622",
       "time": "2026-11-29T14:09:34.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#87623",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Create Block: Add the --typescript option",
-      "url": "https://github.com/WordPress/gutenberg/pull/87623",
-      "time": "2026-11-29T13:36:17.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#39915",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Scaffold for typescript in `@wordpress/create-block`",
-      "url": "https://github.com/WordPress/gutenberg/issues/39915",
-      "time": "2026-11-29T13:19:54.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#77670",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "GlobalStylesUI: Add reset action to Additional CSS screen",
-      "url": "https://github.com/WordPress/gutenberg/pull/77670",
-      "time": "2026-11-29T13:19:19.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#87619",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Widgets: Migrate the Options menu to `Menu` from `@wordpress/ui`",
-      "url": "https://github.com/WordPress/gutenberg/issues/87619",
-      "time": "2026-11-29T12:57:25.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -14202,6 +14203,21 @@
       "confidence": 1
     },
     {
+      "id": "github:WordPress/wordpress-playground#600",
+      "source": "github",
+      "teams": [
+        "playground"
+      ],
+      "type": "issue",
+      "title": "An invalid plugin slug should not cause following plugins to not be installed",
+      "url": "https://github.com/WordPress/wordpress-playground/issues/600",
+      "time": "2026-11-29T19:06:20.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/wordpress-playground#2816",
       "source": "github",
       "teams": [
@@ -14406,21 +14422,6 @@
       "title": "[i18n] Apply review notes to the Blueprints Resources, tutorial and troubleshooting pages",
       "url": "https://github.com/WordPress/wordpress-playground/pull/4783",
       "time": "2026-11-28T04:20:02.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-playground#4768",
-      "source": "github",
-      "teams": [
-        "playground"
-      ],
-      "type": "pull",
-      "title": "[i18n] Translate the Using Blueprints page into Hindi",
-      "url": "https://github.com/WordPress/wordpress-playground/pull/4768",
-      "time": "2026-11-28T04:18:14.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
