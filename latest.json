@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T00:43:21.914Z",
+  "generatedAt": "2026-11-29T03:23:42.340Z",
   "items": [
     {
       "id": "make:core:127286",
@@ -10520,6 +10520,36 @@
       "ask": "none",
       "personas": [],
       "confidence": 1,
+      "time": "2026-11-29T00:49:56.000Z",
+      "id": "trac:core:ticket:66867",
+      "type": "ticket",
+      "title": "#66867 Restore slow PHPUnit annotations and CodeVitals timing reports on ...",
+      "status": "created",
+      "url": "https://core.trac.wordpress.org/ticket/66867"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
+      "time": "2026-11-29T00:49:51.000Z",
+      "id": "trac:core:ticket:66866",
+      "type": "ticket",
+      "title": "#66866 Skip HTTP retries when testing the local redirect limit",
+      "status": "created",
+      "url": "https://core.trac.wordpress.org/ticket/66866"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
       "time": "2026-11-29T00:09:06.000Z",
       "id": "trac:core:ticket:66865",
       "type": "ticket",
@@ -11879,34 +11909,6 @@
       "type": "commit",
       "title": "[65794] Code Quality: Resolve the `varTag.noVariable` PHPStan errors.  PHPStan ...",
       "url": "https://core.trac.wordpress.org/changeset/65794"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-11-25T21:05:41.000Z",
-      "id": "trac:core:changeset:65793",
-      "type": "commit",
-      "title": "[65793] Tests: Cover `allowed_tags()`.  Verify: - Default HTML entity-encoded ...",
-      "url": "https://core.trac.wordpress.org/changeset/65793"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-11-25T20:25:48.000Z",
-      "id": "trac:core:changeset:65792",
-      "type": "commit",
-      "title": "[65792] Code Quality: Resolve the identical.alwaysFalse PHPStan errors.  In ...",
-      "url": "https://core.trac.wordpress.org/changeset/65792"
     },
     {
       "source": "trac",
@@ -13337,7 +13339,37 @@
       "type": "pull",
       "title": "Revisions: Store the restored meta in the revision of a restore",
       "url": "https://github.com/WordPress/wordpress-develop/pull/16314",
-      "time": "2026-11-29T00:41:54.000Z",
+      "time": "2026-11-29T01:14:59.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#16317",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Build/Test Tools: Run PHPUnit timing reports on PHP 8.6.",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16317",
+      "time": "2026-11-29T00:56:35.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#16316",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Tests: Avoid retrying expected HTTP redirect errors.",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16316",
+      "time": "2026-11-29T00:56:03.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13524,30 +13556,30 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#16313",
+      "id": "github:WordPress/gutenberg#87553",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
       ],
       "type": "pull",
-      "title": "Embed: Use a nowdoc for the oEmbed cache request script",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16313",
-      "time": "2026-11-28T17:40:20.000Z",
+      "title": "Background: Replace a text gradient with a gradient picked in the Background panel",
+      "url": "https://github.com/WordPress/gutenberg/pull/87553",
+      "time": "2026-11-29T01:22:58.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#16309",
+      "id": "github:WordPress/gutenberg#87418",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
       ],
-      "type": "pull",
-      "title": "Administration: Re-check the static page dropdowns when Reading Settings is shown again.",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16309",
-      "time": "2026-11-28T17:34:02.000Z",
+      "type": "issue",
+      "title": "Client-side media: explore a single-threaded wasm-vips build that works without cross-origin isolation",
+      "url": "https://github.com/WordPress/gutenberg/issues/87418",
+      "time": "2026-11-29T00:53:51.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13562,7 +13594,7 @@
       "type": "pull",
       "title": "Upload Media: warn when an image uploads without all of its sizes, and keep it when the site is out of storage space.",
       "url": "https://github.com/WordPress/gutenberg/pull/86834",
-      "time": "2026-11-29T00:43:24.000Z",
+      "time": "2026-11-29T00:45:23.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13749,30 +13781,15 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#87599",
+      "id": "github:WordPress/performance#2570",
       "source": "github",
       "teams": [
-        "core-editor"
+        "core-performance"
       ],
       "type": "pull",
-      "title": "Block Library: Convert Comments Title block to TypeScript",
-      "url": "https://github.com/WordPress/gutenberg/pull/87599",
-      "time": "2026-11-28T17:12:52.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#87605",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Block Library: Convert Query Total block to TypeScript",
-      "url": "https://github.com/WordPress/gutenberg/pull/87605",
-      "time": "2026-11-28T17:09:41.000Z",
+      "title": "Link to image file should point to original upload regardless of fallback setting",
+      "url": "https://github.com/WordPress/performance/pull/2570",
+      "time": "2026-11-29T01:40:14.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13878,21 +13895,6 @@
       "title": "Feat: dominant colour ability",
       "url": "https://github.com/WordPress/performance/pull/2772",
       "time": "2026-11-27T06:55:22.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/performance#2570",
-      "source": "github",
-      "teams": [
-        "core-performance"
-      ],
-      "type": "pull",
-      "title": "Link to image file should point to original upload regardless of fallback setting",
-      "url": "https://github.com/WordPress/performance/pull/2570",
-      "time": "2026-11-27T03:55:42.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
