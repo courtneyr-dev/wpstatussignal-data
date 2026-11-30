@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T21:19:53.437Z",
+  "generatedAt": "2026-11-30T00:43:51.760Z",
   "items": [
     {
       "id": "make:core:127286",
@@ -2007,6 +2007,20 @@
       "confidence": 1
     },
     {
+      "id": "make:polyglots:76863",
+      "source": "make",
+      "teams": [
+        "polyglots"
+      ],
+      "type": "post",
+      "title": "PTE Request for Klio –…",
+      "url": "https://make.wordpress.org/polyglots/2026/11/30/pte-request-for-klio/",
+      "time": "2026-11-30T00:17:12Z",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "make:polyglots:76856",
       "source": "make",
       "teams": [
@@ -2408,20 +2422,6 @@
       "title": "PTE Request for FormWake for…",
       "url": "https://make.wordpress.org/polyglots/2026/11/28/pte-request-for-formwake-for/",
       "time": "2026-11-28T20:21:53Z",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "make:polyglots:76738",
-      "source": "make",
-      "teams": [
-        "polyglots"
-      ],
-      "type": "post",
-      "title": "PTE Request for Fines Finest Booking",
-      "url": "https://make.wordpress.org/polyglots/2026/11/28/pte-request-for-fines-finest-booking/",
-      "time": "2026-11-28T20:21:47Z",
       "ask": "none",
       "personas": [],
       "confidence": 1
@@ -5131,6 +5131,20 @@
       "confidence": 1
     },
     {
+      "id": "make:openverse:3024",
+      "source": "make",
+      "teams": [
+        "openverse"
+      ],
+      "type": "post",
+      "title": "A week in Openverse: 2026-11-23 – 2026-11-30",
+      "url": "https://make.wordpress.org/openverse/2026/11/30/last-week-openverse-2026-11-23-2026-11-30/",
+      "time": "2026-11-30T00:25:09Z",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "make:openverse:3023",
       "source": "make",
       "teams": [
@@ -5518,20 +5532,6 @@
       "title": "A week in Openverse: 2025-09-08 – 2025-09-15",
       "url": "https://make.wordpress.org/openverse/2025/09/15/last-week-openverse-2025-09-08-2025-09-15/",
       "time": "2025-09-15T00:25:36Z",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "make:openverse:2397",
-      "source": "make",
-      "teams": [
-        "openverse"
-      ],
-      "type": "post",
-      "title": "A week in Openverse: 2025-07-28 – 2025-08-04",
-      "url": "https://make.wordpress.org/openverse/2025/08/04/last-week-openverse-2025-07-28-2025-08-04/",
-      "time": "2025-08-04T00:30:14Z",
       "ask": "none",
       "personas": [],
       "confidence": 1
@@ -10505,6 +10505,50 @@
       "ask": "none",
       "personas": [],
       "confidence": 1,
+      "time": "2026-11-29T23:43:51.000Z",
+      "id": "trac:core:ticket:66611",
+      "type": "ticket",
+      "title": "#66611 Tests: Add unit test coverage for translate_smiley()",
+      "status": "closed",
+      "url": "https://core.trac.wordpress.org/ticket/66611#comment:3"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
+      "time": "2026-11-29T23:43:51.000Z",
+      "id": "trac:core:changeset:65823",
+      "type": "commit",
+      "title": "[65823] Tests: Cover `translate_smiley()`.  Verify: - Handling empty match ...",
+      "url": "https://core.trac.wordpress.org/changeset/65823"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
+      "time": "2026-11-29T21:44:09.000Z",
+      "id": "trac:core:ticket:65493",
+      "type": "ticket",
+      "title": "#65493 Editor: Broaden the Document-Isolation-Policy header to all admin pages",
+      "status": "closed",
+      "url": "https://core.trac.wordpress.org/ticket/65493#comment:18"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
       "time": "2026-11-29T19:30:05.000Z",
       "id": "trac:core:ticket:66872",
       "type": "ticket",
@@ -13303,6 +13347,81 @@
       "url": "https://meta.trac.wordpress.org/changeset/15642"
     },
     {
+      "id": "github:WordPress/wordpress-develop#15164",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Block Bindings: Support innerBlocks bindings on the Group and Column blocks",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/15164",
+      "time": "2026-11-29T21:55:12.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#14132",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Editor: Add a filter for the emoji a note can be reacted with",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/14132",
+      "time": "2026-11-29T21:45:54.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#15382",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Build/Test Tools: Test the whole plugin directory locally against a baseline.",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/15382",
+      "time": "2026-11-29T21:45:51.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#13198",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Build/Test Tools: Add plugin compatibility testing workflow.",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/13198",
+      "time": "2026-11-29T21:45:49.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#9368",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Ensure that GD can convert a palette image to WebP correctly",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/9368",
+      "time": "2026-11-29T21:45:46.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/wordpress-develop#9354",
       "source": "github",
       "teams": [
@@ -13408,21 +13527,6 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#15164",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Block Bindings: Support innerBlocks bindings on the Group and Column blocks",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/15164",
-      "time": "2026-11-29T15:30:39.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
       "id": "github:WordPress/wordpress-develop#8058",
       "source": "github",
       "teams": [
@@ -13468,285 +13572,240 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#6184",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "KSES: Allow picture, source and responsive img attributes in post content",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/6184",
-      "time": "2026-11-29T07:37:55.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#14812",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "KSES: Sanitize srcset by element and attribute in both parsers",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/14812",
-      "time": "2026-11-29T07:37:52.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#12311",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Comments: Introduce a register_comment_type() API",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/12311",
-      "time": "2026-11-29T07:36:21.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#14811",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "KSES: Add wp_kses_sanitize_srcset() for image candidate lists",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/14811",
-      "time": "2026-11-29T07:33:56.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#87368",
+      "id": "github:WordPress/gutenberg#86411",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Editor: Show undo and redo on phones",
-      "url": "https://github.com/WordPress/gutenberg/pull/87368",
-      "time": "2026-11-29T19:29:29.000Z",
+      "title": "Site editor: Add a Revisions button to the Styles panel",
+      "url": "https://github.com/WordPress/gutenberg/pull/86411",
+      "time": "2026-11-30T00:38:27.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#49774",
+      "id": "github:WordPress/gutenberg#86230",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Social Links: Enable viewport state values for icon size",
+      "url": "https://github.com/WordPress/gutenberg/pull/86230",
+      "time": "2026-11-30T00:36:51.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#86998",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Fix drag and drop into a Canvas grid",
+      "url": "https://github.com/WordPress/gutenberg/pull/86998",
+      "time": "2026-11-30T00:26:24.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#86803",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "issue",
-      "title": "Undo/redo buttons not visible on smaller screen sizes",
-      "url": "https://github.com/WordPress/gutenberg/issues/49774",
-      "time": "2026-11-29T19:26:40.000Z",
+      "title": "editor crashes when trying to edit text",
+      "url": "https://github.com/WordPress/gutenberg/issues/86803",
+      "time": "2026-11-30T00:04:27.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#60525",
+      "id": "github:WordPress/gutenberg#87568",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Gallery: Keep Enlarge on click and aspect ratio of images transformed into a Gallery",
+      "url": "https://github.com/WordPress/gutenberg/pull/87568",
+      "time": "2026-11-29T23:23:31.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#87608",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Post Featured Image: Add a white border to the upload button",
+      "url": "https://github.com/WordPress/gutenberg/pull/87608",
+      "time": "2026-11-29T23:23:24.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#87508",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Image: Add role=\"none\" to the figure when there's no caption",
+      "url": "https://github.com/WordPress/gutenberg/pull/87508",
+      "time": "2026-11-29T23:03:45.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#75596",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Embed Block: Fix collapse in Stack blocks",
+      "url": "https://github.com/WordPress/gutenberg/pull/75596",
+      "time": "2026-11-29T23:00:22.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#87621",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "issue",
-      "title": "Parsing error: -- is parsed as – when pasting block markup from VS Code",
-      "url": "https://github.com/WordPress/gutenberg/issues/60525",
-      "time": "2026-11-29T18:36:58.000Z",
+      "title": "Text gradient: Decide how the Background panel's Gradient control should behave while a block has a text gradient",
+      "url": "https://github.com/WordPress/gutenberg/issues/87621",
+      "time": "2026-11-29T22:58:13.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#87628",
+      "id": "github:WordPress/gutenberg#87632",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Paste handling: Paste block markup copied from code editors as blocks",
-      "url": "https://github.com/WordPress/gutenberg/pull/87628",
-      "time": "2026-11-29T18:36:38.000Z",
+      "title": "Document Outline: Flag the first heading when it skips a level",
+      "url": "https://github.com/WordPress/gutenberg/pull/87632",
+      "time": "2026-11-29T22:53:48.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#86766",
+      "id": "github:WordPress/gutenberg#78639",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "wp-build: Format generated registries to WordPress Coding Standards",
-      "url": "https://github.com/WordPress/gutenberg/pull/86766",
-      "time": "2026-11-29T17:28:25.000Z",
+      "title": "Fix pasted image dimensions in RichText content",
+      "url": "https://github.com/WordPress/gutenberg/pull/78639",
+      "time": "2026-11-29T22:46:54.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#87625",
+      "id": "github:WordPress/gutenberg#87629",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Block Library: Convert Post Author, Post Author Biography, Post Author Name, and Avatar blocks to TypeScript",
-      "url": "https://github.com/WordPress/gutenberg/pull/87625",
-      "time": "2026-11-29T16:02:09.000Z",
+      "title": "Global Styles: Add default editor styles for classic themes without editor styles",
+      "url": "https://github.com/WordPress/gutenberg/pull/87629",
+      "time": "2026-11-29T22:43:31.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#87627",
+      "id": "github:WordPress/gutenberg#76521",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Block Library: Convert Post Content, Post Template, and Post Title blocks to TypeScript",
-      "url": "https://github.com/WordPress/gutenberg/pull/87627",
-      "time": "2026-11-29T16:00:39.000Z",
+      "title": "Cover: Don't recompute isDark from the featured image in previews",
+      "url": "https://github.com/WordPress/gutenberg/pull/76521",
+      "time": "2026-11-29T22:40:48.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#85568",
+      "id": "github:WordPress/gutenberg#87630",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Block Bindings: Render innerBlocks bindings on the server",
-      "url": "https://github.com/WordPress/gutenberg/pull/85568",
-      "time": "2026-11-29T15:51:04.000Z",
+      "title": "Navigation: Use a plain button for the overlay menu toggles in the editor",
+      "url": "https://github.com/WordPress/gutenberg/pull/87630",
+      "time": "2026-11-29T22:40:28.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#87626",
+      "id": "github:WordPress/gutenberg#87565",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Block Library: Convert Post Comments Count, Post Comments Form, and Post Comments Link blocks to TypeScript",
-      "url": "https://github.com/WordPress/gutenberg/pull/87626",
-      "time": "2026-11-29T15:41:20.000Z",
+      "title": "Gallery: Keep all image attributes when transforming to Image blocks",
+      "url": "https://github.com/WordPress/gutenberg/pull/87565",
+      "time": "2026-11-29T22:40:23.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#67691",
+      "id": "github:WordPress/performance#2550",
       "source": "github",
       "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Convert packages to TypeScript",
-      "url": "https://github.com/WordPress/gutenberg/issues/67691",
-      "time": "2026-11-29T15:20:26.000Z",
-      "status": "open",
-      "ask": "join",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#87579",
-      "source": "github",
-      "teams": [
-        "core-editor"
+        "core-performance"
       ],
       "type": "pull",
-      "title": "CI: Include workflow run URL in cherry-pick PR comments",
-      "url": "https://github.com/WordPress/gutenberg/pull/87579",
-      "time": "2026-11-29T14:31:32.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#87624",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Docs: Fix `PHPDoc` tag order, `@link` URLs, and missing `@global` tags",
-      "url": "https://github.com/WordPress/gutenberg/pull/87624",
-      "time": "2026-11-29T14:28:42.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#86894",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "iOS tests: Fix flaky SelectionTests",
-      "url": "https://github.com/WordPress/gutenberg/pull/86894",
-      "time": "2026-11-29T14:24:34.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#87557",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Block Library: Convert the embed block to TypeScript",
-      "url": "https://github.com/WordPress/gutenberg/pull/87557",
-      "time": "2026-11-29T14:14:21.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#87622",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Widgets: Migrate the Options menu to `Menu` from `@wordpress/ui`",
-      "url": "https://github.com/WordPress/gutenberg/pull/87622",
-      "time": "2026-11-29T14:09:34.000Z",
+      "title": "Feature: CSS Gradient Low Quality Image Placeholders",
+      "url": "https://github.com/WordPress/performance/pull/2550",
+      "time": "2026-11-29T23:42:40.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13761,7 +13820,7 @@
       "type": "pull",
       "title": "Add AI Performance Advisor plugin",
       "url": "https://github.com/WordPress/performance/pull/2504",
-      "time": "2026-11-29T13:56:45.000Z",
+      "time": "2026-11-29T23:17:06.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13837,21 +13896,6 @@
       "title": "Improve Accessibility and Functionality",
       "url": "https://github.com/WordPress/performance/pull/2598",
       "time": "2026-11-28T12:53:29.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/performance#2550",
-      "source": "github",
-      "teams": [
-        "core-performance"
-      ],
-      "type": "pull",
-      "title": "Feature: CSS Gradient Low Quality Image Placeholders",
-      "url": "https://github.com/WordPress/performance/pull/2550",
-      "time": "2026-11-28T12:18:40.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
