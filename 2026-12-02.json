@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T00:51:47.058Z",
+  "generatedAt": "2026-12-02T03:30:00.801Z",
   "items": [
     {
       "id": "make:core:127402",
@@ -11211,6 +11211,36 @@
       "ask": "none",
       "personas": [],
       "confidence": 1,
+      "time": "2026-12-02T02:53:13.000Z",
+      "id": "trac:core:ticket:66896",
+      "type": "ticket",
+      "title": "#66896 wp_get_admin_notice() double-encodes already-escaped attribute values",
+      "status": "created",
+      "url": "https://core.trac.wordpress.org/ticket/66896"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
+      "time": "2026-12-02T01:56:31.000Z",
+      "id": "trac:core:ticket:66895",
+      "type": "ticket",
+      "title": "#66895 HTML API kses: text after an unclosed raw-text tag or \"<!--\" is ...",
+      "status": "created",
+      "url": "https://core.trac.wordpress.org/ticket/66895"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
       "time": "2026-12-01T23:45:06.000Z",
       "id": "trac:core:ticket:66615",
       "type": "ticket",
@@ -12528,36 +12558,6 @@
       "title": "#66860 Restore Docker image pull retries for older branches that use the ...",
       "status": "created",
       "url": "https://core.trac.wordpress.org/ticket/66860"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-11-28T18:25:48.000Z",
-      "id": "trac:core:ticket:66859",
-      "type": "ticket",
-      "title": "#66859 Revisions: restoring a revision stores the new revision with the meta ...",
-      "status": "created",
-      "url": "https://core.trac.wordpress.org/ticket/66859"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-11-28T17:56:17.000Z",
-      "id": "trac:core:ticket:65652",
-      "type": "ticket",
-      "title": "#65652 Tests: Add PHPUnit tests for wp_json_encode(",
-      "status": "closed",
-      "url": "https://core.trac.wordpress.org/ticket/65652#comment:6"
     },
     {
       "source": "trac",
@@ -13958,7 +13958,22 @@
       "type": "pull",
       "title": "Random content redirects can query max ID when an object cache is enabled.",
       "url": "https://github.com/WordPress/wordpress-develop/pull/16372",
-      "time": "2026-12-02T00:37:49.000Z",
+      "time": "2026-12-02T01:54:09.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#16373",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "REST API: Name the parent object parameter in the rest_additional_properties_forbidden error message",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16373",
+      "time": "2026-12-02T01:26:00.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -14160,90 +14175,45 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#16363",
+      "id": "github:WordPress/gutenberg#87772",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
       ],
       "type": "pull",
-      "title": "Build/Test Tools: Keep the main suite's JUnit report for the host test results.",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16363",
-      "time": "2026-12-01T17:44:12.000Z",
+      "title": "Paste: Keep shortcodes without a block of their own in the text",
+      "url": "https://github.com/WordPress/gutenberg/pull/87772",
+      "time": "2026-12-02T03:28:10.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#86891",
+      "id": "github:WordPress/gutenberg#81500",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Block Editor: Fit rotated blocks to their content",
-      "url": "https://github.com/WordPress/gutenberg/pull/86891",
-      "time": "2026-12-02T00:50:55.000Z",
+      "title": "Image: Show captions inside the lightbox",
+      "url": "https://github.com/WordPress/gutenberg/pull/81500",
+      "time": "2026-12-02T03:27:35.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#86998",
+      "id": "github:WordPress/gutenberg#87777",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Fix drag and drop into a Canvas grid",
-      "url": "https://github.com/WordPress/gutenberg/pull/86998",
-      "time": "2026-12-02T00:48:56.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#85381",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Gallery: Let a click on an overlaid caption reach the image",
-      "url": "https://github.com/WordPress/gutenberg/pull/85381",
-      "time": "2026-12-02T00:52:21.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#87418",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Client-side media: explore a single-threaded wasm-vips build that works without cross-origin isolation",
-      "url": "https://github.com/WordPress/gutenberg/issues/87418",
-      "time": "2026-12-02T00:44:52.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#87781",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Fix spelling in comments, documentation, and tests",
-      "url": "https://github.com/WordPress/gutenberg/pull/87781",
-      "time": "2026-12-02T00:37:10.000Z",
+      "title": "Block Editor: Find duplicate controllers by what they render",
+      "url": "https://github.com/WordPress/gutenberg/pull/87777",
+      "time": "2026-12-02T03:27:21.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -14258,142 +14228,172 @@
       "type": "pull",
       "title": "Media editor: Build the sidebar tabs from mounted panels",
       "url": "https://github.com/WordPress/gutenberg/pull/84664",
-      "time": "2026-12-02T00:27:13.000Z",
+      "time": "2026-12-02T03:20:01.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#87410",
+      "id": "github:WordPress/gutenberg#61360",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Inserter: A simplified layout with selects",
-      "url": "https://github.com/WordPress/gutenberg/pull/87410",
-      "time": "2026-12-02T00:21:09.000Z",
+      "title": "Paste: add e2e tests for selection",
+      "url": "https://github.com/WordPress/gutenberg/pull/61360",
+      "time": "2026-12-02T03:17:36.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#86338",
+      "id": "github:WordPress/gutenberg#85117",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Format library: Add a special characters inserter",
-      "url": "https://github.com/WordPress/gutenberg/pull/86338",
-      "time": "2026-12-02T00:06:03.000Z",
+      "title": "Fix error handling when pattern creation fails",
+      "url": "https://github.com/WordPress/gutenberg/pull/85117",
+      "time": "2026-12-02T03:08:09.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#87262",
+      "id": "github:WordPress/gutenberg#87651",
       "source": "github",
       "teams": [
         "core-editor"
       ],
-      "type": "pull",
-      "title": "Increase Navigation dropdown z-index so it appears on top of sticky elements",
-      "url": "https://github.com/WordPress/gutenberg/pull/87262",
-      "time": "2026-12-01T23:58:53.000Z",
+      "type": "issue",
+      "title": "Page editing: Post Content block shouldn't be selectable when the template is shown",
+      "url": "https://github.com/WordPress/gutenberg/issues/87651",
+      "time": "2026-12-02T02:56:30.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#87763",
+      "id": "github:WordPress/gutenberg#86891",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Editor: Store finalized attachment under the store lock",
-      "url": "https://github.com/WordPress/gutenberg/pull/87763",
-      "time": "2026-12-01T23:34:00.000Z",
+      "title": "Block Editor: Fit rotated blocks to their content",
+      "url": "https://github.com/WordPress/gutenberg/pull/86891",
+      "time": "2026-12-02T02:50:16.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#82706",
+      "id": "github:WordPress/gutenberg#85381",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Block Editor: Stop duplicate controllers from taking the selection",
-      "url": "https://github.com/WordPress/gutenberg/pull/82706",
-      "time": "2026-12-01T23:32:31.000Z",
+      "title": "Gallery: Let a click on an overlaid caption reach the image",
+      "url": "https://github.com/WordPress/gutenberg/pull/85381",
+      "time": "2026-12-02T02:49:40.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#85193",
+      "id": "github:WordPress/gutenberg#87784",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Connectors: Use recommended @wordpress/ui components",
-      "url": "https://github.com/WordPress/gutenberg/pull/85193",
-      "time": "2026-12-01T23:16:18.000Z",
+      "title": "Block Library: Convert Navigation Link block to TypeScript",
+      "url": "https://github.com/WordPress/gutenberg/pull/87784",
+      "time": "2026-12-02T02:48:08.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#87691",
+      "id": "github:WordPress/gutenberg#67691",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Convert packages to TypeScript",
+      "url": "https://github.com/WordPress/gutenberg/issues/67691",
+      "time": "2026-12-02T02:46:51.000Z",
+      "status": "open",
+      "ask": "join",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#87786",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "DataViews: Use the focus ring mixin for all focus rings",
-      "url": "https://github.com/WordPress/gutenberg/pull/87691",
-      "time": "2026-12-01T23:15:11.000Z",
+      "title": "Block Library: Convert Page List and Page List Item blocks to TypeScript",
+      "url": "https://github.com/WordPress/gutenberg/pull/87786",
+      "time": "2026-12-02T02:45:51.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#87780",
+      "id": "github:WordPress/gutenberg#87785",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Block Editor: Keep the Post Content wrapper unselectable when editing a page",
-      "url": "https://github.com/WordPress/gutenberg/pull/87780",
-      "time": "2026-12-01T22:57:53.000Z",
+      "title": "Block Library: Convert Navigation Submenu block to TypeScript",
+      "url": "https://github.com/WordPress/gutenberg/pull/87785",
+      "time": "2026-12-02T02:44:56.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#85120",
+      "id": "github:WordPress/gutenberg#87787",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Notes: Flag each note thread with unseen activity",
-      "url": "https://github.com/WordPress/gutenberg/pull/85120",
-      "time": "2026-12-01T22:47:22.000Z",
+      "title": "Block Library: Convert Navigation hooks and helper components to TypeScript (Part 2 of 3)",
+      "url": "https://github.com/WordPress/gutenberg/pull/87787",
+      "time": "2026-12-02T02:48:09.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#87776",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Responsive styling: option shown as on without an ability to turn off",
+      "url": "https://github.com/WordPress/gutenberg/issues/87776",
+      "time": "2026-12-02T02:35:53.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -14408,7 +14408,7 @@
       "type": "pull",
       "title": "Feature: CSS Gradient Low Quality Image Placeholders",
       "url": "https://github.com/WordPress/performance/pull/2550",
-      "time": "2026-12-02T00:43:08.000Z",
+      "time": "2026-12-02T02:35:45.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -15300,6 +15300,21 @@
       "confidence": 1
     },
     {
+      "id": "github:WordPress/Learn#3770",
+      "source": "github",
+      "teams": [
+        "training"
+      ],
+      "type": "issue",
+      "title": "Feedback - Block dev environment lesson: Node 20 is EOL, Windows steps use a different nvm",
+      "url": "https://github.com/WordPress/Learn/issues/3770",
+      "time": "2026-12-02T00:54:10.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/Learn#3805",
       "source": "github",
       "teams": [
@@ -15508,21 +15523,6 @@
       "ask": "none",
       "personas": [],
       "confidence": 1
-    },
-    {
-      "id": "github:WordPress/Learn#3773",
-      "source": "github",
-      "teams": [
-        "training"
-      ],
-      "type": "pull",
-      "title": "Profiles: Record a course completion on a learner's profile only once",
-      "url": "https://github.com/WordPress/Learn/pull/3773",
-      "time": "2026-11-26T08:42:06.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
     }
   ],
   "meetings": [
@@ -15683,12 +15683,12 @@
       "id": 66894,
       "title": "Random content redirects can query max ID when an object cache is enabled.",
       "url": "https://core.trac.wordpress.org/ticket/66894",
-      "status": "new",
+      "status": "assigned",
       "type": "defect (bug)",
       "priority": "normal",
       "milestone": "7.2",
       "component": "Rewrite Rules",
-      "owner": ""
+      "owner": "jorbin"
     },
     {
       "id": 66888,
