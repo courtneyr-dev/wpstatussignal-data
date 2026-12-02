@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-02T18:32:06.727Z",
+  "generatedAt": "2026-12-02T21:25:54.789Z",
   "items": [
+    {
+      "id": "make:core:127432",
+      "source": "make",
+      "teams": [
+        "core"
+      ],
+      "type": "post",
+      "title": "5 months of unit test speed improvements",
+      "url": "https://make.wordpress.org/core/2026/12/02/5-months-of-unit-test-speed-improvements/",
+      "time": "2026-12-02T20:41:53Z",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
     {
       "id": "make:core:127402",
       "source": "make",
@@ -377,20 +391,6 @@
       "title": "Introducing Mētis, Our New Flagship Theme",
       "url": "https://make.wordpress.org/core/2026/11/13/introducing-metis-our-new-flagship-theme/",
       "time": "2026-11-13T10:51:09Z",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "make:core:127050",
-      "source": "make",
-      "teams": [
-        "core"
-      ],
-      "type": "post",
-      "title": "The Secrets API in WordPress 7.2",
-      "url": "https://make.wordpress.org/core/2026/11/11/the-secrets-api-in-wordpress-7-2/",
-      "time": "2026-11-11T21:25:52Z",
       "ask": "none",
       "personas": [],
       "confidence": 1
@@ -1993,6 +1993,34 @@
       "confidence": 1
     },
     {
+      "id": "make:polyglots:77175",
+      "source": "make",
+      "teams": [
+        "polyglots"
+      ],
+      "type": "post",
+      "title": "PTE Request for formexposed, formconfirmed and Stats4U",
+      "url": "https://make.wordpress.org/polyglots/2026/12/02/pte-request-for-formexposed-formconfirmed-and-stats4u/",
+      "time": "2026-12-02T21:24:09Z",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "make:polyglots:77165",
+      "source": "make",
+      "teams": [
+        "polyglots"
+      ],
+      "type": "post",
+      "title": "PTE Request for CookiePal Banner",
+      "url": "https://make.wordpress.org/polyglots/2026/12/02/pte-request-for-cookiepal-banner/",
+      "time": "2026-12-02T18:40:55Z",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "make:polyglots:77153",
       "source": "make",
       "teams": [
@@ -2380,34 +2408,6 @@
       "title": "PTE Request for Liti Booking Lite",
       "url": "https://make.wordpress.org/polyglots/2026/12/02/pte-request-for-liti-booking-lite/",
       "time": "2026-12-02T05:29:03Z",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "make:polyglots:77044",
-      "source": "make",
-      "teams": [
-        "polyglots"
-      ],
-      "type": "post",
-      "title": "Hello Polyglots, I am the…",
-      "url": "https://make.wordpress.org/polyglots/2026/12/02/hello-polyglots-i-am-the-662/",
-      "time": "2026-12-02T03:48:57Z",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "make:polyglots:77038",
-      "source": "make",
-      "teams": [
-        "polyglots"
-      ],
-      "type": "post",
-      "title": "Hi,",
-      "url": "https://make.wordpress.org/polyglots/2026/12/02/hi-138/",
-      "time": "2026-12-02T03:41:20Z",
       "ask": "none",
       "personas": [],
       "confidence": 1
@@ -5747,6 +5747,20 @@
       "confidence": 1
     },
     {
+      "id": "make:playground:813",
+      "source": "make",
+      "teams": [
+        "playground"
+      ],
+      "type": "post",
+      "title": "More reliable local testing with the Playground CLI",
+      "url": "https://make.wordpress.org/playground/2026/12/02/more-reliable-local-testing-with-the-playground-cli/",
+      "time": "2026-12-02T19:05:17Z",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "make:playground:808",
       "source": "make",
       "teams": [
@@ -6050,20 +6064,6 @@
       "title": "Connect AI coding agents to WordPress Playground with MCP",
       "url": "https://make.wordpress.org/playground/2026/03/17/connect-ai-coding-agents-to-wordpress-playground-with-mcp/",
       "time": "2026-03-17T11:02:34Z",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "make:playground:527",
-      "source": "make",
-      "teams": [
-        "playground"
-      ],
-      "type": "post",
-      "title": "How WordPress Playground cut PHP.wasm binary sizes by 122 MB",
-      "url": "https://make.wordpress.org/playground/2026/03/11/how-wordpress-playground-cut-php-wasm-binary-sizes-by-122-mb/",
-      "time": "2026-03-11T18:35:41Z",
       "ask": "none",
       "personas": [],
       "confidence": 1
@@ -11165,6 +11165,93 @@
       "ask": "none",
       "personas": [],
       "confidence": 1,
+      "time": "2026-12-02T21:08:42.000Z",
+      "id": "trac:core:ticket:66916",
+      "type": "ticket",
+      "title": "#66916 KSES: Avoid creating ignored special atomic elements.",
+      "status": "reopened",
+      "url": "https://core.trac.wordpress.org/ticket/66916#comment:3"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
+      "time": "2026-12-02T21:07:29.000Z",
+      "id": "trac:core:changeset:65866",
+      "type": "commit",
+      "title": "[65866] KSES: Avoid creating ignored special atomic elements.  There are ...",
+      "url": "https://core.trac.wordpress.org/changeset/65866"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
+      "time": "2026-12-02T19:50:03.000Z",
+      "id": "trac:core:changeset:65865",
+      "type": "commit",
+      "title": "[65865] Code Quality: Resolve the strict cast.int PHPStan error.  In ...",
+      "url": "https://core.trac.wordpress.org/changeset/65865"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
+      "time": "2026-12-02T19:23:34.000Z",
+      "id": "trac:core:ticket:66895",
+      "type": "ticket",
+      "title": "#66895 HTML API kses: text after an unclosed raw-text tag or \"<!--\" is ...",
+      "status": "closed",
+      "url": "https://core.trac.wordpress.org/ticket/66895#comment:3"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
+      "time": "2026-12-02T18:53:36.000Z",
+      "id": "trac:core:ticket:66912",
+      "type": "ticket",
+      "title": "#66912 Abilities API: Resolve the PHPStan strict baseline errors in the core ...",
+      "status": "closed",
+      "url": "https://core.trac.wordpress.org/ticket/66912#comment:2"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
+      "time": "2026-12-02T18:53:35.000Z",
+      "id": "trac:core:changeset:65864",
+      "type": "commit",
+      "title": "[65864] Abilities API: Resolve the PHPStan strict baseline errors in the core ...",
+      "url": "https://core.trac.wordpress.org/changeset/65864"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
       "time": "2026-12-02T18:27:14.000Z",
       "id": "trac:core:ticket:66915",
       "type": "ticket",
@@ -11244,21 +11331,6 @@
       "title": "#66913 Notes: Enable locking notes on a post so they can no longer be changed",
       "status": "created",
       "url": "https://core.trac.wordpress.org/ticket/66913"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-12-02T16:55:03.000Z",
-      "id": "trac:core:ticket:66912",
-      "type": "ticket",
-      "title": "#66912 Abilities API: Resolve the PHPStan strict baseline errors in the core ...",
-      "status": "created",
-      "url": "https://core.trac.wordpress.org/ticket/66912"
     },
     {
       "source": "trac",
@@ -11631,21 +11703,6 @@
       "title": "#66896 wp_get_admin_notice() double-encodes already-escaped attribute values",
       "status": "created",
       "url": "https://core.trac.wordpress.org/ticket/66896"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-12-02T01:56:31.000Z",
-      "id": "trac:core:ticket:66895",
-      "type": "ticket",
-      "title": "#66895 HTML API kses: text after an unclosed raw-text tag or \"<!--\" is ...",
-      "status": "created",
-      "url": "https://core.trac.wordpress.org/ticket/66895"
     },
     {
       "source": "trac",
@@ -12415,118 +12472,45 @@
     {
       "source": "trac",
       "teams": [
-        "core"
+        "meta"
       ],
       "ask": "none",
       "personas": [],
       "confidence": 1,
-      "time": "2026-11-30T15:39:39.000Z",
-      "id": "trac:core:ticket:66882",
+      "time": "2026-12-02T20:16:34.000Z",
+      "id": "trac:meta:ticket:8516",
       "type": "ticket",
-      "title": "#66882 Ipsum: identical \"Reserve a seat\" text for multiple links in Events ...",
-      "status": "created",
-      "url": "https://core.trac.wordpress.org/ticket/66882"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-11-30T14:59:41.000Z",
-      "id": "trac:core:ticket:66804",
-      "type": "ticket",
-      "title": "#66804 REST API: The `show_on_front` and `start_of_week` settings accept ...",
+      "title": "#8516 Stats for PHP versions paired with WP versions",
       "status": "closed",
-      "url": "https://core.trac.wordpress.org/ticket/66804#comment:5"
+      "url": "https://meta.trac.wordpress.org/ticket/8516#comment:1"
     },
     {
       "source": "trac",
       "teams": [
-        "core"
+        "meta"
       ],
       "ask": "none",
       "personas": [],
       "confidence": 1,
-      "time": "2026-11-30T14:59:40.000Z",
-      "id": "trac:core:changeset:65828",
+      "time": "2026-12-02T20:02:39.000Z",
+      "id": "trac:meta:changeset:15736",
       "type": "commit",
-      "title": "[65828] REST API: Limit the `show_on_front` and `start_of_week` settings to ...",
-      "url": "https://core.trac.wordpress.org/changeset/65828"
+      "title": "[15736] FreeScout: Run the plugin directory's email scripts against FreeScout  ...",
+      "url": "https://meta.trac.wordpress.org/changeset/15736"
     },
     {
       "source": "trac",
       "teams": [
-        "core"
+        "meta"
       ],
       "ask": "none",
       "personas": [],
       "confidence": 1,
-      "time": "2026-11-30T14:12:25.000Z",
-      "id": "trac:core:changeset:65827",
+      "time": "2026-12-02T19:31:21.000Z",
+      "id": "trac:meta:changeset:15735",
       "type": "commit",
-      "title": "[65827] Abilities API: Return `core/content-query` dates at the Unix epoch.  ...",
-      "url": "https://core.trac.wordpress.org/changeset/65827"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-11-30T14:10:21.000Z",
-      "id": "trac:core:changeset:65826",
-      "type": "commit",
-      "title": "[65826] Build/Test Tools: Add TypeScript checking for `password-toggle.js`.  ...",
-      "url": "https://core.trac.wordpress.org/changeset/65826"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-11-30T14:09:34.000Z",
-      "id": "trac:core:changeset:65825",
-      "type": "commit",
-      "title": "[65825] Tests: Make the note and reaction data providers static.  Allow ...",
-      "url": "https://core.trac.wordpress.org/changeset/65825"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-11-30T13:37:15.000Z",
-      "id": "trac:core:ticket:66881",
-      "type": "ticket",
-      "title": "#66881 Record password last changed timestamp",
-      "status": "created",
-      "url": "https://core.trac.wordpress.org/ticket/66881"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-11-30T12:59:02.000Z",
-      "id": "trac:core:ticket:66880",
-      "type": "ticket",
-      "title": "#66880 Reading Settings loads every page in full to check whether one exists",
-      "status": "created",
-      "url": "https://core.trac.wordpress.org/ticket/66880"
+      "title": "[15735] o2 Posting Access: Don't offer cross-posting from private sites  Sites ...",
+      "url": "https://meta.trac.wordpress.org/changeset/15735"
     },
     {
       "source": "trac",
@@ -12710,21 +12694,6 @@
       "type": "commit",
       "title": "[15723] Theme Directory: Give versions committed to SVN the same review path ...",
       "url": "https://meta.trac.wordpress.org/changeset/15723"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "meta"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-12-01T19:29:13.000Z",
-      "id": "trac:meta:ticket:8516",
-      "type": "ticket",
-      "title": "#8516 Stats for PHP versions paired with WP versions",
-      "status": "created",
-      "url": "https://meta.trac.wordpress.org/ticket/8516"
     },
     {
       "source": "trac",
@@ -13875,58 +13844,30 @@
       "url": "https://meta.trac.wordpress.org/changeset/15671"
     },
     {
-      "source": "trac",
-      "teams": [
-        "meta"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-11-19T22:10:49.000Z",
-      "id": "trac:meta:changeset:15670",
-      "type": "commit",
-      "title": "[15670] bbPress.org: Show Codex page creation only to editors.  Check the ...",
-      "url": "https://meta.trac.wordpress.org/changeset/15670"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "meta"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-11-19T22:07:03.000Z",
-      "id": "trac:meta:changeset:15669",
-      "type": "commit",
-      "title": "[15669] bbPress.org: Show complete forum-list author names on mobile.  Allow ...",
-      "url": "https://meta.trac.wordpress.org/changeset/15669"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "meta"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-11-19T22:04:52.000Z",
-      "id": "trac:meta:ticket:6607",
-      "type": "ticket",
-      "title": "#6607 Consider activating Jetpack Stats dashboard widget on Localized ...",
-      "status": "closed",
-      "url": "https://meta.trac.wordpress.org/ticket/6607#comment:17"
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#16404",
+      "id": "github:WordPress/wordpress-develop#16375",
       "source": "github",
       "teams": [
         "core"
       ],
       "type": "pull",
-      "title": "Abilities API: Resolve the PHPStan strict baseline errors in the core abilities",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16404",
-      "time": "2026-12-02T18:22:48.000Z",
+      "title": "KSES: Keep text after an unclosed raw text tag or comment opener as escaped text.",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16375",
+      "time": "2026-12-02T20:41:00.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#16409",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Abilities API: Add the `core/term-create`, `core/term-update` and `core/term-delete` abilities",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16409",
+      "time": "2026-12-02T20:11:06.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13939,9 +13880,39 @@
         "core"
       ],
       "type": "pull",
-      "title": "Abilities API: Add the `core/terms-query`, `core/term-create`, `core/term-update` and `core/term-delete` abilities",
+      "title": "Abilities API: Add the `core/terms-query` ability",
       "url": "https://github.com/WordPress/wordpress-develop/pull/16102",
-      "time": "2026-12-02T18:30:00.000Z",
+      "time": "2026-12-02T20:08:06.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#16408",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Abilities API: Add the `core/media-upload`, `core/media-update` and `core/media-delete` abilities",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16408",
+      "time": "2026-12-02T20:09:49.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#16138",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Abilities API: Add the `core/media-query` ability",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16138",
+      "time": "2026-12-02T20:05:30.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13956,97 +13927,7 @@
       "type": "pull",
       "title": "Code Quality: Resolve the empty.property PHPStan errors.",
       "url": "https://github.com/WordPress/wordpress-develop/pull/16356",
-      "time": "2026-12-02T17:13:09.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#16345",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Customize: Correct the types of the header image control properties.",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16345",
-      "time": "2026-12-02T17:08:47.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#16376",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Tests: Add E2E tests for Writing Settings",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16376",
-      "time": "2026-12-02T17:08:43.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#12673",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Comments: Encode emoji for utf8mb3 comment columns",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/12673",
-      "time": "2026-12-02T17:03:49.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#16399",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "REST API: Return a 400 error for a username that leaves an empty user slug",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16399",
-      "time": "2026-12-02T17:01:38.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#13028",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Comments: Add a per-action lock for notes",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/13028",
-      "time": "2026-12-02T17:01:27.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#16138",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Abilities API: Add the `core/media-query`, `core/media-upload`, `core/media-update` and `core/media-delete` abilities",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16138",
-      "time": "2026-12-02T16:53:34.000Z",
+      "time": "2026-12-02T19:39:32.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -14061,7 +13942,7 @@
       "type": "pull",
       "title": "Abilities API: Add the `core/user-create`, `core/user-update` and `core/user-delete` abilities",
       "url": "https://github.com/WordPress/wordpress-develop/pull/16074",
-      "time": "2026-12-02T16:53:25.000Z",
+      "time": "2026-12-02T19:09:47.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -14076,22 +13957,82 @@
       "type": "pull",
       "title": "Abilities API: Add the `core/content-create`, `core/content-update` and `core/content-delete` abilities",
       "url": "https://github.com/WordPress/wordpress-develop/pull/16028",
-      "time": "2026-12-02T16:51:00.000Z",
+      "time": "2026-12-02T19:09:00.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#16398",
+      "id": "github:WordPress/wordpress-develop#16338",
       "source": "github",
       "teams": [
         "core"
       ],
       "type": "pull",
-      "title": "REST API: Load the bookmark admin functions when deleting a user",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16398",
-      "time": "2026-12-02T16:39:20.000Z",
+      "title": "Administration: Show bottom bulk actions after adding the first tag",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16338",
+      "time": "2026-12-02T18:56:55.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#16407",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "REST API: Let term collections use a LIMIT and page `parent` queries",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16407",
+      "time": "2026-12-02T18:52:56.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#16209",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "KSES: Adjust restrictions for non-DATA text content.",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16209",
+      "time": "2026-12-02T18:36:15.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#16406",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "REST API: Apply the query arguments of a taxonomy to the terms of a post and their total",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16406",
+      "time": "2026-12-02T18:34:59.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#15971",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "KSES: Keep opening brackets encoded inside allowed code elements",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/15971",
+      "time": "2026-12-02T18:29:41.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -14113,240 +14054,60 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#16386",
+      "id": "github:WordPress/wordpress-develop#16392",
       "source": "github",
       "teams": [
         "core"
       ],
       "type": "pull",
-      "title": "Options, Meta APIs: Register defaults for six core settings",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16386",
-      "time": "2026-12-02T16:18:26.000Z",
+      "title": "`Tests/admin/includes/theme`: Rename theme test classes",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16392",
+      "time": "2026-12-02T18:19:49.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#16384",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Options, Meta APIs: Add a validate_callback argument to register_setting()",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16384",
-      "time": "2026-12-02T16:18:08.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#87831",
+      "id": "github:WordPress/gutenberg#57510",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Editor: Convert store actions, private-actions, store index, and tests to TypeScript",
-      "url": "https://github.com/WordPress/gutenberg/pull/87831",
-      "time": "2026-12-02T18:32:11.000Z",
+      "title": "createRegistrySelector: make it memoizable (unit tests only)",
+      "url": "https://github.com/WordPress/gutenberg/pull/57510",
+      "time": "2026-12-02T21:21:42.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#87829",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Editor: Convert store reducer, selectors, private-selectors, and tests to TypeScript",
-      "url": "https://github.com/WordPress/gutenberg/pull/87829",
-      "time": "2026-12-02T18:30:10.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#87847",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "List View: Expand only the top level of Navigation submenus by default",
-      "url": "https://github.com/WordPress/gutenberg/pull/87847",
-      "time": "2026-12-02T18:29:17.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#86602",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Autocomplete: Add hierarchical picker story",
-      "url": "https://github.com/WordPress/gutenberg/pull/86602",
-      "time": "2026-12-02T18:25:39.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#87842",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "List, Pullquote: Keep the anchor in multi-block transforms",
-      "url": "https://github.com/WordPress/gutenberg/pull/87842",
-      "time": "2026-12-02T18:20:36.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#82158",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Editor: Restore revisions on the server",
-      "url": "https://github.com/WordPress/gutenberg/pull/82158",
-      "time": "2026-12-02T18:12:08.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#75920",
+      "id": "github:WordPress/gutenberg#87857",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "issue",
-      "title": "Allow full List View navigation data editing from Site Editor Navigation",
-      "url": "https://github.com/WordPress/gutenberg/issues/75920",
-      "time": "2026-12-02T18:08:29.000Z",
+      "title": "Autocomplete: Slash inserter stays open after Tab moves focus out of the block",
+      "url": "https://github.com/WordPress/gutenberg/issues/87857",
+      "time": "2026-12-02T21:20:17.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#87794",
+      "id": "github:WordPress/gutenberg#87858",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Bump ws from 8.21.3 to 8.23.0",
-      "url": "https://github.com/WordPress/gutenberg/pull/87794",
-      "time": "2026-12-02T17:53:05.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#87833",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Footnotes: allow a footnote inside a footnote, and a note on the post title",
-      "url": "https://github.com/WordPress/gutenberg/issues/87833",
-      "time": "2026-12-02T17:50:45.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#85120",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Notes: Flag each note thread with unseen activity",
-      "url": "https://github.com/WordPress/gutenberg/pull/85120",
-      "time": "2026-12-02T17:44:27.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#87620",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Upload media from phone",
-      "url": "https://github.com/WordPress/gutenberg/issues/87620",
-      "time": "2026-12-02T17:42:16.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#84508",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Navigation: Add an \"Auto add new pages\" Navigation Menu setting",
-      "url": "https://github.com/WordPress/gutenberg/pull/84508",
-      "time": "2026-12-02T17:35:17.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#87850",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Word Count: Also provide the package as a script module",
-      "url": "https://github.com/WordPress/gutenberg/pull/87850",
-      "time": "2026-12-02T17:28:37.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#87849",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Core Fields: Read wp.mediaUtils only when a media control shows",
-      "url": "https://github.com/WordPress/gutenberg/pull/87849",
-      "time": "2026-12-02T17:28:33.000Z",
+      "title": "Autocomplete: Close the popover when focus leaves the block",
+      "url": "https://github.com/WordPress/gutenberg/pull/87858",
+      "time": "2026-12-02T21:20:06.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -14361,37 +14122,172 @@
       "type": "pull",
       "title": "[Do not merge] Navigation: Auto add new pages, combined build for testing",
       "url": "https://github.com/WordPress/gutenberg/pull/87305",
-      "time": "2026-12-02T17:27:45.000Z",
+      "time": "2026-12-02T21:06:43.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/performance#2598",
+      "id": "github:WordPress/gutenberg#87304",
       "source": "github",
       "teams": [
-        "core-performance"
+        "core-editor"
       ],
       "type": "pull",
-      "title": "Improve Accessibility and Functionality",
-      "url": "https://github.com/WordPress/performance/pull/2598",
-      "time": "2026-12-02T18:12:45.000Z",
+      "title": "Page List: Edit pages in place in a Navigation block and turn on Auto add new pages",
+      "url": "https://github.com/WordPress/gutenberg/pull/87304",
+      "time": "2026-12-02T21:05:38.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/performance#2542",
+      "id": "github:WordPress/gutenberg#85589",
       "source": "github",
       "teams": [
-        "core-performance"
+        "core-editor"
       ],
       "type": "pull",
-      "title": "Recover image dimensions when base metadata is incomplete (1x1 WebP)",
-      "url": "https://github.com/WordPress/performance/pull/2542",
-      "time": "2026-12-02T17:03:37.000Z",
+      "title": "Navigation: Remove bound links to a deleted post or term from menus",
+      "url": "https://github.com/WordPress/gutenberg/pull/85589",
+      "time": "2026-12-02T21:05:18.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#87856",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Components, UI: Keep search clear buttons out of the Tab order",
+      "url": "https://github.com/WordPress/gutenberg/pull/87856",
+      "time": "2026-12-02T21:01:47.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#84508",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Navigation: Add an \"Auto add new pages\" Navigation Menu setting",
+      "url": "https://github.com/WordPress/gutenberg/pull/84508",
+      "time": "2026-12-02T20:58:22.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#83073",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Experiment: apply design system typography to wp-admin",
+      "url": "https://github.com/WordPress/gutenberg/pull/83073",
+      "time": "2026-12-02T20:54:40.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#87701",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Design System MCP: Include \"usage guidelines\" and \"migration guide\" in component detail",
+      "url": "https://github.com/WordPress/gutenberg/issues/87701",
+      "time": "2026-12-02T20:50:46.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#87707",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Iframe: Load the editor canvas with srcdoc instead of a blob URL",
+      "url": "https://github.com/WordPress/gutenberg/pull/87707",
+      "time": "2026-12-02T20:43:39.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#38537",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Media & Text block - 'Show media on right' tab/focus order issue",
+      "url": "https://github.com/WordPress/gutenberg/issues/38537",
+      "time": "2026-12-02T20:43:39.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#87722",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Rich text: Insert a line break on Shift+Enter in Safari on macOS",
+      "url": "https://github.com/WordPress/gutenberg/pull/87722",
+      "time": "2026-12-02T20:42:46.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#87487",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "ESLint Plugin: Add i18n rules for HTML-wrapped and concatenated strings",
+      "url": "https://github.com/WordPress/gutenberg/pull/87487",
+      "time": "2026-12-02T20:30:00.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#81249",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Interactivity API: Lazy hydration of interactive islands, with an idle-time fallback",
+      "url": "https://github.com/WordPress/gutenberg/pull/81249",
+      "time": "2026-12-02T20:18:23.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -14406,22 +14302,7 @@
       "type": "pull",
       "title": "Improve Test Coverage for Webp-Uploads Plugin",
       "url": "https://github.com/WordPress/performance/pull/1946",
-      "time": "2026-12-02T16:08:17.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/performance#2504",
-      "source": "github",
-      "teams": [
-        "core-performance"
-      ],
-      "type": "pull",
-      "title": "Add AI Performance Advisor plugin",
-      "url": "https://github.com/WordPress/performance/pull/2504",
-      "time": "2026-12-02T15:13:56.000Z",
+      "time": "2026-12-02T21:21:22.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -14436,7 +14317,37 @@
       "type": "pull",
       "title": "Implement customizable transition animation duration setting",
       "url": "https://github.com/WordPress/performance/pull/2321",
-      "time": "2026-12-02T17:58:56.000Z",
+      "time": "2026-12-02T19:32:07.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/performance#2778",
+      "source": "github",
+      "teams": [
+        "core-performance"
+      ],
+      "type": "pull",
+      "title": "Use specific JSDoc types to fix ESLint warnings",
+      "url": "https://github.com/WordPress/performance/pull/2778",
+      "time": "2026-12-02T19:29:49.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/performance#2542",
+      "source": "github",
+      "teams": [
+        "core-performance"
+      ],
+      "type": "pull",
+      "title": "Recover image dimensions when base metadata is incomplete (1x1 WebP)",
+      "url": "https://github.com/WordPress/performance/pull/2542",
+      "time": "2026-12-02T19:24:19.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -14458,6 +14369,36 @@
       "confidence": 1
     },
     {
+      "id": "github:WordPress/performance#2598",
+      "source": "github",
+      "teams": [
+        "core-performance"
+      ],
+      "type": "pull",
+      "title": "Improve Accessibility and Functionality",
+      "url": "https://github.com/WordPress/performance/pull/2598",
+      "time": "2026-12-02T18:12:45.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/performance#2504",
+      "source": "github",
+      "teams": [
+        "core-performance"
+      ],
+      "type": "pull",
+      "title": "Add AI Performance Advisor plugin",
+      "url": "https://github.com/WordPress/performance/pull/2504",
+      "time": "2026-12-02T15:13:56.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/performance#2578",
       "source": "github",
       "teams": [
@@ -14467,21 +14408,6 @@
       "title": "Exclude imagesrcset links from Link response header",
       "url": "https://github.com/WordPress/performance/pull/2578",
       "time": "2026-12-02T11:15:12.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/performance#2778",
-      "source": "github",
-      "teams": [
-        "core-performance"
-      ],
-      "type": "pull",
-      "title": "Use specific JSDoc types to fix ESLint warnings",
-      "url": "https://github.com/WordPress/performance/pull/2778",
-      "time": "2026-12-02T05:17:23.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -14593,15 +14519,30 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/ai#1463",
+      "id": "github:WordPress/ai#1471",
       "source": "github",
       "teams": [
         "core-ai"
       ],
       "type": "pull",
-      "title": "build(dev-deps): Update Composer dev-deps to latest",
-      "url": "https://github.com/WordPress/ai/pull/1463",
-      "time": "2026-12-02T18:31:29.000Z",
+      "title": "Run Plugin Check on the built version of our plugin",
+      "url": "https://github.com/WordPress/ai/pull/1471",
+      "time": "2026-12-02T21:24:11.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/ai#1467",
+      "source": "github",
+      "teams": [
+        "core-ai"
+      ],
+      "type": "pull",
+      "title": "fix!: cleanup PHPStan errors",
+      "url": "https://github.com/WordPress/ai/pull/1467",
+      "time": "2026-12-02T21:13:49.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -14616,172 +14557,7 @@
       "type": "pull",
       "title": "fix(deps-dev): bump serialize-javascript from 7.0.7 to 7.1.4",
       "url": "https://github.com/WordPress/ai/pull/1464",
-      "time": "2026-12-02T17:55:43.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/ai#1465",
-      "source": "github",
-      "teams": [
-        "core-ai"
-      ],
-      "type": "pull",
-      "title": "refactor: Update Alt Text Generation E2E tests to use user-facing locators",
-      "url": "https://github.com/WordPress/ai/pull/1465",
-      "time": "2026-12-02T17:21:40.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/ai#1462",
-      "source": "github",
-      "teams": [
-        "core-ai"
-      ],
-      "type": "pull",
-      "title": "chore(dev-deps): bump wp-prettier to ^3.9.6 and format",
-      "url": "https://github.com/WordPress/ai/pull/1462",
-      "time": "2026-12-02T16:54:54.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/ai#1461",
-      "source": "github",
-      "teams": [
-        "core-ai"
-      ],
-      "type": "pull",
-      "title": "fix: use `--wpds-color-foreground-*` when available",
-      "url": "https://github.com/WordPress/ai/pull/1461",
-      "time": "2026-12-02T18:30:45.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/ai#1458",
-      "source": "github",
-      "teams": [
-        "core-ai"
-      ],
-      "type": "pull",
-      "title": "fix: bump typescript to v6 and `@wordpress/*` deps (second pass)",
-      "url": "https://github.com/WordPress/ai/pull/1458",
-      "time": "2026-12-02T16:26:18.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/ai#1460",
-      "source": "github",
-      "teams": [
-        "core-ai"
-      ],
-      "type": "issue",
-      "title": "Token `--wpds-color-fg-*` doesn't exist in WP7.1+",
-      "url": "https://github.com/WordPress/ai/issues/1460",
-      "time": "2026-12-02T18:30:59.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/ai#1419",
-      "source": "github",
-      "teams": [
-        "core-ai"
-      ],
-      "type": "pull",
-      "title": "AI Request Logs: Warn when monthly token usage nears a limit",
-      "url": "https://github.com/WordPress/ai/pull/1419",
-      "time": "2026-12-02T14:52:12.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/ai#1456",
-      "source": "github",
-      "teams": [
-        "core-ai"
-      ],
-      "type": "pull",
-      "title": "chore(ci): Update Dependabot config for @wordpress/* packages",
-      "url": "https://github.com/WordPress/ai/pull/1456",
-      "time": "2026-12-02T14:51:27.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/ai#1457",
-      "source": "github",
-      "teams": [
-        "core-ai"
-      ],
-      "type": "pull",
-      "title": "fix: lock `@wordpress/*` production NPM deps to wp-7.0 versions (first pass)",
-      "url": "https://github.com/WordPress/ai/pull/1457",
-      "time": "2026-12-02T14:50:31.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/ai#1447",
-      "source": "github",
-      "teams": [
-        "core-ai"
-      ],
-      "type": "issue",
-      "title": "Markdown Feeds: email and telephone links are rewritten as HTTP URLs",
-      "url": "https://github.com/WordPress/ai/issues/1447",
-      "time": "2026-12-02T11:07:53.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/ai#1448",
-      "source": "github",
-      "teams": [
-        "core-ai"
-      ],
-      "type": "pull",
-      "title": "Fix markdown contact links",
-      "url": "https://github.com/WordPress/ai/pull/1448",
-      "time": "2026-12-02T11:06:57.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/ai#1418",
-      "source": "github",
-      "teams": [
-        "core-ai"
-      ],
-      "type": "pull",
-      "title": "AI Request Logs: Show usage by plugin, theme, or core source",
-      "url": "https://github.com/WordPress/ai/pull/1418",
-      "time": "2026-12-02T07:26:47.000Z",
+      "time": "2026-12-02T21:02:15.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -14796,22 +14572,172 @@
       "type": "pull",
       "title": "Add a Wapuu-guided Get started guide with use cases to Settings > AI",
       "url": "https://github.com/WordPress/ai/pull/1365",
-      "time": "2026-12-01T20:40:26.000Z",
+      "time": "2026-12-02T20:52:48.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/ai#1423",
+      "id": "github:WordPress/ai#1470",
       "source": "github",
       "teams": [
         "core-ai"
       ],
       "type": "issue",
-      "title": "Markdown Feeds: long image URLs are split across lines",
-      "url": "https://github.com/WordPress/ai/issues/1423",
-      "time": "2026-12-01T19:48:47.000Z",
+      "title": "Release version 1.6.0",
+      "url": "https://github.com/WordPress/ai/issues/1470",
+      "time": "2026-12-02T20:52:37.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/ai#1004",
+      "source": "github",
+      "teams": [
+        "core-ai"
+      ],
+      "type": "pull",
+      "title": "Add the Global AI Workspace",
+      "url": "https://github.com/WordPress/ai/pull/1004",
+      "time": "2026-12-02T19:55:29.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/ai#1468",
+      "source": "github",
+      "teams": [
+        "core-ai"
+      ],
+      "type": "pull",
+      "title": "fix: update `wpai_stats_providers` hook to use class names instead of instances",
+      "url": "https://github.com/WordPress/ai/pull/1468",
+      "time": "2026-12-02T19:54:33.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/ai#338",
+      "source": "github",
+      "teams": [
+        "core-ai"
+      ],
+      "type": "issue",
+      "title": "New Experiments: Analytics-aware content and amplification recommendations",
+      "url": "https://github.com/WordPress/ai/issues/338",
+      "time": "2026-12-02T19:46:08.000Z",
+      "status": "open",
+      "ask": "join",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/ai#962",
+      "source": "github",
+      "teams": [
+        "core-ai"
+      ],
+      "type": "issue",
+      "title": "Tracking: Implement Embedding Support",
+      "url": "https://github.com/WordPress/ai/issues/962",
+      "time": "2026-12-02T19:45:26.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/ai#1331",
+      "source": "github",
+      "teams": [
+        "core-ai"
+      ],
+      "type": "issue",
+      "title": "Editorial Notes fail when \"Comment author must fill out name and email\" is enabled",
+      "url": "https://github.com/WordPress/ai/issues/1331",
+      "time": "2026-12-02T19:40:21.000Z",
+      "status": "open",
+      "ask": "join",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/ai#1446",
+      "source": "github",
+      "teams": [
+        "core-ai"
+      ],
+      "type": "issue",
+      "title": "Proposal: Contested-fit rubric + Playground one-command start in wordpress.org/llms.txt",
+      "url": "https://github.com/WordPress/ai/issues/1446",
+      "time": "2026-12-02T19:36:30.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/ai#1268",
+      "source": "github",
+      "teams": [
+        "core-ai"
+      ],
+      "type": "issue",
+      "title": "Content Translation: translated text loses its text color background and app links",
+      "url": "https://github.com/WordPress/ai/issues/1268",
+      "time": "2026-12-02T19:32:25.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/ai#1241",
+      "source": "github",
+      "teams": [
+        "core-ai"
+      ],
+      "type": "issue",
+      "title": "`core/content-query` author visibility counts published posts in post types that are not publicly viewable",
+      "url": "https://github.com/WordPress/ai/issues/1241",
+      "time": "2026-12-02T19:30:19.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/ai#1079",
+      "source": "github",
+      "teams": [
+        "core-ai"
+      ],
+      "type": "issue",
+      "title": "Rename Abilities prefix to either `core-experimental/*` or `ai/*` for future compatibility",
+      "url": "https://github.com/WordPress/ai/issues/1079",
+      "time": "2026-12-02T19:28:24.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/ai#1345",
+      "source": "github",
+      "teams": [
+        "core-ai"
+      ],
+      "type": "issue",
+      "title": "Workspace: require human approval for agents actions",
+      "url": "https://github.com/WordPress/ai/issues/1345",
+      "time": "2026-12-02T19:27:09.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -14826,7 +14752,142 @@
       "type": "pull",
       "title": "[php-wasm] Keep Playground's PHP settings in effect after a runtime restart",
       "url": "https://github.com/WordPress/wordpress-playground/pull/4831",
-      "time": "2026-12-02T17:05:16.000Z",
+      "time": "2026-12-02T21:22:11.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-playground#4837",
+      "source": "github",
+      "teams": [
+        "playground"
+      ],
+      "type": "pull",
+      "title": "[i18n] Translate the Blueprints JSON and the API Client page into Hindi",
+      "url": "https://github.com/WordPress/wordpress-playground/pull/4837",
+      "time": "2026-12-02T19:57:16.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-playground#4836",
+      "source": "github",
+      "teams": [
+        "playground"
+      ],
+      "type": "pull",
+      "title": "[i18n] Translate the Playground API Client page into Hindi",
+      "url": "https://github.com/WordPress/wordpress-playground/pull/4836",
+      "time": "2026-12-02T19:49:35.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-playground#4812",
+      "source": "github",
+      "teams": [
+        "playground"
+      ],
+      "type": "pull",
+      "title": "[i18n] Add Bengali translation for main/contributing/github-ui.md",
+      "url": "https://github.com/WordPress/wordpress-playground/pull/4812",
+      "time": "2026-12-02T19:45:19.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-playground#4833",
+      "source": "github",
+      "teams": [
+        "playground"
+      ],
+      "type": "pull",
+      "title": "Preserve PHP subprocess argument boundaries",
+      "url": "https://github.com/WordPress/wordpress-playground/pull/4833",
+      "time": "2026-12-02T19:23:08.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-playground#4597",
+      "source": "github",
+      "teams": [
+        "playground"
+      ],
+      "type": "pull",
+      "title": "Playground 4.x: use wasm for requests instead of the 3.x cli override",
+      "url": "https://github.com/WordPress/wordpress-playground/pull/4597",
+      "time": "2026-12-02T19:22:16.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-playground#4834",
+      "source": "github",
+      "teams": [
+        "playground"
+      ],
+      "type": "pull",
+      "title": "Docs: Add missing titles and descriptions to English pages",
+      "url": "https://github.com/WordPress/wordpress-playground/pull/4834",
+      "time": "2026-12-02T19:09:41.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-playground#2823",
+      "source": "github",
+      "teams": [
+        "playground"
+      ],
+      "type": "pull",
+      "title": "[website] Add support to internationalization",
+      "url": "https://github.com/WordPress/wordpress-playground/pull/2823",
+      "time": "2026-12-02T18:25:26.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-playground#4664",
+      "source": "github",
+      "teams": [
+        "playground"
+      ],
+      "type": "issue",
+      "title": "[Translation] Hindi translation progress tracker",
+      "url": "https://github.com/WordPress/wordpress-playground/issues/4664",
+      "time": "2026-12-02T18:24:28.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-playground#4733",
+      "source": "github",
+      "teams": [
+        "playground"
+      ],
+      "type": "pull",
+      "title": "[CLI] Reject requests with a foreign Host header",
+      "url": "https://github.com/WordPress/wordpress-playground/pull/4733",
+      "time": "2026-12-02T17:36:31.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -14893,21 +14954,6 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-playground#4597",
-      "source": "github",
-      "teams": [
-        "playground"
-      ],
-      "type": "pull",
-      "title": "[ php-wasm ] Report wasm as the SAPI name of web requests",
-      "url": "https://github.com/WordPress/wordpress-playground/pull/4597",
-      "time": "2026-12-02T15:30:43.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
       "id": "github:WordPress/wordpress-playground#4829",
       "source": "github",
       "teams": [
@@ -14918,126 +14964,6 @@
       "url": "https://github.com/WordPress/wordpress-playground/pull/4829",
       "time": "2026-12-02T14:44:58.000Z",
       "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-playground#4828",
-      "source": "github",
-      "teams": [
-        "playground"
-      ],
-      "type": "pull",
-      "title": "[i18n] Translate the APIs overview page into Hindi",
-      "url": "https://github.com/WordPress/wordpress-playground/pull/4828",
-      "time": "2026-12-02T14:18:41.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-playground#4664",
-      "source": "github",
-      "teams": [
-        "playground"
-      ],
-      "type": "issue",
-      "title": "[Translation] Hindi translation progress tracker",
-      "url": "https://github.com/WordPress/wordpress-playground/issues/4664",
-      "time": "2026-12-02T18:24:28.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-playground#4825",
-      "source": "github",
-      "teams": [
-        "playground"
-      ],
-      "type": "pull",
-      "title": "[Docs] Update the Asyncify test path and JSPI status",
-      "url": "https://github.com/WordPress/wordpress-playground/pull/4825",
-      "time": "2026-12-02T17:28:15.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-playground#4755",
-      "source": "github",
-      "teams": [
-        "playground"
-      ],
-      "type": "issue",
-      "title": "Idea: add a \"prototype/testing\" mode to Playground to minimize additional controls",
-      "url": "https://github.com/WordPress/wordpress-playground/issues/4755",
-      "time": "2026-12-02T10:54:54.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-playground#4823",
-      "source": "github",
-      "teams": [
-        "playground"
-      ],
-      "type": "pull",
-      "title": "[i18n] Update Japanese translations for web instance and about and build",
-      "url": "https://github.com/WordPress/wordpress-playground/pull/4823",
-      "time": "2026-12-02T10:02:32.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-playground#4822",
-      "source": "github",
-      "teams": [
-        "playground"
-      ],
-      "type": "pull",
-      "title": "Docs: Add Playground videos by Fellyph Cintra and Wes Theron",
-      "url": "https://github.com/WordPress/wordpress-playground/pull/4822",
-      "time": "2026-12-02T18:21:24.000Z",
-      "status": "closed",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-playground#4815",
-      "source": "github",
-      "teams": [
-        "playground"
-      ],
-      "type": "pull",
-      "title": "[i18n] Add Bengali translation for main/guides/php-frameworks.md",
-      "url": "https://github.com/WordPress/wordpress-playground/pull/4815",
-      "time": "2026-12-02T09:19:00.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-playground#4821",
-      "source": "github",
-      "teams": [
-        "playground"
-      ],
-      "type": "pull",
-      "title": "[i18n] Translate the Architecture iframe rendering page into Hindi",
-      "url": "https://github.com/WordPress/wordpress-playground/pull/4821",
-      "time": "2026-12-02T18:21:08.000Z",
-      "status": "closed",
       "ask": "none",
       "personas": [],
       "confidence": 1
@@ -15268,105 +15194,45 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/Learn#3709",
-      "source": "github",
-      "teams": [
-        "training"
-      ],
-      "type": "pull",
-      "title": "Bump the actions group across 1 directory with 3 updates",
-      "url": "https://github.com/WordPress/Learn/pull/3709",
-      "time": "2026-12-02T17:05:50.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/Learn#3758",
+      "id": "github:WordPress/Learn#3703",
       "source": "github",
       "teams": [
         "training"
       ],
       "type": "issue",
-      "title": "Run and document Office Hours on 25 November, 2026",
-      "url": "https://github.com/WordPress/Learn/issues/3758",
-      "time": "2026-12-02T15:08:27.000Z",
+      "title": "Spanish translation for Course \"Leading WordPress Education Programs\"",
+      "url": "https://github.com/WordPress/Learn/issues/3703",
+      "time": "2026-12-02T21:01:38.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/Learn#3770",
+      "id": "github:WordPress/Learn#3710",
       "source": "github",
       "teams": [
         "training"
       ],
       "type": "issue",
-      "title": "Feedback - Block dev environment lesson: Node 20 is EOL, Windows steps use a different nvm",
-      "url": "https://github.com/WordPress/Learn/issues/3770",
-      "time": "2026-12-02T00:54:10.000Z",
+      "title": "Feedback - Progression bug and content suggestion for AI-Powered WordPress course",
+      "url": "https://github.com/WordPress/Learn/issues/3710",
+      "time": "2026-12-02T21:01:23.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/Learn#3805",
+      "id": "github:WordPress/Learn#3711",
       "source": "github",
       "teams": [
         "training"
       ],
       "type": "issue",
-      "title": "Feedback - Learn sitemap omits all 44 courses, and the lessons archive stops at the newest 588 English lessons",
-      "url": "https://github.com/WordPress/Learn/issues/3805",
-      "time": "2026-12-01T22:59:36.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/Learn#3772",
-      "source": "github",
-      "teams": [
-        "training"
-      ],
-      "type": "issue",
-      "title": "Feedback - Duplicate course completion activities are displayed on user profiles",
-      "url": "https://github.com/WordPress/Learn/issues/3772",
-      "time": "2026-11-29T14:25:00.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/Learn#3803",
-      "source": "github",
-      "teams": [
-        "training"
-      ],
-      "type": "pull",
-      "title": "Import script: Save tutorial postmeta so imported tutorials show on the front end",
-      "url": "https://github.com/WordPress/Learn/pull/3803",
-      "time": "2026-11-28T08:38:22.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/Learn#3802",
-      "source": "github",
-      "teams": [
-        "training"
-      ],
-      "type": "pull",
-      "title": "Learn Theme: Make clear an account is only needed to track progress on preview lessons",
-      "url": "https://github.com/WordPress/Learn/pull/3802",
-      "time": "2026-11-28T08:37:27.000Z",
+      "title": "Spanish translation for \"What is a plugin?\"",
+      "url": "https://github.com/WordPress/Learn/issues/3711",
+      "time": "2026-12-02T21:00:27.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -15381,7 +15247,112 @@
       "type": "issue",
       "title": "Spanish Course Translation for \"Open source basics and WordPress\"",
       "url": "https://github.com/WordPress/Learn/issues/3713",
-      "time": "2026-11-27T19:57:00.000Z",
+      "time": "2026-12-02T20:59:28.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/Learn#3714",
+      "source": "github",
+      "teams": [
+        "training"
+      ],
+      "type": "issue",
+      "title": "Spanish translation for \"Open Source Principle 0: With many eyes, all bugs are shallow\"",
+      "url": "https://github.com/WordPress/Learn/issues/3714",
+      "time": "2026-12-02T20:58:37.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/Learn#3719",
+      "source": "github",
+      "teams": [
+        "training"
+      ],
+      "type": "issue",
+      "title": "Feedback - Learn WordPress website layout update",
+      "url": "https://github.com/WordPress/Learn/issues/3719",
+      "time": "2026-12-02T20:57:19.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/Learn#3721",
+      "source": "github",
+      "teams": [
+        "training"
+      ],
+      "type": "issue",
+      "title": "Bangla Translation for  \"Overview of WordPress block theme terms and hierarchy\"",
+      "url": "https://github.com/WordPress/Learn/issues/3721",
+      "time": "2026-12-02T20:55:24.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/Learn#3722",
+      "source": "github",
+      "teams": [
+        "training"
+      ],
+      "type": "issue",
+      "title": "Bangla Translation for \"Finding a block theme for your design needs\"",
+      "url": "https://github.com/WordPress/Learn/issues/3722",
+      "time": "2026-12-02T20:55:00.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/Learn#3725",
+      "source": "github",
+      "teams": [
+        "training"
+      ],
+      "type": "issue",
+      "title": "Spanish translation for \"Open Source Principle 1: Release early, release often\"",
+      "url": "https://github.com/WordPress/Learn/issues/3725",
+      "time": "2026-12-02T20:54:37.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/Learn#3726",
+      "source": "github",
+      "teams": [
+        "training"
+      ],
+      "type": "issue",
+      "title": "Spanish translation for \"Open Source Principle 2: Scratching a “personal itch”\"",
+      "url": "https://github.com/WordPress/Learn/issues/3726",
+      "time": "2026-12-02T20:54:25.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/Learn#3724",
+      "source": "github",
+      "teams": [
+        "training"
+      ],
+      "type": "issue",
+      "title": "Bengali translation for \"The WordPress Ecosystem\"",
+      "url": "https://github.com/WordPress/Learn/issues/3724",
+      "time": "2026-12-02T20:54:12.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -15396,52 +15367,7 @@
       "type": "issue",
       "title": "Spanish translation for \"Open Source Principle 3: Egoless participation\"",
       "url": "https://github.com/WordPress/Learn/issues/3733",
-      "time": "2026-11-27T18:26:14.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/Learn#3801",
-      "source": "github",
-      "teams": [
-        "training"
-      ],
-      "type": "pull",
-      "title": "Courses: Remove duplicate archive_language query filter",
-      "url": "https://github.com/WordPress/Learn/pull/3801",
-      "time": "2026-11-27T18:22:12.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/Learn#3800",
-      "source": "github",
-      "teams": [
-        "training"
-      ],
-      "type": "pull",
-      "title": "Courses: Stop course pages from stalling on the average grade query",
-      "url": "https://github.com/WordPress/Learn/pull/3800",
-      "time": "2026-11-27T08:44:38.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/Learn#3799",
-      "source": "github",
-      "teams": [
-        "training"
-      ],
-      "type": "pull",
-      "title": "Learn Theme: Send footer resource links to each locale's own docs and forums",
-      "url": "https://github.com/WordPress/Learn/pull/3799",
-      "time": "2026-11-27T08:38:03.000Z",
+      "time": "2026-12-02T20:51:37.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -15456,37 +15382,37 @@
       "type": "issue",
       "title": "Spanish translation for \"The WordPress Ecosystem\"",
       "url": "https://github.com/WordPress/Learn/issues/3735",
-      "time": "2026-11-27T02:45:21.000Z",
+      "time": "2026-12-02T20:51:10.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/Learn#3703",
+      "id": "github:WordPress/Learn#3736",
       "source": "github",
       "teams": [
         "training"
       ],
       "type": "issue",
-      "title": "Spanish translation for Course \"Leading WordPress Education Programs\"",
-      "url": "https://github.com/WordPress/Learn/issues/3703",
-      "time": "2026-11-26T22:32:29.000Z",
+      "title": "Spanish translation for \"Principles of Free Software and the WordPress project\"",
+      "url": "https://github.com/WordPress/Learn/issues/3736",
+      "time": "2026-12-02T20:50:46.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/Learn#3771",
+      "id": "github:WordPress/Learn#3739",
       "source": "github",
       "teams": [
         "training"
       ],
       "type": "issue",
-      "title": "Spanish translation for \"What is WordPress AI\"",
-      "url": "https://github.com/WordPress/Learn/issues/3771",
-      "time": "2026-11-26T17:57:51.000Z",
+      "title": "Spanish translation for \"Behavioral expectations\"",
+      "url": "https://github.com/WordPress/Learn/issues/3739",
+      "time": "2026-12-02T20:50:10.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -15647,6 +15573,28 @@
     }
   ],
   "tickets": [
+    {
+      "id": 66897,
+      "title": "Random content: /random/?post_type=X returns a 200 home listing for post types that can't be randomized",
+      "url": "https://core.trac.wordpress.org/ticket/66897",
+      "status": "assigned",
+      "type": "defect (bug)",
+      "priority": "normal",
+      "milestone": "7.2",
+      "component": "Rewrite Rules",
+      "owner": "jorbin"
+    },
+    {
+      "id": 66916,
+      "title": "KSES: Avoid creating ignored special atomic elements.",
+      "url": "https://core.trac.wordpress.org/ticket/66916",
+      "status": "reopened",
+      "type": "defect (bug)",
+      "priority": "normal",
+      "milestone": "7.2",
+      "component": "HTML API",
+      "owner": "dmsnell"
+    },
     {
       "id": 65700,
       "title": "Comments: wp_insert_comment() and wp_update_comment() don't encode emoji for utf8mb3 columns like wp_insert_post() does",
