@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T12:24:26.746Z",
+  "generatedAt": "2026-12-05T15:20:14.714Z",
   "items": [
     {
       "id": "make:core:127495",
@@ -2007,6 +2007,20 @@
       "confidence": 1
     },
     {
+      "id": "make:polyglots:77454",
+      "source": "make",
+      "teams": [
+        "polyglots"
+      ],
+      "type": "post",
+      "title": "GTE Request for Chinese (Taiwan) – zh_TW",
+      "url": "https://make.wordpress.org/polyglots/2026/12/05/gte-request-for-chinese-taiwan-zh_tw/",
+      "time": "2026-12-05T13:35:21Z",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "make:polyglots:77450",
       "source": "make",
       "teams": [
@@ -2408,20 +2422,6 @@
       "title": "PTE Request for Tasvira (Persian…",
       "url": "https://make.wordpress.org/polyglots/2026/12/04/pte-request-for-tasvira-persian/",
       "time": "2026-12-04T10:18:48Z",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "make:polyglots:77333",
-      "source": "make",
-      "teams": [
-        "polyglots"
-      ],
-      "type": "post",
-      "title": "PTE Request for Bentostudio Antispam for CF7",
-      "url": "https://make.wordpress.org/polyglots/2026/12/04/pte-request-for-bentostudio-antispam-for-cf7/",
-      "time": "2026-12-04T10:11:18Z",
       "ask": "none",
       "personas": [],
       "confidence": 1
@@ -10575,6 +10575,20 @@
       "ask": "none",
       "personas": [],
       "confidence": 1,
+      "time": "2026-12-05T15:08:45.000Z",
+      "id": "trac:core:changeset:65937",
+      "type": "commit",
+      "title": "[65937] Tests: Set the current page in admin page existence tests.  Set ...",
+      "url": "https://core.trac.wordpress.org/changeset/65937"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
       "time": "2026-12-05T03:04:09.000Z",
       "id": "trac:core:ticket:66145",
       "type": "ticket",
@@ -11803,21 +11817,6 @@
       "type": "commit",
       "title": "[65899] Tests: Rename taxonomy, upload and attachment test classes.  Match the ...",
       "url": "https://core.trac.wordpress.org/changeset/65899"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-12-03T19:09:33.000Z",
-      "id": "trac:core:ticket:66831",
-      "type": "ticket",
-      "title": "#66831 Add unit tests for wp_admin_css()",
-      "status": "closed",
-      "url": "https://core.trac.wordpress.org/ticket/66831#comment:5"
     },
     {
       "source": "trac",
@@ -13074,6 +13073,186 @@
       "url": "https://meta.trac.wordpress.org/ticket/6033#comment:6"
     },
     {
+      "id": "github:WordPress/wordpress-develop#15382",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Build/Test Tools: Test the whole plugin directory locally against a baseline.",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/15382",
+      "time": "2026-12-05T14:54:28.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#16499",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Tests: Rename thirteen user test classes for the functions they cover.",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16499",
+      "time": "2026-12-05T14:48:18.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#16498",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Tests: Rename three dependencies test classes for the functions they cover.",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16498",
+      "time": "2026-12-05T14:48:13.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#16527",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "`Tests/connectors`: Rename remaining connectors test classes to end with Test",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16527",
+      "time": "2026-12-05T14:46:05.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#16524",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "`Tests/compat`: Rename remaining compat test classes to end with Test",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16524",
+      "time": "2026-12-05T14:46:02.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#16526",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "`Tests/block-processor`: Rename block-processor test classes to end with Test",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16526",
+      "time": "2026-12-05T14:44:55.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#16525",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "`Tests/customize`: Rename five customize test classes to end with Test",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16525",
+      "time": "2026-12-05T14:44:51.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#16523",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "`Tests/speculative-loading`: Rename remaining speculative-loading test classes to end with Test",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16523",
+      "time": "2026-12-05T14:44:41.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#16522",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "`Tests/db`: Rename db test classes to end with Test",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16522",
+      "time": "2026-12-05T14:44:37.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#16521",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "`Tests/load`: Rename load test classes to end with Test",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16521",
+      "time": "2026-12-05T14:44:31.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#16533",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Code Quality: Fix the undefined `preview` action in `WP_Themes_List_Table`",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16533",
+      "time": "2026-12-05T14:23:15.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#15206",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Editor: Stop loading block content styles outside the post editor canvas",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/15206",
+      "time": "2026-12-05T13:10:13.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/wordpress-develop#4843",
       "source": "github",
       "teams": [
@@ -13083,21 +13262,6 @@
       "title": "Prefetch editor from the Posts page",
       "url": "https://github.com/WordPress/wordpress-develop/pull/4843",
       "time": "2026-12-05T06:49:39.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#16532",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Tests: Set `$pagenow` before the admin page existence tests.",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16532",
-      "time": "2026-12-05T06:44:49.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13134,240 +13298,90 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#15835",
+      "id": "github:WordPress/gutenberg#81189",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
       ],
-      "type": "pull",
-      "title": "REST API: Add parsed blocks to the post content field.",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/15835",
-      "time": "2026-12-04T20:15:16.000Z",
+      "type": "issue",
+      "title": "Interactivity API: Add a public API to render/hydrate HTML inserted into the live DOM",
+      "url": "https://github.com/WordPress/gutenberg/issues/81189",
+      "time": "2026-12-05T15:16:33.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#12415",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Themes: Don't return anchor tag if link is empty in get_the_author_post_link()",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/12415",
-      "time": "2026-12-04T20:00:49.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#15382",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Build/Test Tools: Test the whole plugin directory locally against a baseline.",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/15382",
-      "time": "2026-12-04T19:11:17.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#12311",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Comments: Introduce a register_comment_type() API",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/12311",
-      "time": "2026-12-04T19:08:33.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#16461",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Build/Test Tools: Refine the plugin compatibility workflow.",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16461",
-      "time": "2026-12-04T19:05:52.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#12310",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Comments: Add filter for comment types excluded from queries by default",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/12310",
-      "time": "2026-12-04T19:01:27.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#16499",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Tests: Rename thirteen user test classes for the functions they cover.",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16499",
-      "time": "2026-12-04T18:59:00.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#16498",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Tests: Rename three dependencies test classes for the functions they cover.",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16498",
-      "time": "2026-12-04T18:58:52.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#16530",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "30581 - wp_get_canonical_url uses scheme from home option",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16530",
-      "time": "2026-12-04T18:56:24.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#16464",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "KSES: Expand support for NOSCRIPT element.",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16464",
-      "time": "2026-12-04T18:34:15.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#16529",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Administration: Preserve the row selection after Quick Edit.",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16529",
-      "time": "2026-12-04T18:00:56.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88033",
+      "id": "github:WordPress/gutenberg#88060",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Site Editor: Keep the focused sidebar item visible below the title",
-      "url": "https://github.com/WordPress/gutenberg/pull/88033",
-      "time": "2026-12-05T12:24:24.000Z",
+      "title": "Edit Post: Convert store leaves and utilities to TypeScript",
+      "url": "https://github.com/WordPress/gutenberg/pull/88060",
+      "time": "2026-12-05T15:14:12.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#87986",
+      "id": "github:WordPress/gutenberg#87185",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Editor: Convert collab-sidebar UI components to TypeScript",
-      "url": "https://github.com/WordPress/gutenberg/pull/87986",
-      "time": "2026-12-05T12:22:52.000Z",
+      "title": "Block Directory: Encode the search term in the search request",
+      "url": "https://github.com/WordPress/gutenberg/pull/87185",
+      "time": "2026-12-05T15:08:38.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#88055",
+      "id": "github:WordPress/gutenberg#88045",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Editor: Don't show \"Document not found\" while the Document Bar's document loads",
-      "url": "https://github.com/WordPress/gutenberg/pull/88055",
-      "time": "2026-12-05T12:22:45.000Z",
+      "title": "AnglePickerControl: Show the indicator in forced colors mode",
+      "url": "https://github.com/WordPress/gutenberg/pull/88045",
+      "time": "2026-12-05T14:51:43.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#88052",
+      "id": "github:WordPress/gutenberg#87925",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Tabs: Use borders to draw the indicator in both orientations",
-      "url": "https://github.com/WordPress/gutenberg/pull/88052",
-      "time": "2026-12-05T12:22:32.000Z",
+      "title": "Fix test:e2e:watch script to use debug UI",
+      "url": "https://github.com/WordPress/gutenberg/pull/87925",
+      "time": "2026-12-05T14:50:57.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#88046",
+      "id": "github:WordPress/gutenberg#88043",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Image: Keep a one-line lightbox caption from scrolling",
-      "url": "https://github.com/WordPress/gutenberg/pull/88046",
-      "time": "2026-12-05T12:22:30.000Z",
+      "title": "Components: Show CircularOptionPicker swatch colors in forced colors mode",
+      "url": "https://github.com/WordPress/gutenberg/pull/88043",
+      "time": "2026-12-05T14:30:14.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13382,9 +13396,99 @@
       "type": "issue",
       "title": "Convert packages to TypeScript",
       "url": "https://github.com/WordPress/gutenberg/issues/67691",
-      "time": "2026-12-05T12:15:55.000Z",
+      "time": "2026-12-05T14:00:24.000Z",
       "status": "open",
       "ask": "join",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88059",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "ComboboxControl: Select on Enter only an option the list shows",
+      "url": "https://github.com/WordPress/gutenberg/pull/88059",
+      "time": "2026-12-05T13:42:04.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88057",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "ComboboxControl: Enter selects an option that the suggestions list does not show",
+      "url": "https://github.com/WordPress/gutenberg/issues/88057",
+      "time": "2026-12-05T13:40:16.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#86011",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Post Editor: Stop loading content styles outside the canvas",
+      "url": "https://github.com/WordPress/gutenberg/pull/86011",
+      "time": "2026-12-05T13:30:02.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88056",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Docs: Split the Interactivity API reference into focused pages",
+      "url": "https://github.com/WordPress/gutenberg/pull/88056",
+      "time": "2026-12-05T13:29:10.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#62920",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Docs: Interactivity API - Split \"API Reference\" page in 5 subsections: Directives, Store, Server API, Client APIs and Router",
+      "url": "https://github.com/WordPress/gutenberg/issues/62920",
+      "time": "2026-12-05T13:28:46.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88052",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Tabs: Unify the indicator as a border using the WPDS border width token",
+      "url": "https://github.com/WordPress/gutenberg/pull/88052",
+      "time": "2026-12-05T13:26:47.000Z",
+      "status": "open",
+      "ask": "none",
       "personas": [],
       "confidence": 1
     },
@@ -13397,127 +13501,22 @@
       "type": "pull",
       "title": "Editor: Use closeButtonLabel for the start template options modal",
       "url": "https://github.com/WordPress/gutenberg/pull/88054",
-      "time": "2026-12-05T12:15:35.000Z",
+      "time": "2026-12-05T13:07:29.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#87212",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Cover: Apply overlay contrast to unstyled buttons",
-      "url": "https://github.com/WordPress/gutenberg/pull/87212",
-      "time": "2026-12-05T11:53:30.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88053",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Navigation: pass block context to inner blocks filter",
-      "url": "https://github.com/WordPress/gutenberg/pull/88053",
-      "time": "2026-12-05T11:46:08.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88015",
+      "id": "github:WordPress/gutenberg#66416",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "issue",
-      "title": "Navigation block: Pass the menu and block attributes to `block_core_navigation_render_inner_blocks`",
-      "url": "https://github.com/WordPress/gutenberg/issues/88015",
-      "time": "2026-12-05T11:37:07.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88042",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Image: Use the native dialog element for the lightbox",
-      "url": "https://github.com/WordPress/gutenberg/pull/88042",
-      "time": "2026-12-05T11:18:42.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#71911",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Terms Query block: nesting & inheritance",
-      "url": "https://github.com/WordPress/gutenberg/issues/71911",
-      "time": "2026-12-05T10:54:10.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#87912",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Removing the last block in an unmodified container removes the container",
-      "url": "https://github.com/WordPress/gutenberg/issues/87912",
-      "time": "2026-12-05T10:52:29.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#87990",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Editor: Convert provider, sidebar, and template content panel to TypeScript",
-      "url": "https://github.com/WordPress/gutenberg/pull/87990",
-      "time": "2026-12-05T10:42:06.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#87989",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Editor: Convert provider hooks, local autosave monitor, and tests to TypeScript",
-      "url": "https://github.com/WordPress/gutenberg/pull/87989",
-      "time": "2026-12-05T10:42:04.000Z",
+      "title": "[Block] Submenu: theme.json styles for color, border-color and background color are overwritten by defaults",
+      "url": "https://github.com/WordPress/gutenberg/issues/66416",
+      "time": "2026-12-05T13:03:20.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
