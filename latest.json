@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T21:20:11.341Z",
+  "generatedAt": "2026-12-06T00:41:50.491Z",
   "items": [
     {
       "id": "make:core:127495",
@@ -10546,6 +10546,50 @@
       "ask": "none",
       "personas": [],
       "confidence": 1,
+      "time": "2026-12-05T23:48:09.000Z",
+      "id": "trac:core:ticket:66619",
+      "type": "ticket",
+      "title": "#66619 Tests: Add unit test coverage for wp_image_matches_ratio()",
+      "status": "closed",
+      "url": "https://core.trac.wordpress.org/ticket/66619#comment:4"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
+      "time": "2026-12-05T23:48:09.000Z",
+      "id": "trac:core:changeset:65942",
+      "type": "commit",
+      "title": "[65942] Tests: Cover `wp_image_matches_ratio()`.  Verify: - Testing identical ...",
+      "url": "https://core.trac.wordpress.org/changeset/65942"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
+      "time": "2026-12-05T23:46:52.000Z",
+      "id": "trac:core:ticket:66941",
+      "type": "ticket",
+      "title": "#66941 Update to PHPMailer 7.3.1",
+      "status": "reopened",
+      "url": "https://core.trac.wordpress.org/ticket/66941#comment:4"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
       "time": "2026-12-05T18:45:35.000Z",
       "id": "trac:core:changeset:65941",
       "type": "commit",
@@ -10652,21 +10696,6 @@
       "title": "#66139 Build/Test Tools: Prepare for GitHub's default block on ...",
       "status": "closed",
       "url": "https://core.trac.wordpress.org/ticket/66139#comment:12"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-12-04T23:53:03.000Z",
-      "id": "trac:core:ticket:66941",
-      "type": "ticket",
-      "title": "#66941 Update to PHPMailer 7.3.1",
-      "status": "closed",
-      "url": "https://core.trac.wordpress.org/ticket/66941#comment:3"
     },
     {
       "source": "trac",
@@ -11742,50 +11771,6 @@
       "title": "#66673 KSES: Shortcode examples in Code blocks run after saving",
       "status": "reopened",
       "url": "https://core.trac.wordpress.org/ticket/66673#comment:14"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-12-03T20:08:01.000Z",
-      "id": "trac:core:changeset:65901",
-      "type": "commit",
-      "title": "[65901] KSES: Normalize text content while preserving escaped characters.  ...",
-      "url": "https://core.trac.wordpress.org/changeset/65901"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-12-03T19:40:32.000Z",
-      "id": "trac:core:ticket:66924",
-      "type": "ticket",
-      "title": "#66924 Build/Test Tools: Test the whole plugin directory locally against a ...",
-      "status": "created",
-      "url": "https://core.trac.wordpress.org/ticket/66924"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-12-03T19:35:29.000Z",
-      "id": "trac:core:ticket:66923",
-      "type": "ticket",
-      "title": "#66923 WP_REST_View_Config_Controller omits minLength => 1 validation on kind ...",
-      "status": "created",
-      "url": "https://core.trac.wordpress.org/ticket/66923"
     },
     {
       "source": "trac",
@@ -13027,19 +13012,19 @@
       "url": "https://meta.trac.wordpress.org/ticket/8509"
     },
     {
-      "source": "trac",
+      "id": "github:WordPress/wordpress-develop#16535",
+      "source": "github",
       "teams": [
-        "meta"
+        "core"
       ],
+      "type": "pull",
+      "title": "Build/Test Tools: Restore Docker image pull retries for older branches in PHPUnit v3 workflow",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16535",
+      "time": "2026-12-06T00:41:15.000Z",
+      "status": "open",
       "ask": "none",
       "personas": [],
-      "confidence": 1,
-      "time": "2026-11-21T21:02:38.000Z",
-      "id": "trac:meta:ticket:6033",
-      "type": "ticket",
-      "title": "#6033 With every major language pack release, translations credit disappears ...",
-      "status": "closed",
-      "url": "https://meta.trac.wordpress.org/ticket/6033#comment:6"
+      "confidence": 1
     },
     {
       "id": "github:WordPress/wordpress-develop#16534",
@@ -13252,15 +13237,90 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#12311",
+      "id": "github:WordPress/gutenberg#88073",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
       ],
       "type": "pull",
-      "title": "Comments: Introduce a register_comment_type() API",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/12311",
-      "time": "2026-12-04T19:08:33.000Z",
+      "title": "Tabs: move tab list into context and stabilize instance IDs",
+      "url": "https://github.com/WordPress/gutenberg/pull/88073",
+      "time": "2026-12-06T00:16:16.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#83720",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "7.2 Video Featurettes",
+      "url": "https://github.com/WordPress/gutenberg/issues/83720",
+      "time": "2026-12-06T00:11:31.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#83719",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "7.2 release highlight grid (visual asset)",
+      "url": "https://github.com/WordPress/gutenberg/issues/83719",
+      "time": "2026-12-06T00:05:04.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88074",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Make Social Icons URLs editable in the block settings sidebar",
+      "url": "https://github.com/WordPress/gutenberg/issues/88074",
+      "time": "2026-12-05T23:48:33.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#77257",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Social Icons Block: Add missing creator platform icons  and custom SVG upload support",
+      "url": "https://github.com/WordPress/gutenberg/issues/77257",
+      "time": "2026-12-05T23:16:30.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#81189",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Interactivity API: Add a public API to render/hydrate HTML inserted into the live DOM",
+      "url": "https://github.com/WordPress/gutenberg/issues/81189",
+      "time": "2026-12-05T23:10:36.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13276,21 +13336,6 @@
       "title": "Fix: Image lightbox shrinks when a phone is rotated to landscape",
       "url": "https://github.com/WordPress/gutenberg/pull/82825",
       "time": "2026-12-05T20:36:52.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#81189",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Interactivity API: Add a public API to render/hydrate HTML inserted into the live DOM",
-      "url": "https://github.com/WordPress/gutenberg/issues/81189",
-      "time": "2026-12-05T19:51:20.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13411,81 +13456,6 @@
       "title": "Add underline button to rich text formatting toolbar",
       "url": "https://github.com/WordPress/gutenberg/pull/78561",
       "time": "2026-12-05T17:43:55.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88069",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Client-side media: Full-size HDR JPEG gain map stays unrotated on upload",
-      "url": "https://github.com/WordPress/gutenberg/issues/88069",
-      "time": "2026-12-05T17:10:17.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#79559",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Client-side media: HDR color metadata (NCLX/CICP, CLLI) stripped from AVIF output",
-      "url": "https://github.com/WordPress/gutenberg/issues/79559",
-      "time": "2026-12-05T17:02:57.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#67691",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Convert packages to TypeScript",
-      "url": "https://github.com/WordPress/gutenberg/issues/67691",
-      "time": "2026-12-05T16:24:34.000Z",
-      "status": "open",
-      "ask": "join",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88063",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "BorderBoxControl: Keep split controls on their physical sides in RTL",
-      "url": "https://github.com/WordPress/gutenberg/pull/88063",
-      "time": "2026-12-05T15:41:23.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#64512",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "[RTL] Control box incorrectly positioned and affects wrong border in RTL installations",
-      "url": "https://github.com/WordPress/gutenberg/issues/64512",
-      "time": "2026-12-05T15:31:57.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13942,6 +13912,21 @@
       "confidence": 1
     },
     {
+      "id": "github:WordPress/wordpress-playground#4755",
+      "source": "github",
+      "teams": [
+        "playground"
+      ],
+      "type": "issue",
+      "title": "Idea: add a \"prototype/testing\" mode to Playground to minimize additional controls",
+      "url": "https://github.com/WordPress/wordpress-playground/issues/4755",
+      "time": "2026-12-06T00:09:49.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/wordpress-playground#4664",
       "source": "github",
       "teams": [
@@ -14152,15 +14137,15 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-playground#4755",
+      "id": "github:WordPress/openverse#255",
       "source": "github",
       "teams": [
-        "playground"
+        "openverse"
       ],
       "type": "issue",
-      "title": "Idea: add a \"prototype/testing\" mode to Playground to minimize additional controls",
-      "url": "https://github.com/WordPress/wordpress-playground/issues/4755",
-      "time": "2026-12-05T03:31:01.000Z",
+      "title": "Dependency Dashboard",
+      "url": "https://github.com/WordPress/openverse/issues/255",
+      "time": "2026-12-06T00:29:14.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -14176,21 +14161,6 @@
       "title": "[Source Suggestion] Insert source name here",
       "url": "https://github.com/WordPress/openverse/issues/5907",
       "time": "2026-12-05T20:05:27.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/openverse#255",
-      "source": "github",
-      "teams": [
-        "openverse"
-      ],
-      "type": "issue",
-      "title": "Dependency Dashboard",
-      "url": "https://github.com/WordPress/openverse/issues/255",
-      "time": "2026-12-05T18:13:25.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -14386,6 +14356,21 @@
       "title": "License icons in the error page illustration credit have no alt attribute",
       "url": "https://github.com/WordPress/openverse/issues/5656",
       "time": "2026-11-26T17:52:02.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/Learn#3812",
+      "source": "github",
+      "teams": [
+        "training"
+      ],
+      "type": "issue",
+      "title": "Spanish translation for \"Installing the AI Plugin and Connecting a Provider\"",
+      "url": "https://github.com/WordPress/Learn/issues/3812",
+      "time": "2026-12-05T21:45:35.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -14598,21 +14583,6 @@
       "time": "2026-12-03T07:13:48.000Z",
       "status": "open",
       "ask": "join",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/Learn#3686",
-      "source": "github",
-      "teams": [
-        "training"
-      ],
-      "type": "issue",
-      "title": "Feedback - free AI APIs on AI Powered WordPress course",
-      "url": "https://github.com/WordPress/Learn/issues/3686",
-      "time": "2026-12-03T07:12:43.000Z",
-      "status": "open",
-      "ask": "none",
       "personas": [],
       "confidence": 1
     }
