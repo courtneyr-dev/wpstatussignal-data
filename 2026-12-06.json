@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T03:23:39.266Z",
+  "generatedAt": "2026-12-06T06:27:31.491Z",
   "items": [
     {
       "id": "make:core:127495",
@@ -10546,6 +10546,21 @@
       "ask": "none",
       "personas": [],
       "confidence": 1,
+      "time": "2026-12-06T05:16:38.000Z",
+      "id": "trac:core:ticket:58801",
+      "type": "ticket",
+      "title": "#58801 Prefetch Block Editor from Posts page",
+      "status": "closed",
+      "url": "https://core.trac.wordpress.org/ticket/58801#comment:13"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
       "time": "2026-12-05T23:48:09.000Z",
       "id": "trac:core:ticket:66619",
       "type": "ticket",
@@ -11756,21 +11771,6 @@
       "type": "commit",
       "title": "[65902] KSES: Avoid creating ignored special atomic elements.  There are ...",
       "url": "https://core.trac.wordpress.org/changeset/65902"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-12-03T20:10:32.000Z",
-      "id": "trac:core:ticket:66673",
-      "type": "ticket",
-      "title": "#66673 KSES: Shortcode examples in Code blocks run after saving",
-      "status": "reopened",
-      "url": "https://core.trac.wordpress.org/ticket/66673#comment:14"
     },
     {
       "source": "trac",
@@ -13012,6 +13012,36 @@
       "url": "https://meta.trac.wordpress.org/ticket/8509"
     },
     {
+      "id": "github:WordPress/wordpress-develop#16526",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "`Tests/block-processor`: Rename block-processor test classes to end with Test",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16526",
+      "time": "2026-12-06T05:12:44.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#16537",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Tests: Rename the remaining filesystem test classes.",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16537",
+      "time": "2026-12-06T05:09:35.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/wordpress-develop#16536",
       "source": "github",
       "teams": [
@@ -13147,21 +13177,6 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#16526",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "`Tests/block-processor`: Rename block-processor test classes to end with Test",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16526",
-      "time": "2026-12-05T14:44:55.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
       "id": "github:WordPress/wordpress-develop#16533",
       "source": "github",
       "teams": [
@@ -13222,15 +13237,105 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#15835",
+      "id": "github:WordPress/gutenberg#84428",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
       ],
       "type": "pull",
-      "title": "REST API: Add parsed blocks to the post content field.",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/15835",
-      "time": "2026-12-04T20:15:16.000Z",
+      "title": "Block Editor: Include resolved bound content when copying blocks",
+      "url": "https://github.com/WordPress/gutenberg/pull/84428",
+      "time": "2026-12-06T06:20:08.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#85365",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Post Title: Preserve literal Markdown when pasting text",
+      "url": "https://github.com/WordPress/gutenberg/pull/85365",
+      "time": "2026-12-06T06:19:27.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#85497",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Style Book: Align keyboard focus with the header layout",
+      "url": "https://github.com/WordPress/gutenberg/pull/85497",
+      "time": "2026-12-06T06:19:01.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#85438",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Post Terms: Filter inserter variations by the insertion post type",
+      "url": "https://github.com/WordPress/gutenberg/pull/85438",
+      "time": "2026-12-06T06:18:10.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#86850",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Focus the post title when entering the Code Editor",
+      "url": "https://github.com/WordPress/gutenberg/pull/86850",
+      "time": "2026-12-06T06:16:01.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#85056",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Editor: Open the save panel for synced pattern changes",
+      "url": "https://github.com/WordPress/gutenberg/pull/85056",
+      "time": "2026-12-06T06:14:22.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88050",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Cover: Don't emit aspect-ratio unset when unused",
+      "url": "https://github.com/WordPress/gutenberg/pull/88050",
+      "time": "2026-12-06T06:11:23.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13245,52 +13350,7 @@
       "type": "pull",
       "title": "Edit Site: Convert layout helpers and resizable frame to TypeScript",
       "url": "https://github.com/WordPress/gutenberg/pull/88081",
-      "time": "2026-12-06T03:03:48.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88069",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Client-side media: Full-size HDR JPEG gain map stays unrotated on upload",
-      "url": "https://github.com/WordPress/gutenberg/issues/88069",
-      "time": "2026-12-06T03:02:59.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88083",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Vips: Rotate attached UltraHDR gain map alongside base image in rotateImage()",
-      "url": "https://github.com/WordPress/gutenberg/pull/88083",
-      "time": "2026-12-06T03:02:57.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88080",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Edit Site: Convert leaf components and hooks to TypeScript",
-      "url": "https://github.com/WordPress/gutenberg/pull/88080",
-      "time": "2026-12-06T03:02:46.000Z",
+      "time": "2026-12-06T06:09:21.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13305,7 +13365,7 @@
       "type": "pull",
       "title": "Edit Site: Convert sidebar leaf components to TypeScript",
       "url": "https://github.com/WordPress/gutenberg/pull/88079",
-      "time": "2026-12-06T03:02:45.000Z",
+      "time": "2026-12-06T06:07:43.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13320,7 +13380,22 @@
       "type": "pull",
       "title": "Edit Site: Convert store actions and index to TypeScript",
       "url": "https://github.com/WordPress/gutenberg/pull/88078",
-      "time": "2026-12-06T03:02:11.000Z",
+      "time": "2026-12-06T06:07:33.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88080",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Edit Site: Convert leaf components and hooks to TypeScript",
+      "url": "https://github.com/WordPress/gutenberg/pull/88080",
+      "time": "2026-12-06T06:07:26.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13335,22 +13410,7 @@
       "type": "pull",
       "title": "Edit Site: Convert store selectors to TypeScript",
       "url": "https://github.com/WordPress/gutenberg/pull/88076",
-      "time": "2026-12-06T02:56:40.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88082",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Query Loop: Show hand-picked posts (`include`) on the front end",
-      "url": "https://github.com/WordPress/gutenberg/pull/88082",
-      "time": "2026-12-06T02:51:58.000Z",
+      "time": "2026-12-06T06:07:07.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13365,22 +13425,7 @@
       "type": "pull",
       "title": "Edit Site: Convert store leaves and utilities to TypeScript",
       "url": "https://github.com/WordPress/gutenberg/pull/88075",
-      "time": "2026-12-06T02:37:16.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88072",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Query Loop: Hand-picked posts (`include`) show in the editor but are ignored on the front end",
-      "url": "https://github.com/WordPress/gutenberg/issues/88072",
-      "time": "2026-12-06T02:29:07.000Z",
+      "time": "2026-12-06T06:06:16.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13395,67 +13440,22 @@
       "type": "issue",
       "title": "Convert packages to TypeScript",
       "url": "https://github.com/WordPress/gutenberg/issues/67691",
-      "time": "2026-12-06T01:00:32.000Z",
+      "time": "2026-12-06T05:38:23.000Z",
       "status": "open",
       "ask": "join",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#88073",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Tabs: move tab list into context and stabilize instance IDs",
-      "url": "https://github.com/WordPress/gutenberg/pull/88073",
-      "time": "2026-12-06T00:16:16.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#83720",
+      "id": "github:WordPress/gutenberg#88069",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "issue",
-      "title": "7.2 Video Featurettes",
-      "url": "https://github.com/WordPress/gutenberg/issues/83720",
-      "time": "2026-12-06T00:11:31.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#83730",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "7.2 Microsite",
-      "url": "https://github.com/WordPress/gutenberg/issues/83730",
-      "time": "2026-12-06T00:08:00.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#83719",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "7.2 release highlight grid (visual asset)",
-      "url": "https://github.com/WordPress/gutenberg/issues/83719",
-      "time": "2026-12-06T00:05:04.000Z",
+      "title": "Client-side media: Full-size HDR JPEG gain map stays unrotated on upload",
+      "url": "https://github.com/WordPress/gutenberg/issues/88069",
+      "time": "2026-12-06T03:02:59.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13912,6 +13912,21 @@
       "confidence": 1
     },
     {
+      "id": "github:WordPress/wordpress-playground#4868",
+      "source": "github",
+      "teams": [
+        "playground"
+      ],
+      "type": "pull",
+      "title": "Add the Props Bot workflow",
+      "url": "https://github.com/WordPress/wordpress-playground/pull/4868",
+      "time": "2026-12-06T06:25:07.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/wordpress-playground#4755",
       "source": "github",
       "teams": [
@@ -14122,21 +14137,6 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-playground#4857",
-      "source": "github",
-      "teams": [
-        "playground"
-      ],
-      "type": "issue",
-      "title": "core-pr previews fail to boot: \"Failed to download WordPress ZIP (HTTP 400)\"",
-      "url": "https://github.com/WordPress/wordpress-playground/issues/4857",
-      "time": "2026-12-05T08:25:10.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
       "id": "github:WordPress/openverse#255",
       "source": "github",
       "teams": [
@@ -14145,7 +14145,7 @@
       "type": "issue",
       "title": "Dependency Dashboard",
       "url": "https://github.com/WordPress/openverse/issues/255",
-      "time": "2026-12-06T00:29:14.000Z",
+      "time": "2026-12-06T06:17:56.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -14362,6 +14362,21 @@
       "confidence": 1
     },
     {
+      "id": "github:WordPress/Learn#3813",
+      "source": "github",
+      "teams": [
+        "training"
+      ],
+      "type": "issue",
+      "title": "Feedback - Typo found in WordPress Meetup Organizer Training Course",
+      "url": "https://github.com/WordPress/Learn/issues/3813",
+      "time": "2026-12-06T06:11:16.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/Learn#3812",
       "source": "github",
       "teams": [
@@ -14568,21 +14583,6 @@
       "time": "2026-12-03T07:15:53.000Z",
       "status": "open",
       "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/Learn#3682",
-      "source": "github",
-      "teams": [
-        "training"
-      ],
-      "type": "issue",
-      "title": "Feedback - Improve wording in the \"Create a Landing Page\" lesson",
-      "url": "https://github.com/WordPress/Learn/issues/3682",
-      "time": "2026-12-03T07:13:48.000Z",
-      "status": "open",
-      "ask": "join",
       "personas": [],
       "confidence": 1
     }
