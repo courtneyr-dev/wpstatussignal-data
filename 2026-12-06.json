@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T18:21:29.999Z",
+  "generatedAt": "2026-12-06T21:20:17.724Z",
   "items": [
     {
       "id": "make:core:127495",
@@ -1979,6 +1979,20 @@
       "confidence": 1
     },
     {
+      "id": "make:polyglots:77562",
+      "source": "make",
+      "teams": [
+        "polyglots"
+      ],
+      "type": "post",
+      "title": "PTE Request for Nitida Images",
+      "url": "https://make.wordpress.org/polyglots/2026/12/06/pte-request-for-nitida-images/",
+      "time": "2026-12-06T18:42:07Z",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "make:polyglots:77529",
       "source": "make",
       "teams": [
@@ -2366,20 +2380,6 @@
       "title": "PTE Request for Depicter – Nepali (ne_NP)",
       "url": "https://make.wordpress.org/polyglots/2026/12/05/pte-request-for-depicter-nepali-ne_np/",
       "time": "2026-12-05T12:18:39Z",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "make:polyglots:77448",
-      "source": "make",
-      "teams": [
-        "polyglots"
-      ],
-      "type": "post",
-      "title": "I am the plugin author…",
-      "url": "https://make.wordpress.org/polyglots/2026/12/05/i-am-the-plugin-author-258/",
-      "time": "2026-12-05T12:06:41Z",
       "ask": "none",
       "personas": [],
       "confidence": 1
@@ -12922,6 +12922,36 @@
       "url": "https://meta.trac.wordpress.org/ticket/8509"
     },
     {
+      "id": "github:WordPress/wordpress-develop#16464",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "KSES: Expand support for NOSCRIPT element.",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16464",
+      "time": "2026-12-06T21:18:20.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#16526",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "`Tests/block-processor`: Rename block-processor test classes to end with Test",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16526",
+      "time": "2026-12-06T21:11:49.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/wordpress-develop#16570",
       "source": "github",
       "teams": [
@@ -13117,30 +13147,165 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#16557",
+      "id": "github:WordPress/gutenberg#88133",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
       ],
-      "type": "pull",
-      "title": "Tests: Rename the REST URL details controller test class for the code it covers.",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16557",
-      "time": "2026-12-06T15:46:13.000Z",
+      "type": "issue",
+      "title": "DatePicker: a date-only string shows the previous day on sites behind UTC",
+      "url": "https://github.com/WordPress/gutenberg/issues/88133",
+      "time": "2026-12-06T21:20:08.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#16556",
+      "id": "github:WordPress/gutenberg#88132",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
       ],
       "type": "pull",
-      "title": "Tests: Rename four font library test classes for the methods they cover.",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16556",
-      "time": "2026-12-06T15:38:43.000Z",
+      "title": "Global Styles: Show typography element preview colors in forced colors mode",
+      "url": "https://github.com/WordPress/gutenberg/pull/88132",
+      "time": "2026-12-06T21:12:49.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#79559",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Client-side media: HDR color metadata (NCLX/CICP, CLLI) stripped from AVIF output",
+      "url": "https://github.com/WordPress/gutenberg/issues/79559",
+      "time": "2026-12-06T20:52:15.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88131",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "wp-env: Say what the directory is used as when there is no `.wp-env.json`",
+      "url": "https://github.com/WordPress/gutenberg/pull/88131",
+      "time": "2026-12-06T20:46:55.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#56457",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "@wordpress/env: Clarify warning printed out when unable to find .wp-env.json",
+      "url": "https://github.com/WordPress/gutenberg/issues/56457",
+      "time": "2026-12-06T20:46:21.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#53941",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Setting background color on block changes custom gradient attribute ",
+      "url": "https://github.com/WordPress/gutenberg/issues/53941",
+      "time": "2026-12-06T20:45:34.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88130",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Global Styles: Show style preview colors in forced colors mode",
+      "url": "https://github.com/WordPress/gutenberg/pull/88130",
+      "time": "2026-12-06T20:08:48.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88070",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Inserter: Only request the file types the site allows in the Files tab",
+      "url": "https://github.com/WordPress/gutenberg/pull/88070",
+      "time": "2026-12-06T19:55:56.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#87775",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Inserter: Files tab missing when the site allows only document or only text uploads",
+      "url": "https://github.com/WordPress/gutenberg/issues/87775",
+      "time": "2026-12-06T19:55:22.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#34882",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "ServerSideRender does not handle usesContext",
+      "url": "https://github.com/WordPress/gutenberg/issues/34882",
+      "time": "2026-12-06T18:52:57.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88129",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Server Side Render: Pass block context to the block renderer endpoint",
+      "url": "https://github.com/WordPress/gutenberg/pull/88129",
+      "time": "2026-12-06T18:52:39.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13201,171 +13366,6 @@
       "title": "Suggestion mode 7/9: inline live wiring",
       "url": "https://github.com/WordPress/gutenberg/pull/80433",
       "time": "2026-12-06T18:21:25.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#80431",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Suggestion mode 5/9: inline suggestion operations",
-      "url": "https://github.com/WordPress/gutenberg/pull/80431",
-      "time": "2026-12-06T18:21:14.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#78994",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Suggestion mode: combined feature branch for Playground testing (draft)",
-      "url": "https://github.com/WordPress/gutenberg/pull/78994",
-      "time": "2026-12-06T18:21:10.000Z",
-      "status": "open",
-      "ask": "needs-testing",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#80430",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Suggestion mode 4/9: inline marker primitive",
-      "url": "https://github.com/WordPress/gutenberg/pull/80430",
-      "time": "2026-12-06T18:21:09.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#80429",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Suggestion mode 3/9: block-level capture (attribute and structural)",
-      "url": "https://github.com/WordPress/gutenberg/pull/80429",
-      "time": "2026-12-06T18:21:06.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#80428",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Suggestion mode 2/9: suggestion storage, REST controller, and provider",
-      "url": "https://github.com/WordPress/gutenberg/pull/80428",
-      "time": "2026-12-06T18:20:48.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88128",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Allow loading the notices store without the notice UI and `wp-components`",
-      "url": "https://github.com/WordPress/gutenberg/issues/88128",
-      "time": "2026-12-06T18:20:26.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#80427",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Suggestion mode 1/9: editor intent (edit/suggest) and experiment gate",
-      "url": "https://github.com/WordPress/gutenberg/pull/80427",
-      "time": "2026-12-06T18:15:57.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#73411",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Add Suggestion mode with Notes",
-      "url": "https://github.com/WordPress/gutenberg/issues/73411",
-      "time": "2026-12-06T18:08:24.000Z",
-      "status": "open",
-      "ask": "needs-testing",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88125",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Edit Widgets: Remove checkJs: false and add the types field",
-      "url": "https://github.com/WordPress/gutenberg/pull/88125",
-      "time": "2026-12-06T18:08:10.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88127",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Edit Site: Reset transform with empty string before measuring animation destination",
-      "url": "https://github.com/WordPress/gutenberg/pull/88127",
-      "time": "2026-12-06T18:07:50.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88126",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Comment Template: Key comment list items by commentId",
-      "url": "https://github.com/WordPress/gutenberg/pull/88126",
-      "time": "2026-12-06T18:06:55.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -14047,6 +14047,21 @@
       "confidence": 1
     },
     {
+      "id": "github:WordPress/openverse#5908",
+      "source": "github",
+      "teams": [
+        "openverse"
+      ],
+      "type": "issue",
+      "title": "Privileged pagination access request: max_page_size 240 / max_result_count 4800",
+      "url": "https://github.com/WordPress/openverse/issues/5908",
+      "time": "2026-12-06T19:04:16.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/openverse#255",
       "source": "github",
       "teams": [
@@ -14257,15 +14272,15 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/openverse#5656",
+      "id": "github:WordPress/Learn#3735",
       "source": "github",
       "teams": [
-        "openverse"
+        "training"
       ],
       "type": "issue",
-      "title": "License icons in the error page illustration credit have no alt attribute",
-      "url": "https://github.com/WordPress/openverse/issues/5656",
-      "time": "2026-11-26T17:52:02.000Z",
+      "title": "Spanish translation for \"The WordPress Ecosystem\"",
+      "url": "https://github.com/WordPress/Learn/issues/3735",
+      "time": "2026-12-06T19:14:17.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -14476,21 +14491,6 @@
       "title": "Feedback - Typo found in WordPress Meetup Organizer Training Course",
       "url": "https://github.com/WordPress/Learn/issues/3813",
       "time": "2026-12-06T06:11:16.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/Learn#3812",
-      "source": "github",
-      "teams": [
-        "training"
-      ],
-      "type": "issue",
-      "title": "Spanish translation for \"Installing the AI Plugin and Connecting a Provider\"",
-      "url": "https://github.com/WordPress/Learn/issues/3812",
-      "time": "2026-12-05T21:45:35.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
