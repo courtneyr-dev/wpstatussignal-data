@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T00:42:09.223Z",
+  "generatedAt": "2026-12-07T03:25:42.322Z",
   "items": [
     {
       "id": "make:core:127495",
@@ -10472,12 +10472,41 @@
       "ask": "none",
       "personas": [],
       "confidence": 1,
-      "time": "2026-12-06T22:08:38.000Z",
+      "time": "2026-12-07T01:21:42.000Z",
+      "id": "trac:core:ticket:66673",
+      "type": "ticket",
+      "title": "#66673 KSES: Shortcode examples in Code blocks run after saving",
+      "status": "closed",
+      "url": "https://core.trac.wordpress.org/ticket/66673#comment:20"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
+      "time": "2026-12-07T01:21:41.000Z",
+      "id": "trac:core:changeset:65951",
+      "type": "commit",
+      "title": "[65951] KSES: Normalize text content while preserving escaped characters.  ...",
+      "url": "https://core.trac.wordpress.org/changeset/65951"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
+      "time": "2026-12-07T00:53:49.000Z",
       "id": "trac:core:ticket:66949",
       "type": "ticket",
       "title": "#66949 KSES HTML API: an unexpected end tag or HTML integration point inside ...",
-      "status": "created",
-      "url": "https://core.trac.wordpress.org/ticket/66949"
+      "status": "closed",
+      "url": "https://core.trac.wordpress.org/ticket/66949#comment:2"
     },
     {
       "source": "trac",
@@ -11652,34 +11681,6 @@
       "type": "commit",
       "title": "[65910] Bundled Themes: Version bumps for WordPress 7.2.  This bumps the theme ...",
       "url": "https://core.trac.wordpress.org/changeset/65910"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-12-03T23:53:49.000Z",
-      "id": "trac:core:changeset:65909",
-      "type": "commit",
-      "title": "[65909] Bundled Themes: Update Ipsum for 7.2 RC 5.  This updates Ipsum from ...",
-      "url": "https://core.trac.wordpress.org/changeset/65909"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-12-03T23:44:49.000Z",
-      "id": "trac:core:changeset:65908",
-      "type": "commit",
-      "title": "[65908] Media: use correct test image.  Follow-up to r65904, r65906.  See #63773.",
-      "url": "https://core.trac.wordpress.org/changeset/65908"
     },
     {
       "source": "trac",
@@ -13131,135 +13132,45 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#80431",
+      "id": "github:WordPress/gutenberg#88084",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Suggestion mode 5/9: inline suggestion operations",
-      "url": "https://github.com/WordPress/gutenberg/pull/80431",
-      "time": "2026-12-07T00:42:38.000Z",
+      "title": "Block Library: Add types for single-block imports from build-module",
+      "url": "https://github.com/WordPress/gutenberg/pull/88084",
+      "time": "2026-12-07T03:25:40.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#80430",
+      "id": "github:WordPress/gutenberg#88115",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Suggestion mode 4/9: inline marker primitive",
-      "url": "https://github.com/WordPress/gutenberg/pull/80430",
-      "time": "2026-12-07T00:42:30.000Z",
+      "title": "Global Styles: Show the palette summary colors in forced colors mode",
+      "url": "https://github.com/WordPress/gutenberg/pull/88115",
+      "time": "2026-12-07T03:25:04.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#78994",
+      "id": "github:WordPress/gutenberg#88139",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Suggestion mode: combined feature branch for Playground testing (draft)",
-      "url": "https://github.com/WordPress/gutenberg/pull/78994",
-      "time": "2026-12-07T00:42:23.000Z",
-      "status": "open",
-      "ask": "needs-testing",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#80432",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Suggestion mode 6/9: review UI (Apply / Reject sidebar and summary)",
-      "url": "https://github.com/WordPress/gutenberg/pull/80432",
-      "time": "2026-12-07T00:42:12.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#87640",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Add caption positioning control for Gallery Images",
-      "url": "https://github.com/WordPress/gutenberg/pull/87640",
-      "time": "2026-12-07T00:39:58.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#80427",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Suggestion mode 1/9: editor intent (edit/suggest) and experiment gate",
-      "url": "https://github.com/WordPress/gutenberg/pull/80427",
-      "time": "2026-12-07T00:37:38.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#82048",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Suggestion mode 9/9: end-to-end test suite",
-      "url": "https://github.com/WordPress/gutenberg/pull/82048",
-      "time": "2026-12-07T00:35:58.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#82047",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Suggestion mode 8/9: architecture documentation",
-      "url": "https://github.com/WordPress/gutenberg/pull/82047",
-      "time": "2026-12-07T00:35:45.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#80433",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Suggestion mode 7/9: inline live wiring",
-      "url": "https://github.com/WordPress/gutenberg/pull/80433",
-      "time": "2026-12-07T00:35:34.000Z",
+      "title": "Remove redundant `unknown` from double type assertions",
+      "url": "https://github.com/WordPress/gutenberg/pull/88139",
+      "time": "2026-12-07T03:19:41.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13274,67 +13185,7 @@
       "type": "pull",
       "title": "Add caption positioning control for Image blocks",
       "url": "https://github.com/WordPress/gutenberg/pull/87949",
-      "time": "2026-12-07T00:35:31.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#80429",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Suggestion mode 3/9: block-level capture (attribute and structural)",
-      "url": "https://github.com/WordPress/gutenberg/pull/80429",
-      "time": "2026-12-07T00:34:43.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#80428",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Suggestion mode 2/9: suggestion storage, REST controller, and provider",
-      "url": "https://github.com/WordPress/gutenberg/pull/80428",
-      "time": "2026-12-07T00:34:20.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#82688",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Cover: add \"Insert from URL\" for the background media",
-      "url": "https://github.com/WordPress/gutenberg/pull/82688",
-      "time": "2026-12-07T00:11:36.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88033",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Site Editor: Keep the focused sidebar item visible below the title",
-      "url": "https://github.com/WordPress/gutenberg/pull/88033",
-      "time": "2026-12-06T23:27:23.000Z",
+      "time": "2026-12-07T03:19:02.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13349,7 +13200,157 @@
       "type": "pull",
       "title": "Media Editor: Add bounded advanced crop controls",
       "url": "https://github.com/WordPress/gutenberg/pull/78187",
-      "time": "2026-12-06T23:15:45.000Z",
+      "time": "2026-12-07T03:11:22.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88046",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Image: Keep a one-line lightbox caption from scrolling",
+      "url": "https://github.com/WordPress/gutenberg/pull/88046",
+      "time": "2026-12-07T03:08:55.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88140",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "RSS: Add typography block supports",
+      "url": "https://github.com/WordPress/gutenberg/pull/88140",
+      "time": "2026-12-07T02:52:48.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88125",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Edit Widgets: Remove checkJs: false and add the types field",
+      "url": "https://github.com/WordPress/gutenberg/pull/88125",
+      "time": "2026-12-07T02:46:31.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88120",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Edit Widgets: Convert small components to TypeScript",
+      "url": "https://github.com/WordPress/gutenberg/pull/88120",
+      "time": "2026-12-07T02:44:40.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88121",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Edit Widgets: Convert sidebars and header to TypeScript",
+      "url": "https://github.com/WordPress/gutenberg/pull/88121",
+      "time": "2026-12-07T02:44:26.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88117",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Edit Widgets: Convert store to TypeScript",
+      "url": "https://github.com/WordPress/gutenberg/pull/88117",
+      "time": "2026-12-07T02:44:18.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88123",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Edit Widgets: Convert layout, editor provider and package entry to TypeScript",
+      "url": "https://github.com/WordPress/gutenberg/pull/88123",
+      "time": "2026-12-07T02:44:07.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88118",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Edit Widgets: Convert hooks, filters and the widget area block to TypeScript",
+      "url": "https://github.com/WordPress/gutenberg/pull/88118",
+      "time": "2026-12-07T02:43:50.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#82048",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Suggestion mode 9/9: end-to-end test suite",
+      "url": "https://github.com/WordPress/gutenberg/pull/82048",
+      "time": "2026-12-07T02:21:43.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88127",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Edit Site: Reset transform with empty string before measuring animation destination",
+      "url": "https://github.com/WordPress/gutenberg/pull/88127",
+      "time": "2026-12-07T02:08:13.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
