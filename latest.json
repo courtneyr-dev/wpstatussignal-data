@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T00:39:37.653Z",
+  "generatedAt": "2026-12-08T03:23:27.927Z",
   "items": [
     {
       "id": "make:core:127543",
@@ -395,6 +395,20 @@
       "confidence": 1
     },
     {
+      "id": "make:ai:1540",
+      "source": "make",
+      "teams": [
+        "core-ai"
+      ],
+      "type": "post",
+      "title": "What’s new in AI 1.6.0 (07 DECEMBER 2026)?",
+      "url": "https://make.wordpress.org/ai/2026/12/08/whats-new-in-ai-1-6-0/",
+      "time": "2026-12-08T02:05:58Z",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "make:ai:1535",
       "source": "make",
       "teams": [
@@ -741,20 +755,6 @@
       "url": "https://make.wordpress.org/ai/2026/06/25/ai-contributor-weekly-summary-24-june-2026/",
       "time": "2026-06-25T16:17:03Z",
       "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "make:ai:1225",
-      "source": "make",
-      "teams": [
-        "core-ai"
-      ],
-      "type": "post",
-      "title": "Join us at the WordCamp US 2026 AI Team booth!",
-      "url": "https://make.wordpress.org/ai/2026/06/25/join-us-at-the-wordcamp-us-2026-ai-team-booth/",
-      "time": "2026-06-25T13:19:15Z",
-      "ask": "join",
       "personas": [],
       "confidence": 1
     },
@@ -12917,6 +12917,21 @@
       "url": "https://meta.trac.wordpress.org/changeset/15703"
     },
     {
+      "id": "github:WordPress/wordpress-develop#12522",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Editor: Add pattern support to PHP-only blocks.",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/12522",
+      "time": "2026-12-08T00:58:07.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/wordpress-develop#7555",
       "source": "github",
       "teams": [
@@ -13127,120 +13142,195 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#16138",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Abilities API: Add the `core/media-query` ability",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16138",
-      "time": "2026-12-07T18:09:51.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#81202",
+      "id": "github:WordPress/gutenberg#88231",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Global Styles: announce a global styles reset and offer to undo it",
-      "url": "https://github.com/WordPress/gutenberg/pull/81202",
-      "time": "2026-12-08T00:38:11.000Z",
+      "title": "Command palette: Open style revisions without entering the editor",
+      "url": "https://github.com/WordPress/gutenberg/pull/88231",
+      "time": "2026-12-08T03:21:27.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#88112",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Blocks: Keep styles when switchToBlockType() gets one block",
-      "url": "https://github.com/WordPress/gutenberg/pull/88112",
-      "time": "2026-12-08T00:32:25.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#85050",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Editor: Explain invalid JSON save failures from the HTTP status",
-      "url": "https://github.com/WordPress/gutenberg/pull/85050",
-      "time": "2026-12-08T00:16:48.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#87987",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Replace got with native fetch in wp-env",
-      "url": "https://github.com/WordPress/gutenberg/pull/87987",
-      "time": "2026-12-08T00:12:18.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#87949",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Add caption positioning control for Image blocks",
-      "url": "https://github.com/WordPress/gutenberg/pull/87949",
-      "time": "2026-12-08T00:10:09.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88083",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Vips: Rotate attached UltraHDR gain map alongside base image in rotateImage()",
-      "url": "https://github.com/WordPress/gutenberg/pull/88083",
-      "time": "2026-12-07T23:47:37.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#26541",
+      "id": "github:WordPress/gutenberg#72734",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "issue",
-      "title": "New block: Countdown Timer",
-      "url": "https://github.com/WordPress/gutenberg/issues/26541",
-      "time": "2026-12-07T23:41:59.000Z",
+      "title": "Media Library: Create a dedicated media editor",
+      "url": "https://github.com/WordPress/gutenberg/issues/72734",
+      "time": "2026-12-08T03:07:23.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88229",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Editor: Use a stroke token for the header and footer lines",
+      "url": "https://github.com/WordPress/gutenberg/pull/88229",
+      "time": "2026-12-08T03:00:29.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88044",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Tracking: Color previews are not visible in forced colors mode",
+      "url": "https://github.com/WordPress/gutenberg/issues/88044",
+      "time": "2026-12-08T03:00:16.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88219",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Post URL: Handle null getPermalink() in usePostURLLabel and PostURL",
+      "url": "https://github.com/WordPress/gutenberg/pull/88219",
+      "time": "2026-12-08T02:52:00.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88230",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Navigation: AccessibleMenuDescription requests the whole wp_navigation collection when the block has no ref",
+      "url": "https://github.com/WordPress/gutenberg/issues/88230",
+      "time": "2026-12-08T02:44:36.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88218",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Block Directory: Read clientId from props in ModifiedWarning",
+      "url": "https://github.com/WordPress/gutenberg/pull/88218",
+      "time": "2026-12-08T02:40:54.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88226",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Block Toolbar: Use a stroke token for the parent selector dot",
+      "url": "https://github.com/WordPress/gutenberg/pull/88226",
+      "time": "2026-12-08T02:34:11.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88228",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Block editor: Suggest shorter slugs",
+      "url": "https://github.com/WordPress/gutenberg/issues/88228",
+      "time": "2026-12-08T02:30:08.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88224",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Typography: Stop Default font family from writing inherited font weight and style",
+      "url": "https://github.com/WordPress/gutenberg/pull/88224",
+      "time": "2026-12-08T02:27:00.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88227",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Styles panel: preview shows the current styles for a selected revision after a reload or after closing the Style Book",
+      "url": "https://github.com/WordPress/gutenberg/issues/88227",
+      "time": "2026-12-08T02:26:24.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88225",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Embed: Remove outdated examples from the block description",
+      "url": "https://github.com/WordPress/gutenberg/pull/88225",
+      "time": "2026-12-08T02:24:26.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88223",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Replace outdated language on Embed block description",
+      "url": "https://github.com/WordPress/gutenberg/issues/88223",
+      "time": "2026-12-08T02:22:31.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13255,112 +13345,22 @@
       "type": "pull",
       "title": "Theme JSON: Extract sanitization and optionally report what it drops",
       "url": "https://github.com/WordPress/gutenberg/pull/84666",
-      "time": "2026-12-07T23:40:43.000Z",
+      "time": "2026-12-08T02:04:53.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#88142",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Media Editor Experiment: Make the media editor modal available from the media library grid",
-      "url": "https://github.com/WordPress/gutenberg/pull/88142",
-      "time": "2026-12-07T23:33:47.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#73838",
+      "id": "github:WordPress/gutenberg#67426",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "issue",
-      "title": "Hidden blocks should still be visible in the editor",
-      "url": "https://github.com/WordPress/gutenberg/issues/73838",
-      "time": "2026-12-07T23:24:51.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88222",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Client-side media: Send Document-Isolation-Policy to WebKit browsers",
-      "url": "https://github.com/WordPress/gutenberg/pull/88222",
-      "time": "2026-12-07T22:54:11.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#87640",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Add caption positioning control for Gallery Images",
-      "url": "https://github.com/WordPress/gutenberg/pull/87640",
-      "time": "2026-12-07T22:47:57.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88216",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Client-side media: enable processing in Safari (or any DIP supporting browser)",
-      "url": "https://github.com/WordPress/gutenberg/issues/88216",
-      "time": "2026-12-07T22:34:35.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88220",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "TabbedSidebar: Add a heading and move the close button above the tabs",
-      "url": "https://github.com/WordPress/gutenberg/pull/88220",
-      "time": "2026-12-07T22:07:21.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#86676",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "UI: Add Item",
-      "url": "https://github.com/WordPress/gutenberg/pull/86676",
-      "time": "2026-12-07T21:44:59.000Z",
+      "title": "Applying design system foundations to the Block Toolbar",
+      "url": "https://github.com/WordPress/gutenberg/issues/67426",
+      "time": "2026-12-08T02:03:40.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13592,6 +13592,21 @@
       "confidence": 1
     },
     {
+      "id": "github:WordPress/ai#1505",
+      "source": "github",
+      "teams": [
+        "core-ai"
+      ],
+      "type": "issue",
+      "title": "Workspace: bold or italic link text shows literal Markdown asterisks",
+      "url": "https://github.com/WordPress/ai/issues/1505",
+      "time": "2026-12-08T00:55:39.000Z",
+      "status": "open",
+      "ask": "join",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/ai#1470",
       "source": "github",
       "teams": [
@@ -13796,21 +13811,6 @@
       "title": "Comment Moderation: honor the per-feature provider/model override",
       "url": "https://github.com/WordPress/ai/pull/1502",
       "time": "2026-12-07T14:51:06.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/ai#494",
-      "source": "github",
-      "teams": [
-        "core-ai"
-      ],
-      "type": "pull",
-      "title": "[Feature]: Issue 238 | Focus-aware crop suggestions",
-      "url": "https://github.com/WordPress/ai/pull/494",
-      "time": "2026-12-07T14:03:21.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
