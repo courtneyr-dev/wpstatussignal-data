@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T09:23:37.979Z",
+  "generatedAt": "2026-12-12T12:28:05.989Z",
   "items": [
     {
       "id": "make:core:127584",
@@ -1976,6 +1976,20 @@
       "confidence": 1
     },
     {
+      "id": "make:polyglots:78108",
+      "source": "make",
+      "teams": [
+        "polyglots"
+      ],
+      "type": "post",
+      "title": "PTE Request for NPC Booking for Google Calendar",
+      "url": "https://make.wordpress.org/polyglots/2026/12/12/i-am-the-plugin-author-264/",
+      "time": "2026-12-12T09:37:31Z",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "make:polyglots:78105",
       "source": "make",
       "teams": [
@@ -2377,20 +2391,6 @@
       "title": "PTE Request for refshots",
       "url": "https://make.wordpress.org/polyglots/2026/12/10/pte-request-for-refshots/",
       "time": "2026-12-10T09:58:11Z",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "make:polyglots:77943",
-      "source": "make",
-      "teams": [
-        "polyglots"
-      ],
-      "type": "post",
-      "title": "PTE request for Krivoshein Falling Snow",
-      "url": "https://make.wordpress.org/polyglots/2026/12/10/pte-request-for-krivoshein-falling-snow/",
-      "time": "2026-12-10T08:48:41Z",
       "ask": "none",
       "personas": [],
       "confidence": 1
@@ -3676,8 +3676,8 @@
         "training"
       ],
       "type": "post",
-      "title": "Training Team Meeting Recap – 17th November 2026",
-      "url": "https://make.wordpress.org/training/2026/12/12/training-team-meeting-recap-17th-november-2026-2/",
+      "title": "Training Team Meeting Recap – 8th December 2026",
+      "url": "https://make.wordpress.org/training/2026/12/12/training-team-meeting-recap-8th-december-2026/",
       "time": "2026-12-12T09:11:47Z",
       "ask": "none",
       "personas": [],
@@ -13022,6 +13022,36 @@
       "url": "https://meta.trac.wordpress.org/changeset/15707"
     },
     {
+      "id": "github:WordPress/wordpress-develop#13974",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Upgrade/Install: Integrate closed, suspended, and outdated plugins/themes API data. See #66239.",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/13974",
+      "time": "2026-12-12T12:20:01.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#10537",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "REST API: Log doing_it_wrong notices to debug.log",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/10537",
+      "time": "2026-12-12T10:29:32.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/wordpress-develop#16765",
       "source": "github",
       "teams": [
@@ -13217,30 +13247,45 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#16757",
+      "id": "github:WordPress/gutenberg#87194",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
       ],
       "type": "pull",
-      "title": "Networks and Sites: Add a search engine visibility option to Add New Site",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16757",
-      "time": "2026-12-11T19:47:49.000Z",
+      "title": "Scripts: Wait for the blocks manifest and report its failures",
+      "url": "https://github.com/WordPress/gutenberg/pull/87194",
+      "time": "2026-12-12T11:44:19.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#16754",
+      "id": "github:WordPress/gutenberg#86778",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
       ],
       "type": "pull",
-      "title": "Docs: Correct the render_callback type in WP_Block_Type",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16754",
-      "time": "2026-12-11T19:43:48.000Z",
+      "title": "wp-build: Fall back to a content hash of the build when package.json has no version",
+      "url": "https://github.com/WordPress/gutenberg/pull/86778",
+      "time": "2026-12-12T11:43:41.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88425",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Tracking: Command palette issues in the extensible site editor",
+      "url": "https://github.com/WordPress/gutenberg/issues/88425",
+      "time": "2026-12-12T11:16:58.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13421,51 +13466,6 @@
       "title": "Block Editor: Focus a block inserted between two blocks from outside the canvas",
       "url": "https://github.com/WordPress/gutenberg/pull/88524",
       "time": "2026-12-12T03:51:18.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88499",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "URL: Don't throw in getQueryArgs() when a key is used both as a plain value and with brackets",
-      "url": "https://github.com/WordPress/gutenberg/pull/88499",
-      "time": "2026-12-12T03:31:21.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88425",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Tracking: Command palette issues in the extensible site editor",
-      "url": "https://github.com/WordPress/gutenberg/issues/88425",
-      "time": "2026-12-12T03:23:05.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88450",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "ColorPicker: Keep color tracks and pointer rings visible in forced colors",
-      "url": "https://github.com/WordPress/gutenberg/pull/88450",
-      "time": "2026-12-12T02:56:35.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -14155,7 +14155,7 @@
       "type": "issue",
       "title": "Dependency Dashboard",
       "url": "https://github.com/WordPress/openverse/issues/255",
-      "time": "2026-12-12T06:20:14.000Z",
+      "time": "2026-12-12T12:17:20.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
