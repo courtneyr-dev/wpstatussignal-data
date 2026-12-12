@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T18:25:28.038Z",
+  "generatedAt": "2026-12-12T21:21:21.807Z",
   "items": [
     {
       "id": "make:core:127584",
@@ -1976,6 +1976,34 @@
       "confidence": 1
     },
     {
+      "id": "make:polyglots:78177",
+      "source": "make",
+      "teams": [
+        "polyglots"
+      ],
+      "type": "post",
+      "title": "PTE Request for DoKalam –…",
+      "url": "https://make.wordpress.org/polyglots/2026/12/12/pte-request-for-dokalam/",
+      "time": "2026-12-12T21:06:57Z",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "make:polyglots:78181",
+      "source": "make",
+      "teams": [
+        "polyglots"
+      ],
+      "type": "post",
+      "title": "PTE Request for Sizzle: AI…",
+      "url": "https://make.wordpress.org/polyglots/2026/12/12/pte-request-for-sizzle-ai/",
+      "time": "2026-12-12T21:06:49Z",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "make:polyglots:78175",
       "source": "make",
       "teams": [
@@ -2363,34 +2391,6 @@
       "title": "PTE Request for Saldofest",
       "url": "https://make.wordpress.org/polyglots/2026/12/11/pte-request-for-saldofest/",
       "time": "2026-12-11T02:56:30Z",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "make:polyglots:78013",
-      "source": "make",
-      "teams": [
-        "polyglots"
-      ],
-      "type": "post",
-      "title": "Hi Team !",
-      "url": "https://make.wordpress.org/polyglots/2026/12/11/hi-team-12/",
-      "time": "2026-12-11T02:56:23Z",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "make:polyglots:78015",
-      "source": "make",
-      "teams": [
-        "polyglots"
-      ],
-      "type": "post",
-      "title": "PTE Request for not-a-bot.ai AI Agent",
-      "url": "https://make.wordpress.org/polyglots/2026/12/11/pte-request-for-not-a-bot-ai-ai-agent/",
-      "time": "2026-12-11T02:56:15Z",
       "ask": "none",
       "personas": [],
       "confidence": 1
@@ -10261,6 +10261,21 @@
       "ask": "none",
       "personas": [],
       "confidence": 1,
+      "time": "2026-12-12T19:11:28.000Z",
+      "id": "trac:core:ticket:67049",
+      "type": "ticket",
+      "title": "#67049 Media: Let the gallery frame keep the media types it is given",
+      "status": "created",
+      "url": "https://core.trac.wordpress.org/ticket/67049"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
       "time": "2026-12-12T17:46:22.000Z",
       "id": "trac:core:ticket:67048",
       "type": "ticket",
@@ -12772,6 +12787,21 @@
       "url": "https://meta.trac.wordpress.org/changeset/15707"
     },
     {
+      "id": "github:WordPress/wordpress-develop#16773",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Upgrade/Install: Install feature plugins by release channel.",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16773",
+      "time": "2026-12-12T20:23:59.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/wordpress-develop#16771",
       "source": "github",
       "teams": [
@@ -12780,7 +12810,37 @@
       "type": "pull",
       "title": "Upgrade/Install: Add release channel setting, helpers and version check.",
       "url": "https://github.com/WordPress/wordpress-develop/pull/16771",
-      "time": "2026-12-12T18:02:56.000Z",
+      "time": "2026-12-12T20:19:23.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#16772",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Media: Let the gallery frame keep the media types it is given",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16772",
+      "time": "2026-12-12T19:16:33.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#16682",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": " Feeds: Escape the CDATA end marker in excerpts, category names and comment feeds",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16682",
+      "time": "2026-12-12T18:41:20.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -12952,45 +13012,135 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#16763",
+      "id": "github:WordPress/gutenberg#87879",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
       ],
-      "type": "pull",
-      "title": "Site Health: Add unique test identifier to failed asynchronous test notices",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16763",
-      "time": "2026-12-12T07:17:34.000Z",
+      "type": "issue",
+      "title": "Make resizable box behavior consistent with responsive style states",
+      "url": "https://github.com/WordPress/gutenberg/issues/87879",
+      "time": "2026-12-12T20:12:11.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#16728",
+      "id": "github:WordPress/gutenberg#88534",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
       ],
       "type": "pull",
-      "title": "Twenty Twenty-One: Keep submenu and Dark Mode controls working with strict CSP",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16728",
-      "time": "2026-12-12T06:27:42.000Z",
+      "title": "Gallery: Allow Video blocks",
+      "url": "https://github.com/WordPress/gutenberg/pull/88534",
+      "time": "2026-12-12T19:58:52.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#16762",
+      "id": "github:WordPress/gutenberg#70962",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
       ],
       "type": "pull",
-      "title": "Administration: Fix comment count bubbles in high contrast mode",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16762",
-      "time": "2026-12-12T06:05:59.000Z",
+      "title": "Extend support to add video in Gallery block.",
+      "url": "https://github.com/WordPress/gutenberg/pull/70962",
+      "time": "2026-12-12T19:58:41.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88531",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Core Commands: Fix opening templates and template parts in the extensible site editor",
+      "url": "https://github.com/WordPress/gutenberg/pull/88531",
+      "time": "2026-12-12T19:35:01.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#76981",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Add JPEG XL (JXL) support",
+      "url": "https://github.com/WordPress/gutenberg/issues/76981",
+      "time": "2026-12-12T19:19:20.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88533",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Block Editor: Strip a leading byte order mark from editor styles",
+      "url": "https://github.com/WordPress/gutenberg/pull/88533",
+      "time": "2026-12-12T19:15:42.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88446",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "WordPress 7.2 – Gutenberg image captions incorrectly overlaid on images Copy",
+      "url": "https://github.com/WordPress/gutenberg/issues/88446",
+      "time": "2026-12-12T19:15:09.000Z",
+      "status": "open",
+      "ask": "needs-testing",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88525",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Client-side media: Fall back to server-side processing when CSP connect-src blocks blob: URLs",
+      "url": "https://github.com/WordPress/gutenberg/pull/88525",
+      "time": "2026-12-12T19:11:04.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88532",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Docs: Fix broken relative links in package READMEs",
+      "url": "https://github.com/WordPress/gutenberg/pull/88532",
+      "time": "2026-12-12T19:09:50.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13057,21 +13207,6 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#88446",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "WordPress 7.2 – Gutenberg image captions incorrectly overlaid on images Copy",
-      "url": "https://github.com/WordPress/gutenberg/issues/88446",
-      "time": "2026-12-12T14:37:20.000Z",
-      "status": "open",
-      "ask": "needs-testing",
-      "personas": [],
-      "confidence": 1
-    },
-    {
       "id": "github:WordPress/gutenberg#81641",
       "source": "github",
       "teams": [
@@ -13102,120 +13237,15 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#88510",
+      "id": "github:WordPress/performance#2802",
       "source": "github",
       "teams": [
-        "core-editor"
+        "core-performance"
       ],
       "type": "pull",
-      "title": "Query Loop: Add experimental backlinks with a \"Links to this post\" filter and a Backlink Context block",
-      "url": "https://github.com/WordPress/gutenberg/pull/88510",
-      "time": "2026-12-12T14:03:30.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88529",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Editor: Prevent tall patterns from clipping in the canvas",
-      "url": "https://github.com/WordPress/gutenberg/pull/88529",
-      "time": "2026-12-12T12:55:19.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88502",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Site Editor: Vertical centering causes oversized patterns to be clipped at the top of the canvas",
-      "url": "https://github.com/WordPress/gutenberg/issues/88502",
-      "time": "2026-12-12T12:55:02.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88511",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Featured image block: Add option to define and upload a set fallback image",
-      "url": "https://github.com/WordPress/gutenberg/issues/88511",
-      "time": "2026-12-12T12:48:40.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#87194",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Scripts: Wait for the blocks manifest and report its failures",
-      "url": "https://github.com/WordPress/gutenberg/pull/87194",
-      "time": "2026-12-12T11:44:19.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#86778",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "wp-build: Fall back to a content hash of the build when package.json has no version",
-      "url": "https://github.com/WordPress/gutenberg/pull/86778",
-      "time": "2026-12-12T11:43:41.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88425",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Tracking: Command palette issues in the extensible site editor",
-      "url": "https://github.com/WordPress/gutenberg/issues/88425",
-      "time": "2026-12-12T11:16:58.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88528",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Core Commands: Restore page navigation in the extensible Site Editor",
-      "url": "https://github.com/WordPress/gutenberg/pull/88528",
-      "time": "2026-12-12T08:41:59.000Z",
+      "title": "Remove fallback code for WordPress versions older than 6.9",
+      "url": "https://github.com/WordPress/performance/pull/2802",
+      "time": "2026-12-12T19:35:15.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13432,15 +13462,15 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/performance#2760",
+      "id": "github:WordPress/ai#1537",
       "source": "github",
       "teams": [
-        "core-performance"
+        "core-ai"
       ],
-      "type": "issue",
-      "title": "WebP uploads are not converted to AVIF when fallback output is enabled",
-      "url": "https://github.com/WordPress/performance/issues/2760",
-      "time": "2026-12-03T23:37:17.000Z",
+      "type": "pull",
+      "title": "Fix title alignment when Title Generation is enabled",
+      "url": "https://github.com/WordPress/ai/pull/1537",
+      "time": "2026-12-12T21:01:54.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13651,21 +13681,6 @@
       "title": "TEST: Consolidate Embeddings tests (275 → 134)",
       "url": "https://github.com/WordPress/ai/pull/1521",
       "time": "2026-12-10T21:44:38.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/ai#1519",
-      "source": "github",
-      "teams": [
-        "core-ai"
-      ],
-      "type": "pull",
-      "title": "TEST: Consolidate AI Workspace tests (282 → 135)",
-      "url": "https://github.com/WordPress/ai/pull/1519",
-      "time": "2026-12-10T21:44:35.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13897,6 +13912,21 @@
       "confidence": 1
     },
     {
+      "id": "github:WordPress/openverse#5932",
+      "source": "github",
+      "teams": [
+        "openverse"
+      ],
+      "type": "pull",
+      "title": "Translate the default page title and description",
+      "url": "https://github.com/WordPress/openverse/pull/5932",
+      "time": "2026-12-12T19:31:34.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/openverse#255",
       "source": "github",
       "teams": [
@@ -14103,21 +14133,6 @@
       "time": "2026-12-09T19:58:51.000Z",
       "status": "open",
       "ask": "join",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/openverse#5923",
-      "source": "github",
-      "teams": [
-        "openverse"
-      ],
-      "type": "issue",
-      "title": "Cloudflare managed challenge (403) on /api/search/image and /api/search/audio from a UK school network",
-      "url": "https://github.com/WordPress/openverse/issues/5923",
-      "time": "2026-12-09T10:41:22.000Z",
-      "status": "open",
-      "ask": "none",
       "personas": [],
       "confidence": 1
     },
