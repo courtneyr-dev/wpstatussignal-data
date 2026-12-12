@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T06:32:22.742Z",
+  "generatedAt": "2026-12-12T09:23:37.979Z",
   "items": [
     {
       "id": "make:core:127584",
@@ -3670,6 +3670,20 @@
       "confidence": 1
     },
     {
+      "id": "make:training:181472",
+      "source": "make",
+      "teams": [
+        "training"
+      ],
+      "type": "post",
+      "title": "Training Team Meeting Recap – 17th November 2026",
+      "url": "https://make.wordpress.org/training/2026/12/12/training-team-meeting-recap-17th-november-2026-2/",
+      "time": "2026-12-12T09:11:47Z",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "make:training:181468",
       "source": "make",
       "teams": [
@@ -4030,20 +4044,6 @@
       "title": "Meeting Agenda for October 6th, 2026",
       "url": "https://make.wordpress.org/training/2026/10/04/meeting-agenda-for-october-6th-2026/",
       "time": "2026-10-04T18:56:29Z",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "make:training:177491",
-      "source": "make",
-      "teams": [
-        "training"
-      ],
-      "type": "post",
-      "title": "Training Team Meeting Recap – 29th September 2026",
-      "url": "https://make.wordpress.org/training/2026/10/03/training-team-meeting-recap-29th-september-2026/",
-      "time": "2026-10-03T16:06:56Z",
       "ask": "none",
       "personas": [],
       "confidence": 1
@@ -10460,36 +10460,6 @@
       "via": "WordPress.tv"
     },
     {
-      "id": "site:wordpress-tv:https://wordpress.tv/2026/10/28/gestion-de-sites-via-mcp/",
-      "source": "site",
-      "teams": [
-        "tv"
-      ],
-      "type": "video",
-      "title": "Gestion de sites via MCP",
-      "url": "https://wordpress.tv/2026/10/28/gestion-de-sites-via-mcp/",
-      "time": "2026-10-28T07:30:40.000Z",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "via": "WordPress.tv"
-    },
-    {
-      "id": "site:wordpress-tv:https://wordpress.tv/2026/10/28/gutenberg-construire-pour-ceux-qui-vont-vraiment-lutiliser/",
-      "source": "site",
-      "teams": [
-        "tv"
-      ],
-      "type": "video",
-      "title": "Gutenberg : construire pour ceux qui vont vraiment l’utiliser",
-      "url": "https://wordpress.tv/2026/10/28/gutenberg-construire-pour-ceux-qui-vont-vraiment-lutiliser/",
-      "time": "2026-10-28T07:29:16.000Z",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "via": "WordPress.tv"
-    },
-    {
       "id": "site:learn-courses:https://learn.wordpress.org/course/wordpress-meetup-organizer-orientation/",
       "source": "site",
       "teams": [
@@ -13052,6 +13022,66 @@
       "url": "https://meta.trac.wordpress.org/changeset/15707"
     },
     {
+      "id": "github:WordPress/wordpress-develop#16765",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "List tables: Fix sorting indicators in forced colors mode",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16765",
+      "time": "2026-12-12T09:16:50.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#16716",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Filesystem API: Preserve same-named items in move_dir() fallback",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16716",
+      "time": "2026-12-12T09:14:11.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#16764",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Ipsum: Win the table header hairline on specificity, not !important",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16764",
+      "time": "2026-12-12T08:37:49.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#16763",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Site Health: Add unique test identifier to failed asynchronous test notices",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16763",
+      "time": "2026-12-12T07:17:34.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/wordpress-develop#16728",
       "source": "github",
       "teams": [
@@ -13076,21 +13106,6 @@
       "title": "Administration: Fix comment count bubbles in high contrast mode",
       "url": "https://github.com/WordPress/wordpress-develop/pull/16762",
       "time": "2026-12-12T06:05:59.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#16716",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Filesystem API: Preserve same-named items in move_dir() fallback",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16716",
-      "time": "2026-12-12T05:29:29.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13232,45 +13247,60 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#16756",
+      "id": "github:WordPress/gutenberg#88528",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
       ],
       "type": "pull",
-      "title": "Ipsum: Remove !important from the link underline",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16756",
-      "time": "2026-12-11T19:42:16.000Z",
+      "title": "Core Commands: Restore page navigation in the extensible Site Editor",
+      "url": "https://github.com/WordPress/gutenberg/pull/88528",
+      "time": "2026-12-12T08:41:59.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#16714",
+      "id": "github:WordPress/gutenberg#88527",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
       ],
       "type": "pull",
-      "title": "Media: Preserve the original upload when finalizing converted images",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16714",
-      "time": "2026-12-11T19:41:18.000Z",
+      "title": "Core Commands: Restore Template Parts list routing across Site Editors",
+      "url": "https://github.com/WordPress/gutenberg/pull/88527",
+      "time": "2026-12-12T08:41:09.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#16755",
+      "id": "github:WordPress/gutenberg#88525",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
       ],
       "type": "pull",
-      "title": "Docs: Note that wp_list_categories() does not wrap its list output",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16755",
-      "time": "2026-12-11T19:39:21.000Z",
+      "title": "Client-side media: Fall back to server-side processing when CSP connect-src blocks blob: URLs",
+      "url": "https://github.com/WordPress/gutenberg/pull/88525",
+      "time": "2026-12-12T08:12:18.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88526",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Core Commands: Preserve classic Site Editor routing for Templates and Patterns",
+      "url": "https://github.com/WordPress/gutenberg/pull/88526",
+      "time": "2026-12-12T07:57:22.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13301,21 +13331,6 @@
       "title": "Block Editor: Keep long placeholders clear of the inserter",
       "url": "https://github.com/WordPress/gutenberg/pull/85496",
       "time": "2026-12-12T06:18:11.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88525",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Client-side media: Fall back to server-side processing when CSP connect-src blocks blob: URLs",
-      "url": "https://github.com/WordPress/gutenberg/pull/88525",
-      "time": "2026-12-12T06:33:18.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13457,45 +13472,15 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#88233",
+      "id": "github:WordPress/performance#2801",
       "source": "github",
       "teams": [
-        "core-editor"
+        "core-performance"
       ],
       "type": "pull",
-      "title": "Navigation: Skip the menu description request when the block has no ref",
-      "url": "https://github.com/WordPress/gutenberg/pull/88233",
-      "time": "2026-12-12T02:30:53.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#87757",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "DataViews: Let Ctrl/Cmd+Click open links inside selectable rows",
-      "url": "https://github.com/WordPress/gutenberg/pull/87757",
-      "time": "2026-12-12T02:29:33.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#87194",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Scripts: Wait for the blocks manifest and report its failures",
-      "url": "https://github.com/WordPress/gutenberg/pull/87194",
-      "time": "2026-12-12T02:29:00.000Z",
+      "title": "Modern Image Formats: Generate and serve JPEG fallback for WebP/AVIF uploads",
+      "url": "https://github.com/WordPress/performance/pull/2801",
+      "time": "2026-12-12T08:46:34.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13712,15 +13697,15 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/performance#2707",
+      "id": "github:WordPress/ai#1535",
       "source": "github",
       "teams": [
-        "core-performance"
+        "core-ai"
       ],
       "type": "pull",
-      "title": "Enhanced Responsive Images: Prime attachment caches for images outside the post content",
-      "url": "https://github.com/WordPress/performance/pull/2707",
-      "time": "2026-12-03T14:45:02.000Z",
+      "title": "Onboarding: Add MCP Access experiment to Workspace starter pack",
+      "url": "https://github.com/WordPress/ai/pull/1535",
+      "time": "2026-12-12T08:28:35.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13931,21 +13916,6 @@
       "title": "TEST: Consolidate Abilities tests (F–Z) (290 → 102)",
       "url": "https://github.com/WordPress/ai/pull/1517",
       "time": "2026-12-10T21:44:30.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/ai#1516",
-      "source": "github",
-      "teams": [
-        "core-ai"
-      ],
-      "type": "pull",
-      "title": "TEST: Consolidate C2PA, Text-to-Speech, Key Encryption and MCP tests (311 → 117)",
-      "url": "https://github.com/WordPress/ai/pull/1516",
-      "time": "2026-12-10T21:44:27.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
