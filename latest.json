@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T06:32:12.711Z",
+  "generatedAt": "2026-12-13T09:23:54.667Z",
   "items": [
     {
       "id": "make:core:127584",
@@ -1976,6 +1976,20 @@
       "confidence": 1
     },
     {
+      "id": "make:polyglots:78198",
+      "source": "make",
+      "teams": [
+        "polyglots"
+      ],
+      "type": "post",
+      "title": "I am the plugin author…",
+      "url": "https://make.wordpress.org/polyglots/2026/12/13/i-am-the-plugin-author-265/",
+      "time": "2026-12-13T08:14:25Z",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "make:polyglots:78191",
       "source": "make",
       "teams": [
@@ -2377,20 +2391,6 @@
       "title": "PTE Request for M7tawa Author Limits (Arabic)",
       "url": "https://make.wordpress.org/polyglots/2026/12/11/pte-request-for-m7tawa-author-limits-arabic/",
       "time": "2026-12-11T18:39:34Z",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "make:polyglots:78056",
-      "source": "make",
-      "teams": [
-        "polyglots"
-      ],
-      "type": "post",
-      "title": "PTE Request for DominikShaim Reviews and Conversions for Heureka",
-      "url": "https://make.wordpress.org/polyglots/2026/12/11/pte-request-for-dominikshaim-reviews-and-conversions-for-heureka/",
-      "time": "2026-12-11T12:29:41Z",
       "ask": "none",
       "personas": [],
       "confidence": 1
@@ -10261,6 +10261,21 @@
       "ask": "none",
       "personas": [],
       "confidence": 1,
+      "time": "2026-12-13T08:41:17.000Z",
+      "id": "trac:core:ticket:67050",
+      "type": "ticket",
+      "title": "#67050 wp.shortcode.set() changes other instances parsed from identical attributes",
+      "status": "created",
+      "url": "https://core.trac.wordpress.org/ticket/67050"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
       "time": "2026-12-13T04:15:26.000Z",
       "id": "trac:core:ticket:37633",
       "type": "ticket",
@@ -11552,21 +11567,6 @@
     {
       "source": "trac",
       "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-12-09T23:55:02.000Z",
-      "id": "trac:core:ticket:67006",
-      "type": "ticket",
-      "title": "#67006 Tests: failing comparisons in process-isolated tests crash because ...",
-      "status": "created",
-      "url": "https://core.trac.wordpress.org/ticket/67006"
-    },
-    {
-      "source": "trac",
-      "teams": [
         "meta"
       ],
       "ask": "none",
@@ -12802,6 +12802,21 @@
       "url": "https://meta.trac.wordpress.org/changeset/15707"
     },
     {
+      "id": "github:WordPress/wordpress-develop#16777",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Users: Throw an exception when `wp_hash_password()` cannot hash a password",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16777",
+      "time": "2026-12-13T08:54:41.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/wordpress-develop#16776",
       "source": "github",
       "teams": [
@@ -13012,21 +13027,6 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#10537",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "REST API: Log doing_it_wrong notices to debug.log",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/10537",
-      "time": "2026-12-12T10:29:32.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
       "id": "github:WordPress/gutenberg#88533",
       "source": "github",
       "teams": [
@@ -13035,7 +13035,7 @@
       "type": "pull",
       "title": "Block Editor: Strip a leading byte order mark from editor styles",
       "url": "https://github.com/WordPress/gutenberg/pull/88533",
-      "time": "2026-12-13T06:11:40.000Z",
+      "time": "2026-12-13T08:26:32.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13477,6 +13477,21 @@
       "confidence": 1
     },
     {
+      "id": "github:WordPress/ai#1342",
+      "source": "github",
+      "teams": [
+        "core-ai"
+      ],
+      "type": "pull",
+      "title": "Experiment: Add Table Caption Generation ",
+      "url": "https://github.com/WordPress/ai/pull/1342",
+      "time": "2026-12-13T07:15:13.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/ai#1536",
       "source": "github",
       "teams": [
@@ -13531,21 +13546,6 @@
       "title": "Fix/1488 comment moderation privacy policy",
       "url": "https://github.com/WordPress/ai/pull/1501",
       "time": "2026-12-12T05:07:10.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/ai#1342",
-      "source": "github",
-      "teams": [
-        "core-ai"
-      ],
-      "type": "pull",
-      "title": "Experiment: Add Table Caption Generation ",
-      "url": "https://github.com/WordPress/ai/pull/1342",
-      "time": "2026-12-11T21:52:16.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13696,6 +13696,21 @@
       "title": "TEST: Consolidate AI Workspace tests (282 → 135)",
       "url": "https://github.com/WordPress/ai/pull/1519",
       "time": "2026-12-10T21:44:35.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-playground#4605",
+      "source": "github",
+      "teams": [
+        "playground"
+      ],
+      "type": "pull",
+      "title": "Require code entry for Personal WP remote access",
+      "url": "https://github.com/WordPress/wordpress-playground/pull/4605",
+      "time": "2026-12-13T07:11:31.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13912,15 +13927,15 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-playground#4464",
+      "id": "github:WordPress/openverse#5933",
       "source": "github",
       "teams": [
-        "playground"
+        "openverse"
       ],
       "type": "pull",
-      "title": "Improve runtime startup error page and add copyable details",
-      "url": "https://github.com/WordPress/wordpress-playground/pull/4464",
-      "time": "2026-12-11T17:34:03.000Z",
+      "title": "Fix client-side image detail dimensions overwritten by thumbnail",
+      "url": "https://github.com/WordPress/openverse/pull/5933",
+      "time": "2026-12-13T08:20:25.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -14137,17 +14152,32 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/openverse#2170",
+      "id": "github:WordPress/Learn#3820",
       "source": "github",
       "teams": [
-        "openverse"
+        "training"
       ],
       "type": "issue",
-      "title": "Avoid type-guard in get-additional-sources",
-      "url": "https://github.com/WordPress/openverse/issues/2170",
-      "time": "2026-12-09T19:58:51.000Z",
+      "title": "Marathi translation for \"Behavioral expectations\"",
+      "url": "https://github.com/WordPress/Learn/issues/3820",
+      "time": "2026-12-13T09:01:44.000Z",
       "status": "open",
-      "ask": "join",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/Learn#3818",
+      "source": "github",
+      "teams": [
+        "training"
+      ],
+      "type": "issue",
+      "title": "Marathi translation for \"Open Source Principle 3: Egoless participation\"",
+      "url": "https://github.com/WordPress/Learn/issues/3818",
+      "time": "2026-12-13T07:57:45.000Z",
+      "status": "open",
+      "ask": "none",
       "personas": [],
       "confidence": 1
     },
@@ -14341,36 +14371,6 @@
       "title": "Indonesian translation for \"Using block patterns\"",
       "url": "https://github.com/WordPress/Learn/issues/3871",
       "time": "2026-12-11T20:38:24.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/Learn#3870",
-      "source": "github",
-      "teams": [
-        "training"
-      ],
-      "type": "issue",
-      "title": "Indonesian translation for \"Nesting and using blocks to create visually appealing content\"",
-      "url": "https://github.com/WordPress/Learn/issues/3870",
-      "time": "2026-12-11T20:38:21.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/Learn#3869",
-      "source": "github",
-      "teams": [
-        "training"
-      ],
-      "type": "issue",
-      "title": "Indonesian translation for \"Creating and customizing a header and footer\"",
-      "url": "https://github.com/WordPress/Learn/issues/3869",
-      "time": "2026-12-11T20:38:17.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
