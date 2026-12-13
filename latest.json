@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T21:21:21.807Z",
+  "generatedAt": "2026-12-13T00:49:34.200Z",
   "items": [
     {
       "id": "make:core:127584",
@@ -11572,6 +11572,21 @@
       "ask": "none",
       "personas": [],
       "confidence": 1,
+      "time": "2026-12-12T23:12:31.000Z",
+      "id": "trac:meta:ticket:8526",
+      "type": "ticket",
+      "title": "#8526 Record the release channel sent with core version checks",
+      "status": "created",
+      "url": "https://meta.trac.wordpress.org/ticket/8526"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "meta"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
       "time": "2026-12-11T20:36:04.000Z",
       "id": "trac:meta:changeset:15774",
       "type": "commit",
@@ -12787,6 +12802,36 @@
       "url": "https://meta.trac.wordpress.org/changeset/15707"
     },
     {
+      "id": "github:WordPress/wordpress-develop#16775",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Upgrade/Install: Add a release channel switcher to the Updates screen",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16775",
+      "time": "2026-12-12T23:59:33.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#16774",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Upgrade/Install: Add a bug reporter for non-stable release channels",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16774",
+      "time": "2026-12-12T23:52:39.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/wordpress-develop#16773",
       "source": "github",
       "teams": [
@@ -12795,7 +12840,7 @@
       "type": "pull",
       "title": "Upgrade/Install: Install feature plugins by release channel.",
       "url": "https://github.com/WordPress/wordpress-develop/pull/16773",
-      "time": "2026-12-12T20:23:59.000Z",
+      "time": "2026-12-12T23:11:30.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -12982,30 +13027,105 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#16716",
+      "id": "github:WordPress/gutenberg#88537",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
       ],
       "type": "pull",
-      "title": "Filesystem API: Preserve same-named items in move_dir() fallback",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16716",
-      "time": "2026-12-12T09:14:11.000Z",
+      "title": "Experiments: Turn experiments on by default for release channels",
+      "url": "https://github.com/WordPress/gutenberg/pull/88537",
+      "time": "2026-12-13T00:01:18.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#16764",
+      "id": "github:WordPress/gutenberg#88539",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
       ],
       "type": "pull",
-      "title": "Ipsum: Win the table header hairline on specificity, not !important",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16764",
-      "time": "2026-12-12T08:37:49.000Z",
+      "title": "Experiments: Give every experiment a release channel",
+      "url": "https://github.com/WordPress/gutenberg/pull/88539",
+      "time": "2026-12-12T23:59:04.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88538",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Experiments: Give every experiment a release channel",
+      "url": "https://github.com/WordPress/gutenberg/issues/88538",
+      "time": "2026-12-12T23:42:44.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88536",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Experiments: Turn experiments on by default for release channels",
+      "url": "https://github.com/WordPress/gutenberg/issues/88536",
+      "time": "2026-12-12T23:41:24.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88535",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Release channels: experiment channels and installer integration",
+      "url": "https://github.com/WordPress/gutenberg/issues/88535",
+      "time": "2026-12-12T23:19:03.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88524",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Block Editor: Focus a block inserted between two blocks from outside the canvas",
+      "url": "https://github.com/WordPress/gutenberg/pull/88524",
+      "time": "2026-12-12T23:09:24.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88523",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "insertBlocks() does not move focus to a text block inserted between two blocks",
+      "url": "https://github.com/WordPress/gutenberg/issues/88523",
+      "time": "2026-12-12T22:55:01.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13126,111 +13246,6 @@
       "title": "Client-side media: Fall back to server-side processing when CSP connect-src blocks blob: URLs",
       "url": "https://github.com/WordPress/gutenberg/pull/88525",
       "time": "2026-12-12T19:11:04.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88532",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Docs: Fix broken relative links in package READMEs",
-      "url": "https://github.com/WordPress/gutenberg/pull/88532",
-      "time": "2026-12-12T19:09:50.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88530",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Media categories: Send lowercase orderby to the REST API",
-      "url": "https://github.com/WordPress/gutenberg/pull/88530",
-      "time": "2026-12-12T16:49:05.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88171",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Validate sub-size against maxUploadFileSize before sideloading",
-      "url": "https://github.com/WordPress/gutenberg/pull/88171",
-      "time": "2026-12-12T16:33:49.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#87404",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Tabs: Revisit the visual design so it fits the contexts Tabs is used in",
-      "url": "https://github.com/WordPress/gutenberg/issues/87404",
-      "time": "2026-12-12T16:32:59.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#78379",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Navigation: close hover-opened submenus on Escape key press",
-      "url": "https://github.com/WordPress/gutenberg/pull/78379",
-      "time": "2026-12-12T15:13:41.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#81641",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Terms Query: Support custom query args in the editor",
-      "url": "https://github.com/WordPress/gutenberg/pull/81641",
-      "time": "2026-12-12T14:11:26.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#81300",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Support custom query args in Terms Query block",
-      "url": "https://github.com/WordPress/gutenberg/issues/81300",
-      "time": "2026-12-12T14:11:24.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13912,6 +13927,21 @@
       "confidence": 1
     },
     {
+      "id": "github:WordPress/openverse#255",
+      "source": "github",
+      "teams": [
+        "openverse"
+      ],
+      "type": "issue",
+      "title": "Dependency Dashboard",
+      "url": "https://github.com/WordPress/openverse/issues/255",
+      "time": "2026-12-13T00:33:47.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/openverse#5932",
       "source": "github",
       "teams": [
@@ -13921,21 +13951,6 @@
       "title": "Translate the default page title and description",
       "url": "https://github.com/WordPress/openverse/pull/5932",
       "time": "2026-12-12T19:31:34.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/openverse#255",
-      "source": "github",
-      "teams": [
-        "openverse"
-      ],
-      "type": "issue",
-      "title": "Dependency Dashboard",
-      "url": "https://github.com/WordPress/openverse/issues/255",
-      "time": "2026-12-12T18:14:53.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
