@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T03:27:45.388Z",
+  "generatedAt": "2026-12-13T06:32:12.711Z",
   "items": [
     {
       "id": "make:core:127584",
@@ -10261,6 +10261,21 @@
       "ask": "none",
       "personas": [],
       "confidence": 1,
+      "time": "2026-12-13T04:15:26.000Z",
+      "id": "trac:core:ticket:37633",
+      "type": "ticket",
+      "title": "#37633 Grid View for plugins list in backend",
+      "status": "reopened",
+      "url": "https://core.trac.wordpress.org/ticket/37633#comment:7"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
       "time": "2026-12-12T19:11:28.000Z",
       "id": "trac:core:ticket:67049",
       "type": "ticket",
@@ -11552,21 +11567,6 @@
     {
       "source": "trac",
       "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-12-09T22:50:56.000Z",
-      "id": "trac:core:ticket:67005",
-      "type": "ticket",
-      "title": "#67005 Hide \"Copied\" confirmations less quickly, or let users dismiss them",
-      "status": "created",
-      "url": "https://core.trac.wordpress.org/ticket/67005"
-    },
-    {
-      "source": "trac",
-      "teams": [
         "meta"
       ],
       "ask": "none",
@@ -12802,6 +12802,21 @@
       "url": "https://meta.trac.wordpress.org/changeset/15707"
     },
     {
+      "id": "github:WordPress/wordpress-develop#16776",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Plugins: Add an opt-in grid view to the Installed Plugins screen",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16776",
+      "time": "2026-12-13T03:59:34.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/wordpress-develop#16775",
       "source": "github",
       "teams": [
@@ -13012,15 +13027,30 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#16765",
+      "id": "github:WordPress/gutenberg#88533",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
       ],
       "type": "pull",
-      "title": "List tables: Fix sorting indicators in forced colors mode",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16765",
-      "time": "2026-12-12T09:16:50.000Z",
+      "title": "Block Editor: Strip a leading byte order mark from editor styles",
+      "url": "https://github.com/WordPress/gutenberg/pull/88533",
+      "time": "2026-12-13T06:11:40.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#85496",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Block Editor: Keep long placeholders clear of the inserter",
+      "url": "https://github.com/WordPress/gutenberg/pull/85496",
+      "time": "2026-12-13T06:08:26.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13216,36 +13246,6 @@
       "title": "Core Commands: Fix opening templates and template parts in the extensible site editor",
       "url": "https://github.com/WordPress/gutenberg/pull/88531",
       "time": "2026-12-12T19:35:01.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#76981",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Add JPEG XL (JXL) support",
-      "url": "https://github.com/WordPress/gutenberg/issues/76981",
-      "time": "2026-12-12T19:19:20.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88533",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Block Editor: Strip a leading byte order mark from editor styles",
-      "url": "https://github.com/WordPress/gutenberg/pull/88533",
-      "time": "2026-12-12T19:15:42.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13702,6 +13702,21 @@
       "confidence": 1
     },
     {
+      "id": "github:WordPress/wordpress-playground#4937",
+      "source": "github",
+      "teams": [
+        "playground"
+      ],
+      "type": "pull",
+      "title": "[i18n] Translate the Architecture Browser tab page into Hindi",
+      "url": "https://github.com/WordPress/wordpress-playground/pull/4937",
+      "time": "2026-12-13T06:22:38.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/wordpress-playground#4936",
       "source": "github",
       "teams": [
@@ -13912,21 +13927,6 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-playground#4925",
-      "source": "github",
-      "teams": [
-        "playground"
-      ],
-      "type": "pull",
-      "title": "[i18n] Translate Playground boot and Blueprint progress captions",
-      "url": "https://github.com/WordPress/wordpress-playground/pull/4925",
-      "time": "2026-12-11T16:37:20.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
       "id": "github:WordPress/openverse#255",
       "source": "github",
       "teams": [
@@ -13935,7 +13935,7 @@
       "type": "issue",
       "title": "Dependency Dashboard",
       "url": "https://github.com/WordPress/openverse/issues/255",
-      "time": "2026-12-13T00:33:47.000Z",
+      "time": "2026-12-13T06:19:50.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
