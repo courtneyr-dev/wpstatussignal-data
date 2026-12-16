@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-16T00:38:42.405Z",
+  "generatedAt": "2026-12-16T03:20:25.189Z",
   "items": [
+    {
+      "id": "make:core:127742",
+      "source": "make",
+      "teams": [
+        "core"
+      ],
+      "type": "post",
+      "title": "Dev Chat Agenda – December 16, 2026",
+      "url": "https://make.wordpress.org/core/2026/12/16/dev-chat-agenda-dec-16-2026/",
+      "time": "2026-12-16T02:16:55Z",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
     {
       "id": "make:core:127740",
       "source": "make",
@@ -363,20 +377,6 @@
       "title": "Extending the Inspector and Site Editor screens in WordPress 7.2",
       "url": "https://make.wordpress.org/core/2026/11/24/extending-the-inspector-and-site-editor-screens-in-wordpress-7-2/",
       "time": "2026-11-24T15:27:43Z",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "make:core:127326",
-      "source": "make",
-      "teams": [
-        "core"
-      ],
-      "type": "post",
-      "title": "The editor inspector is now built with DataForm",
-      "url": "https://make.wordpress.org/core/2026/11/24/the-editor-inspector-is-now-built-with-dataform/",
-      "time": "2026-11-24T10:33:24Z",
       "ask": "none",
       "personas": [],
       "confidence": 1
@@ -12912,195 +12912,135 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#80428",
+      "id": "github:WordPress/gutenberg#88661",
       "source": "github",
       "teams": [
         "core-editor"
       ],
-      "type": "pull",
-      "title": "Suggestion mode 2/9: suggestion storage, REST controller, and provider",
-      "url": "https://github.com/WordPress/gutenberg/pull/80428",
-      "time": "2026-12-16T00:36:32.000Z",
+      "type": "issue",
+      "title": "Gutenberg 24.7 release checklist",
+      "url": "https://github.com/WordPress/gutenberg/issues/88661",
+      "time": "2026-12-16T03:15:05.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#88544",
+      "id": "github:WordPress/gutenberg#88596",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Block Editor: Show drop highlight on empty posts and track visual editor drop zone in state",
-      "url": "https://github.com/WordPress/gutenberg/pull/88544",
-      "time": "2026-12-16T00:31:39.000Z",
+      "title": "Global Styles UI: Show the site's current colors first in the color picker",
+      "url": "https://github.com/WordPress/gutenberg/pull/88596",
+      "time": "2026-12-16T03:08:17.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#80432",
+      "id": "github:WordPress/gutenberg#88658",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Suggestion mode 6/9: review UI (Apply / Reject sidebar and summary)",
-      "url": "https://github.com/WordPress/gutenberg/pull/80432",
-      "time": "2026-12-16T00:25:44.000Z",
+      "title": "Global Styles: Skip theme preset slugs when adding a custom shadow, text shadow or font size",
+      "url": "https://github.com/WordPress/gutenberg/pull/88658",
+      "time": "2026-12-16T02:56:45.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#80433",
+      "id": "github:WordPress/gutenberg#88050",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Suggestion mode 7/9: inline live wiring",
-      "url": "https://github.com/WordPress/gutenberg/pull/80433",
-      "time": "2026-12-16T00:23:53.000Z",
+      "title": "Cover: Don't emit aspect-ratio unset when unused",
+      "url": "https://github.com/WordPress/gutenberg/pull/88050",
+      "time": "2026-12-16T02:54:44.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#80431",
+      "id": "github:WordPress/gutenberg#88660",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Suggestion mode 5/9: inline suggestion operations",
-      "url": "https://github.com/WordPress/gutenberg/pull/80431",
-      "time": "2026-12-16T00:23:28.000Z",
+      "title": "Block Editor: Keep blocks locked against removal when typing over a selection",
+      "url": "https://github.com/WordPress/gutenberg/pull/88660",
+      "time": "2026-12-16T02:50:58.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#76521",
+      "id": "github:WordPress/gutenberg#88656",
       "source": "github",
       "teams": [
         "core-editor"
       ],
-      "type": "pull",
-      "title": "Cover: Don't recompute isDark when a Query Loop renders the block per post",
-      "url": "https://github.com/WordPress/gutenberg/pull/76521",
-      "time": "2026-12-16T00:22:47.000Z",
+      "type": "issue",
+      "title": "Typing over a multi-block selection deletes a block locked against removal",
+      "url": "https://github.com/WordPress/gutenberg/issues/88656",
+      "time": "2026-12-16T02:50:20.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#80429",
+      "id": "github:WordPress/gutenberg#88587",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Suggestion mode 3/9: block-level capture (attribute and structural)",
-      "url": "https://github.com/WordPress/gutenberg/pull/80429",
-      "time": "2026-12-16T00:22:42.000Z",
+      "title": "RTC: Reduce document growth on moved blocks in CRDT",
+      "url": "https://github.com/WordPress/gutenberg/pull/88587",
+      "time": "2026-12-16T02:46:56.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#80427",
+      "id": "github:WordPress/gutenberg#88654",
       "source": "github",
       "teams": [
         "core-editor"
       ],
-      "type": "pull",
-      "title": "Suggestion mode 1/9: editor intent (edit/suggest) and experiment gate",
-      "url": "https://github.com/WordPress/gutenberg/pull/80427",
-      "time": "2026-12-16T00:21:21.000Z",
+      "type": "issue",
+      "title": "Notes: Turning a noted paragraph into a List detaches its note",
+      "url": "https://github.com/WordPress/gutenberg/issues/88654",
+      "time": "2026-12-16T02:45:17.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#82048",
+      "id": "github:WordPress/gutenberg#88659",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Suggestion mode 9/9: end-to-end test suite",
-      "url": "https://github.com/WordPress/gutenberg/pull/82048",
-      "time": "2026-12-16T00:20:37.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#80430",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Suggestion mode 4/9: inline marker primitive",
-      "url": "https://github.com/WordPress/gutenberg/pull/80430",
-      "time": "2026-12-16T00:20:14.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#78994",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Suggestion mode: combined feature branch for Playground testing (draft)",
-      "url": "https://github.com/WordPress/gutenberg/pull/78994",
-      "time": "2026-12-16T00:19:48.000Z",
-      "status": "open",
-      "ask": "needs-testing",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88586",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Global Styles: Remove Gutenberg's kses filters for users with unfiltered_html",
-      "url": "https://github.com/WordPress/gutenberg/pull/88586",
-      "time": "2026-12-16T00:15:29.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#82047",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Suggestion mode 8/9: architecture documentation",
-      "url": "https://github.com/WordPress/gutenberg/pull/82047",
-      "time": "2026-12-15T23:59:36.000Z",
+      "title": "Notes: Keep a block's notes when it is switched to a List",
+      "url": "https://github.com/WordPress/gutenberg/pull/88659",
+      "time": "2026-12-16T02:43:51.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13115,22 +13055,82 @@
       "type": "pull",
       "title": "Global Styles UI: Let the color picker accept manually passed variations",
       "url": "https://github.com/WordPress/gutenberg/pull/87846",
-      "time": "2026-12-15T23:45:34.000Z",
+      "time": "2026-12-16T02:41:36.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#85268",
+      "id": "github:WordPress/gutenberg#85474",
       "source": "github",
       "teams": [
         "core-editor"
       ],
-      "type": "issue",
-      "title": "Responsive block/element order controls per breakpoint (Desktop / Tablet / Mobile)",
-      "url": "https://github.com/WordPress/gutenberg/issues/85268",
-      "time": "2026-12-15T23:41:58.000Z",
+      "type": "pull",
+      "title": "Block Tools: Open the block Options menu on right-click in the canvas",
+      "url": "https://github.com/WordPress/gutenberg/pull/85474",
+      "time": "2026-12-16T02:28:17.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#79629",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Block Preview: Add the wp-site-blocks class to the preview block list",
+      "url": "https://github.com/WordPress/gutenberg/pull/79629",
+      "time": "2026-12-16T01:53:57.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88638",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "REST API: Store revisioned meta when an author autosaves their own draft",
+      "url": "https://github.com/WordPress/gutenberg/pull/88638",
+      "time": "2026-12-16T01:47:23.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#85120",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Notes: Flag each note thread with unseen activity",
+      "url": "https://github.com/WordPress/gutenberg/pull/85120",
+      "time": "2026-12-16T01:35:59.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#80427",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Suggestion mode 1/9: editor intent (edit/suggest) and experiment gate",
+      "url": "https://github.com/WordPress/gutenberg/pull/80427",
+      "time": "2026-12-16T01:00:30.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13362,6 +13362,66 @@
       "confidence": 1
     },
     {
+      "id": "github:WordPress/ai#1541",
+      "source": "github",
+      "teams": [
+        "core-ai"
+      ],
+      "type": "issue",
+      "title": "Proposal [Content Translation]: Make the supported language list extendable from Settings",
+      "url": "https://github.com/WordPress/ai/issues/1541",
+      "time": "2026-12-16T02:53:40.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/ai#1546",
+      "source": "github",
+      "teams": [
+        "core-ai"
+      ],
+      "type": "issue",
+      "title": "Manage the multiple tool calls (Mistral problem)",
+      "url": "https://github.com/WordPress/ai/issues/1546",
+      "time": "2026-12-16T02:52:22.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/ai#1550",
+      "source": "github",
+      "teams": [
+        "core-ai"
+      ],
+      "type": "issue",
+      "title": "AI Workspace: approving a post change loses the original when the post has no revisions yet",
+      "url": "https://github.com/WordPress/ai/issues/1550",
+      "time": "2026-12-16T02:48:20.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/ai#1535",
+      "source": "github",
+      "teams": [
+        "core-ai"
+      ],
+      "type": "pull",
+      "title": "Onboarding: Add MCP Access experiment to Workspace starter pack",
+      "url": "https://github.com/WordPress/ai/pull/1535",
+      "time": "2026-12-16T02:44:31.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/ai#1519",
       "source": "github",
       "teams": [
@@ -13431,21 +13491,6 @@
       "title": "AI Workspace: keep a revision of the post before an approved field change",
       "url": "https://github.com/WordPress/ai/pull/1551",
       "time": "2026-12-15T20:35:28.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/ai#1550",
-      "source": "github",
-      "teams": [
-        "core-ai"
-      ],
-      "type": "issue",
-      "title": "AI Workspace: approving a post change loses the original when the post has no revisions yet",
-      "url": "https://github.com/WordPress/ai/issues/1550",
-      "time": "2026-12-15T20:05:50.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13536,51 +13581,6 @@
       "title": "Markdown Feeds: relative links inherit the post's query string and the comment anchor",
       "url": "https://github.com/WordPress/ai/issues/1449",
       "time": "2026-12-15T15:36:50.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/ai#1447",
-      "source": "github",
-      "teams": [
-        "core-ai"
-      ],
-      "type": "issue",
-      "title": "Markdown Feeds: email and telephone links are rewritten as HTTP URLs",
-      "url": "https://github.com/WordPress/ai/issues/1447",
-      "time": "2026-12-15T15:35:19.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/ai#923",
-      "source": "github",
-      "teams": [
-        "core-ai"
-      ],
-      "type": "issue",
-      "title": "Introduce agent users to give AI agents an auditable identity",
-      "url": "https://github.com/WordPress/ai/issues/923",
-      "time": "2026-12-15T14:40:53.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/ai#1546",
-      "source": "github",
-      "teams": [
-        "core-ai"
-      ],
-      "type": "issue",
-      "title": "Manage the multiple tool calls (Mistral problem)",
-      "url": "https://github.com/WordPress/ai/issues/1546",
-      "time": "2026-12-15T08:26:51.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -14037,6 +14037,21 @@
       "confidence": 1
     },
     {
+      "id": "github:WordPress/Learn#3944",
+      "source": "github",
+      "teams": [
+        "training"
+      ],
+      "type": "issue",
+      "title": "SPANISH translation for \"UNDERSTANDING AI PROVIDERS\"",
+      "url": "https://github.com/WordPress/Learn/issues/3944",
+      "time": "2026-12-16T03:13:22.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/Learn#3807",
       "source": "github",
       "teams": [
@@ -14241,21 +14256,6 @@
       "title": "Indonesian translation for \"Introduction to WordPress\"",
       "url": "https://github.com/WordPress/Learn/issues/3858",
       "time": "2026-12-15T15:28:18.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/Learn#3859",
-      "source": "github",
-      "teams": [
-        "training"
-      ],
-      "type": "issue",
-      "title": "Indonesian translation for \"WordPress essentials: Domains and hosting\"",
-      "url": "https://github.com/WordPress/Learn/issues/3859",
-      "time": "2026-12-15T15:27:56.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
