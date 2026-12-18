@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T00:35:57.915Z",
+  "generatedAt": "2026-12-18T03:21:14.844Z",
   "items": [
     {
       "id": "make:core:127742",
@@ -9937,6 +9937,79 @@
       "ask": "none",
       "personas": [],
       "confidence": 1,
+      "time": "2026-12-18T02:34:11.000Z",
+      "id": "trac:core:ticket:67083",
+      "type": "ticket",
+      "title": "#67083 Administration: Gap between open mobile admin menu and main content ...",
+      "status": "closed",
+      "url": "https://core.trac.wordpress.org/ticket/67083#comment:3"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
+      "time": "2026-12-18T01:15:27.000Z",
+      "id": "trac:core:ticket:67045",
+      "type": "ticket",
+      "title": "#67045 List tables: Sorting indicator arrows are broken in high contrast mode",
+      "status": "closed",
+      "url": "https://core.trac.wordpress.org/ticket/67045#comment:9"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
+      "time": "2026-12-18T01:15:26.000Z",
+      "id": "trac:core:changeset:66070",
+      "type": "commit",
+      "title": "[66070] Administration: Fix sort indicators in high contrast mode.  In forced ...",
+      "url": "https://core.trac.wordpress.org/changeset/66070"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
+      "time": "2026-12-18T00:38:38.000Z",
+      "id": "trac:core:ticket:67108",
+      "type": "ticket",
+      "title": "#67108 Tests: Honor the loopback opt-in in the parallel HTTP test",
+      "status": "closed",
+      "url": "https://core.trac.wordpress.org/ticket/67108#comment:3"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
+      "time": "2026-12-18T00:38:37.000Z",
+      "id": "trac:core:changeset:66069",
+      "type": "commit",
+      "title": "[66069] Tests: Honor the loopback opt-in in parallel HTTP tests.  Skip on a ...",
+      "url": "https://core.trac.wordpress.org/changeset/66069"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
       "time": "2026-12-17T23:52:39.000Z",
       "id": "trac:core:ticket:67106",
       "type": "ticket",
@@ -9972,21 +10045,6 @@
       "title": "#67109 REST API: Updating a user with a slug that sanitizes to empty returns ...",
       "status": "created",
       "url": "https://core.trac.wordpress.org/ticket/67109"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-12-17T22:51:11.000Z",
-      "id": "trac:core:ticket:67108",
-      "type": "ticket",
-      "title": "#67108 Tests: Honor the loopback opt-in in the parallel HTTP test",
-      "status": "created",
-      "url": "https://core.trac.wordpress.org/ticket/67108"
     },
     {
       "source": "trac",
@@ -11114,21 +11172,6 @@
       "ask": "none",
       "personas": [],
       "confidence": 1,
-      "time": "2026-12-16T08:00:28.000Z",
-      "id": "trac:core:ticket:67083",
-      "type": "ticket",
-      "title": "#67083 Administration: Gap between open mobile admin menu and main content ...",
-      "status": "created",
-      "url": "https://core.trac.wordpress.org/ticket/67083"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
       "time": "2026-12-16T07:53:09.000Z",
       "id": "trac:core:ticket:67082",
       "type": "ticket",
@@ -11224,65 +11267,6 @@
       "title": "#58427 Retain existing user session when changing password",
       "status": "closed",
       "url": "https://core.trac.wordpress.org/ticket/58427#comment:3"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-12-15T21:32:16.000Z",
-      "id": "trac:core:ticket:67078",
-      "type": "ticket",
-      "title": "#67078 Gap between menu bar and admin panel on narrow screens",
-      "status": "created",
-      "url": "https://core.trac.wordpress.org/ticket/67078"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-12-15T21:11:49.000Z",
-      "id": "trac:core:ticket:67076",
-      "type": "ticket",
-      "title": "#67076 admin-ajax.php: Fatal error for the removed ...",
-      "status": "closed",
-      "url": "https://core.trac.wordpress.org/ticket/67076#comment:4"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-12-15T21:11:49.000Z",
-      "id": "trac:core:changeset:66029",
-      "type": "commit",
-      "title": "[66029] Site Health: Remove the stale `health-check-is-in-debug-mode` Ajax ...",
-      "url": "https://core.trac.wordpress.org/changeset/66029"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-12-15T19:43:22.000Z",
-      "id": "trac:core:ticket:67077",
-      "type": "ticket",
-      "title": "#67077 Editor: Remove attachment IDs from Image and Cover blocks in the theme ...",
-      "status": "created",
-      "url": "https://core.trac.wordpress.org/ticket/67077"
     },
     {
       "source": "trac",
@@ -12609,6 +12593,51 @@
       "url": "https://meta.trac.wordpress.org/changeset/15791"
     },
     {
+      "id": "github:WordPress/wordpress-develop#16921",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Tests: Run five test methods that were missing the `test_` prefix",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16921",
+      "time": "2026-12-18T02:27:02.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#16935",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Options, Meta APIs: Heal stale option cache when the database row is absent",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16935",
+      "time": "2026-12-18T01:59:15.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#13043",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "REST API: Explore a dedicated notes endpoint",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/13043",
+      "time": "2026-12-18T01:01:36.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/wordpress-develop#16889",
       "source": "github",
       "teams": [
@@ -12624,21 +12653,6 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#16935",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Options, Meta APIs: Heal stale option cache when the database row is absent",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16935",
-      "time": "2026-12-17T23:35:00.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
       "id": "github:WordPress/wordpress-develop#16934",
       "source": "github",
       "teams": [
@@ -12648,21 +12662,6 @@
       "title": "REST API: Return a 400 error when updating a user with a slug that sanitizes to empty",
       "url": "https://github.com/WordPress/wordpress-develop/pull/16934",
       "time": "2026-12-17T23:32:13.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#13043",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "REST API: Explore a dedicated notes endpoint",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/13043",
-      "time": "2026-12-17T23:22:29.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -12693,21 +12692,6 @@
       "title": "Tests: Document how to preserve the REST API client fixture",
       "url": "https://github.com/WordPress/wordpress-develop/pull/16933",
       "time": "2026-12-17T23:17:04.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#16932",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Tests: Honor the loopback opt-in in the parallel HTTP test",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16932",
-      "time": "2026-12-17T23:12:38.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -12774,21 +12758,6 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#16921",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Tests: Run six test methods that were missing the `test_` prefix",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16921",
-      "time": "2026-12-17T23:06:32.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
       "id": "github:WordPress/wordpress-develop#16919",
       "source": "github",
       "teams": [
@@ -12834,120 +12803,15 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#85120",
+      "id": "github:WordPress/wordpress-develop#16905",
       "source": "github",
       "teams": [
-        "core-editor"
+        "core"
       ],
       "type": "pull",
-      "title": "Notes: Flag each note thread with unseen activity",
-      "url": "https://github.com/WordPress/gutenberg/pull/85120",
-      "time": "2026-12-18T00:22:19.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#80667",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Adjacent dynamic blocks that render empty leave whitespace in their parent container",
-      "url": "https://github.com/WordPress/gutenberg/issues/80667",
-      "time": "2026-12-18T00:17:18.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88321",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Block Editor Paper Cuts 📄🩸 (WP 7.3)",
-      "url": "https://github.com/WordPress/gutenberg/issues/88321",
-      "time": "2026-12-18T00:10:59.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#84587",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Meta Boxes panel should be expanded by default for new users",
-      "url": "https://github.com/WordPress/gutenberg/issues/84587",
-      "time": "2026-12-18T00:03:13.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#70646",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Add option to unlink margin and padding sides by default",
-      "url": "https://github.com/WordPress/gutenberg/issues/70646",
-      "time": "2026-12-18T00:02:07.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88755",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Tooling: Add Knip to find unused files and exports",
-      "url": "https://github.com/WordPress/gutenberg/pull/88755",
-      "time": "2026-12-17T23:54:44.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88620",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Clear non-gradient background attributes on reset from background options menu",
-      "url": "https://github.com/WordPress/gutenberg/pull/88620",
-      "time": "2026-12-17T23:36:53.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#82362",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Client-side media: Process image edits (crop, rotate, flip) with wasm-vips",
-      "url": "https://github.com/WordPress/gutenberg/pull/82362",
-      "time": "2026-12-17T23:21:06.000Z",
+      "title": "`Tests/functions`: Rename twenty functions test classes to end with Test",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16905",
+      "time": "2026-12-17T23:01:23.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -12962,37 +12826,52 @@
       "type": "pull",
       "title": "Block editor: Announce the new position when blocks are moved",
       "url": "https://github.com/WordPress/gutenberg/pull/88754",
-      "time": "2026-12-17T23:10:21.000Z",
+      "time": "2026-12-18T03:20:17.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#78342",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Copy/pasting images into RichText can result in incorrect image dimensions",
-      "url": "https://github.com/WordPress/gutenberg/issues/78342",
-      "time": "2026-12-17T23:01:08.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#82825",
+      "id": "github:WordPress/gutenberg#33494",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Fix: Image lightbox shrinks when a phone is rotated to landscape",
-      "url": "https://github.com/WordPress/gutenberg/pull/82825",
-      "time": "2026-12-17T22:58:07.000Z",
+      "title": "Block editor: placeholders: try admin shadow",
+      "url": "https://github.com/WordPress/gutenberg/pull/33494",
+      "time": "2026-12-18T03:15:54.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88620",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Clear non-gradient background attributes on reset from background options menu",
+      "url": "https://github.com/WordPress/gutenberg/pull/88620",
+      "time": "2026-12-18T03:08:29.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88706",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Docgen: Parse CLI options with Node's util.parseArgs",
+      "url": "https://github.com/WordPress/gutenberg/pull/88706",
+      "time": "2026-12-18T02:31:18.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13007,52 +12886,157 @@
       "type": "pull",
       "title": "Global Styles: Skip theme preset slugs when adding a custom shadow, text shadow or font size",
       "url": "https://github.com/WordPress/gutenberg/pull/88658",
-      "time": "2026-12-17T22:39:29.000Z",
+      "time": "2026-12-18T02:30:07.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#86472",
+      "id": "github:WordPress/gutenberg#84587",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "issue",
-      "title": "theme.json: Add viewportWidth property support to customTemplates",
-      "url": "https://github.com/WordPress/gutenberg/issues/86472",
-      "time": "2026-12-17T22:35:35.000Z",
+      "title": "Meta Boxes panel should be expanded by default for new users",
+      "url": "https://github.com/WordPress/gutenberg/issues/84587",
+      "time": "2026-12-18T01:53:52.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#54488",
+      "id": "github:WordPress/gutenberg#88321",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "issue",
-      "title": "New Time Block and `time` inline format",
-      "url": "https://github.com/WordPress/gutenberg/issues/54488",
-      "time": "2026-12-17T22:31:39.000Z",
+      "title": "Block Editor Paper Cuts 📄🩸 (WP 7.3)",
+      "url": "https://github.com/WordPress/gutenberg/issues/88321",
+      "time": "2026-12-18T01:42:37.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#87056",
+      "id": "github:WordPress/gutenberg#68364",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Scripts: Control Directives for RTLCSS don't work in `build` command",
+      "url": "https://github.com/WordPress/gutenberg/issues/68364",
+      "time": "2026-12-18T01:37:42.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88746",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Inserter: Label the toggle \"Close\" while the inserter is open",
-      "url": "https://github.com/WordPress/gutenberg/pull/87056",
-      "time": "2026-12-17T22:05:18.000Z",
+      "title": "Block Library: Reword container block descriptions and document the preferred form",
+      "url": "https://github.com/WordPress/gutenberg/pull/88746",
+      "time": "2026-12-18T01:33:58.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88742",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Block descriptions: reword container blocks and document the preferred form",
+      "url": "https://github.com/WordPress/gutenberg/issues/88742",
+      "time": "2026-12-18T01:21:49.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88747",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Block descriptions: decide on the descriptions that don't start with a verb",
+      "url": "https://github.com/WordPress/gutenberg/issues/88747",
+      "time": "2026-12-18T01:20:53.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88749",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Cover, Media & Text: Keep the media when a Replace upload fails",
+      "url": "https://github.com/WordPress/gutenberg/pull/88749",
+      "time": "2026-12-18T01:20:18.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88750",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Image lightbox opens the edited file while the post still shows the original",
+      "url": "https://github.com/WordPress/gutenberg/issues/88750",
+      "time": "2026-12-18T01:18:51.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#79879",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "fix(block-editor): add sticky offset control",
+      "url": "https://github.com/WordPress/gutenberg/pull/79879",
+      "time": "2026-12-18T01:11:27.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#85120",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Notes: Flag each note thread with unseen activity",
+      "url": "https://github.com/WordPress/gutenberg/pull/85120",
+      "time": "2026-12-18T01:09:53.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
