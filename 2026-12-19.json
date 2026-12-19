@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T00:34:42.011Z",
+  "generatedAt": "2026-12-19T03:20:29.430Z",
   "items": [
     {
       "id": "make:core:127742",
@@ -9580,6 +9580,21 @@
       "ask": "none",
       "personas": [],
       "confidence": 1,
+      "time": "2026-12-19T01:08:18.000Z",
+      "id": "trac:core:ticket:67134",
+      "type": "ticket",
+      "title": "#67134 New WordPress, New Database is Redirecting to Another website in server",
+      "status": "created",
+      "url": "https://core.trac.wordpress.org/ticket/67134"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
       "time": "2026-12-19T00:12:21.000Z",
       "id": "trac:core:ticket:67133",
       "type": "ticket",
@@ -10969,20 +10984,6 @@
     {
       "source": "trac",
       "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-12-17T16:02:22.000Z",
-      "id": "trac:core:changeset:66053",
-      "type": "commit",
-      "title": "[66053] Embeds: Correct the `wp_embed_defaults()` return value documentation.  ...",
-      "url": "https://core.trac.wordpress.org/changeset/66053"
-    },
-    {
-      "source": "trac",
-      "teams": [
         "meta"
       ],
       "ask": "none",
@@ -12335,6 +12336,21 @@
       "url": "https://meta.trac.wordpress.org/changeset/15799"
     },
     {
+      "id": "github:WordPress/wordpress-develop#10831",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Taxonomy: Add UI to Category page to indicate default category",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/10831",
+      "time": "2026-12-19T01:46:23.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/wordpress-develop#12310",
       "source": "github",
       "teams": [
@@ -12545,45 +12561,15 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#16895",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Tests: Cover `wp_shortlink_header()`",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16895",
-      "time": "2026-12-18T20:55:00.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88837",
+      "id": "github:WordPress/gutenberg#88658",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Build: Compile package styles with Dart Sass (wp/5.2)",
-      "url": "https://github.com/WordPress/gutenberg/pull/88837",
-      "time": "2026-12-19T00:35:25.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88836",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Build Tooling: Remove WebpackRTLPlugin (wp/5.2)",
-      "url": "https://github.com/WordPress/gutenberg/pull/88836",
-      "time": "2026-12-19T00:35:09.000Z",
+      "title": "Global Styles: Skip theme preset slugs when adding a custom shadow, text shadow or font size",
+      "url": "https://github.com/WordPress/gutenberg/pull/88658",
+      "time": "2026-12-19T03:14:20.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -12598,187 +12584,202 @@
       "type": "pull",
       "title": "Rich Text: Respect the value when a change is not kept",
       "url": "https://github.com/WordPress/gutenberg/pull/88815",
-      "time": "2026-12-19T00:31:36.000Z",
+      "time": "2026-12-19T03:12:50.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#81599",
+      "id": "github:WordPress/gutenberg#58253",
       "source": "github",
       "teams": [
         "core-editor"
       ],
-      "type": "pull",
-      "title": "Notes: Explore a dedicated wp/v2/notes REST endpoint",
-      "url": "https://github.com/WordPress/gutenberg/pull/81599",
-      "time": "2026-12-19T00:25:11.000Z",
+      "type": "issue",
+      "title": "wp-env: run command with double brackets not working",
+      "url": "https://github.com/WordPress/gutenberg/issues/58253",
+      "time": "2026-12-19T03:09:52.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#86869",
+      "id": "github:WordPress/gutenberg#75214",
       "source": "github",
       "teams": [
         "core-editor"
       ],
-      "type": "pull",
-      "title": "Framework: Update Node.js to v24 (wp/5.1)",
-      "url": "https://github.com/WordPress/gutenberg/pull/86869",
-      "time": "2026-12-19T00:23:18.000Z",
+      "type": "issue",
+      "title": "Navigation overlay: close background on click",
+      "url": "https://github.com/WordPress/gutenberg/issues/75214",
+      "time": "2026-12-19T03:04:13.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#88835",
+      "id": "github:WordPress/gutenberg#88855",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Framework: Switch to Node.js 24 (wp/5.1)",
-      "url": "https://github.com/WordPress/gutenberg/pull/88835",
-      "time": "2026-12-19T00:23:12.000Z",
+      "title": "Framework: Switch to Node.js 24 (wp/5.6)",
+      "url": "https://github.com/WordPress/gutenberg/pull/88855",
+      "time": "2026-12-19T02:51:52.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#88834",
+      "id": "github:WordPress/gutenberg#88852",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Build: Compile package styles with Dart Sass (wp/5.1)",
-      "url": "https://github.com/WordPress/gutenberg/pull/88834",
-      "time": "2026-12-19T00:23:10.000Z",
+      "title": "Build: Remove the React Native dependencies (wp/5.6)",
+      "url": "https://github.com/WordPress/gutenberg/pull/88852",
+      "time": "2026-12-19T02:45:32.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#88833",
+      "id": "github:WordPress/gutenberg#88851",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Build Tooling: Remove WebpackRTLPlugin (wp/5.1)",
-      "url": "https://github.com/WordPress/gutenberg/pull/88833",
-      "time": "2026-12-19T00:23:06.000Z",
+      "title": "Build: Update the `puppeteer` alias's `ws` and `tar-fs` lockfile entries (wp/5.6)",
+      "url": "https://github.com/WordPress/gutenberg/pull/88851",
+      "time": "2026-12-19T02:45:31.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#88831",
+      "id": "github:WordPress/gutenberg#88854",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Build: Remove the React Native dependencies (wp/6.3)",
-      "url": "https://github.com/WordPress/gutenberg/pull/88831",
-      "time": "2026-12-19T00:15:51.000Z",
+      "title": "Build: Compile package styles with Dart Sass (wp/5.6)",
+      "url": "https://github.com/WordPress/gutenberg/pull/88854",
+      "time": "2026-12-19T02:43:39.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#86881",
+      "id": "github:WordPress/gutenberg#88853",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Framework: Update Node.js to v24 (wp/6.3)",
-      "url": "https://github.com/WordPress/gutenberg/pull/86881",
-      "time": "2026-12-19T00:07:32.000Z",
+      "title": "wp-env: Use Simple Git instead of NodeGit (wp/5.6)",
+      "url": "https://github.com/WordPress/gutenberg/pull/88853",
+      "time": "2026-12-19T02:43:32.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#88832",
+      "id": "github:WordPress/gutenberg#86874",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Framework: Switch to Node.js 24 (wp/6.3)",
-      "url": "https://github.com/WordPress/gutenberg/pull/88832",
-      "time": "2026-12-19T00:07:29.000Z",
+      "title": "Framework: Update Node.js to v24 (wp/5.6)",
+      "url": "https://github.com/WordPress/gutenberg/pull/86874",
+      "time": "2026-12-19T02:40:56.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#88829",
+      "id": "github:WordPress/gutenberg#88796",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Build: Remove the React Native dependencies (wp/6.2)",
-      "url": "https://github.com/WordPress/gutenberg/pull/88829",
-      "time": "2026-12-18T23:53:16.000Z",
+      "title": "Block Editor: Don't cut blocks that can't be removed",
+      "url": "https://github.com/WordPress/gutenberg/pull/88796",
+      "time": "2026-12-19T02:27:41.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#86880",
+      "id": "github:WordPress/gutenberg#88847",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Framework: Update Node.js to v24 (wp/6.2)",
-      "url": "https://github.com/WordPress/gutenberg/pull/86880",
-      "time": "2026-12-18T23:48:22.000Z",
+      "title": "Build: Remove the React Native dependencies (wp/5.5)",
+      "url": "https://github.com/WordPress/gutenberg/pull/88847",
+      "time": "2026-12-19T02:23:16.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#88830",
+      "id": "github:WordPress/gutenberg#88846",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Framework: Switch to Node.js 24 (wp/6.2)",
-      "url": "https://github.com/WordPress/gutenberg/pull/88830",
-      "time": "2026-12-18T23:48:17.000Z",
+      "title": "Build: Update the `puppeteer` alias's `ws` and `tar-fs` lockfile entries (wp/5.5)",
+      "url": "https://github.com/WordPress/gutenberg/pull/88846",
+      "time": "2026-12-19T02:22:15.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#88827",
+      "id": "github:WordPress/gutenberg#88849",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Build: Remove the React Native dependencies (wp/6.1)",
-      "url": "https://github.com/WordPress/gutenberg/pull/88827",
-      "time": "2026-12-18T23:41:50.000Z",
+      "title": "Build: Compile package styles with Dart Sass (wp/5.5)",
+      "url": "https://github.com/WordPress/gutenberg/pull/88849",
+      "time": "2026-12-19T02:21:59.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88848",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "wp-env: Use Simple Git instead of NodeGit (wp/5.5)",
+      "url": "https://github.com/WordPress/gutenberg/pull/88848",
+      "time": "2026-12-19T02:21:46.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13018,7 +13019,7 @@
       "type": "pull",
       "title": "AI Request Logs: Block plugins and themes that exceed their monthly token limit",
       "url": "https://github.com/WordPress/ai/pull/1547",
-      "time": "2026-12-19T00:27:57.000Z",
+      "time": "2026-12-19T02:16:59.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13685,6 +13686,21 @@
       "confidence": 1
     },
     {
+      "id": "github:WordPress/Learn#3976",
+      "source": "github",
+      "teams": [
+        "training"
+      ],
+      "type": "issue",
+      "title": "SPANISH translation for \"MODULE 1 QUIZ QUIZ\"",
+      "url": "https://github.com/WordPress/Learn/issues/3976",
+      "time": "2026-12-19T02:17:00.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/Learn#3975",
       "source": "github",
       "teams": [
@@ -13889,21 +13905,6 @@
       "title": "Marathi translation for \"Managing a WordPress Multisite network\"",
       "url": "https://github.com/WordPress/Learn/issues/3964",
       "time": "2026-12-16T13:19:03.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/Learn#3963",
-      "source": "github",
-      "teams": [
-        "training"
-      ],
-      "type": "issue",
-      "title": "Marathi translation for \"What is WordPress Multisite?\"",
-      "url": "https://github.com/WordPress/Learn/issues/3963",
-      "time": "2026-12-16T13:19:02.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
