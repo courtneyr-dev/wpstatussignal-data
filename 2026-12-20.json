@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T18:21:32.873Z",
+  "generatedAt": "2026-12-20T21:19:58.153Z",
   "items": [
     {
       "id": "make:core:127742",
@@ -1208,20 +1208,6 @@
       "confidence": 1
     },
     {
-      "id": "make:test:12696",
-      "source": "make",
-      "teams": [
-        "core-test"
-      ],
-      "type": "post",
-      "title": "Test Team Chat Agenda: 1st October, 2026",
-      "url": "https://make.wordpress.org/test/2026/10/01/test-team-chat-agenda-1st-october-2026/",
-      "time": "2026-10-01T07:35:43Z",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
       "id": "make:design:12721",
       "source": "make",
       "teams": [
@@ -1950,6 +1936,34 @@
       "confidence": 1
     },
     {
+      "id": "make:polyglots:79213",
+      "source": "make",
+      "teams": [
+        "polyglots"
+      ],
+      "type": "post",
+      "title": "PTE request: Hiperlink SEO –…",
+      "url": "https://make.wordpress.org/polyglots/2026/12/20/pte-request-hiperlink-seo/",
+      "time": "2026-12-20T20:58:21Z",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "make:polyglots:79208",
+      "source": "make",
+      "teams": [
+        "polyglots"
+      ],
+      "type": "post",
+      "title": "PTE Request for Prozen AI Provider",
+      "url": "https://make.wordpress.org/polyglots/2026/12/20/pte-request-for-prozen-ai-provider/",
+      "time": "2026-12-20T19:02:33Z",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "make:polyglots:79170",
       "source": "make",
       "teams": [
@@ -2337,34 +2351,6 @@
       "title": "Hello Polyglots team,",
       "url": "https://make.wordpress.org/polyglots/2026/12/19/hello-polyglots-team-197/",
       "time": "2026-12-19T10:01:47Z",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "make:polyglots:79065",
-      "source": "make",
-      "teams": [
-        "polyglots"
-      ],
-      "type": "post",
-      "title": "Hello Polyglots team,",
-      "url": "https://make.wordpress.org/polyglots/2026/12/19/hello-polyglots-team-196/",
-      "time": "2026-12-19T08:31:44Z",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "make:polyglots:79062",
-      "source": "make",
-      "teams": [
-        "polyglots"
-      ],
-      "type": "post",
-      "title": "PTE Request for Dran Admin Cleaner",
-      "url": "https://make.wordpress.org/polyglots/2026/12/19/pte-request-for-dran-admin-cleaner-2/",
-      "time": "2026-12-19T07:24:08Z",
       "ask": "none",
       "personas": [],
       "confidence": 1
@@ -6418,6 +6404,20 @@
       "confidence": 1
     },
     {
+      "id": "make:updates:24731",
+      "source": "make",
+      "teams": [
+        "core-test"
+      ],
+      "type": "post",
+      "title": "Test Team Update: 18 December, 2026",
+      "url": "https://make.wordpress.org/updates/2026/12/20/test-team-update-18-december-2026/",
+      "time": "2026-12-20T18:41:20Z",
+      "ask": "none",
+      "personas": [],
+      "confidence": 0.9
+    },
+    {
       "id": "make:updates:24726",
       "source": "make",
       "teams": [
@@ -9580,6 +9580,35 @@
       "ask": "none",
       "personas": [],
       "confidence": 1,
+      "time": "2026-12-20T19:58:13.000Z",
+      "id": "trac:core:ticket:67036",
+      "type": "ticket",
+      "title": "#67036 Updates screen shows an “automatic update,” fails to update from 7.1.5 ...",
+      "status": "closed",
+      "url": "https://core.trac.wordpress.org/ticket/67036#comment:5"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
+      "time": "2026-12-20T19:58:13.000Z",
+      "id": "trac:core:changeset:66092",
+      "type": "commit",
+      "title": "[66092] Upgrade/Install: Clarify the automatic update message for an update ...",
+      "url": "https://core.trac.wordpress.org/changeset/66092"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
       "time": "2026-12-20T01:56:07.000Z",
       "id": "trac:core:ticket:65074",
       "type": "ticket",
@@ -10920,35 +10949,6 @@
       "title": "#67104 Upgrader: support concurrent downloads",
       "status": "created",
       "url": "https://core.trac.wordpress.org/ticket/67104"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-12-17T17:21:37.000Z",
-      "id": "trac:core:ticket:37459",
-      "type": "ticket",
-      "title": "#37459 Add additional layer in WP_Http to support parallel requests without ...",
-      "status": "closed",
-      "url": "https://core.trac.wordpress.org/ticket/37459#comment:11"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-12-17T17:21:37.000Z",
-      "id": "trac:core:changeset:66060",
-      "type": "commit",
-      "title": "[66060] HTTP API: Introduce `wp_remote_request_multiple()`.  The Requests ...",
-      "url": "https://core.trac.wordpress.org/changeset/66060"
     },
     {
       "source": "trac",
@@ -12349,15 +12349,15 @@
       "url": "https://meta.trac.wordpress.org/ticket/6307#comment:2"
     },
     {
-      "id": "github:WordPress/wordpress-develop#16986",
+      "id": "github:WordPress/wordpress-develop#16987",
       "source": "github",
       "teams": [
         "core"
       ],
       "type": "pull",
-      "title": "Administration: Widen the Count/Posts list table column for longer translations",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16986",
-      "time": "2026-12-20T18:00:08.000Z",
+      "title": "Administration: Prevent page content from shifting when switching Help tabs",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16987",
+      "time": "2026-12-20T21:18:12.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -12370,9 +12370,39 @@
         "core"
       ],
       "type": "pull",
-      "title": "#57639: Remove admin email address from password and email change notification emails",
+      "title": "#57639: Users: Add a contact email setting so account emails don't expose the admin email",
       "url": "https://github.com/WordPress/wordpress-develop/pull/12027",
-      "time": "2026-12-20T17:57:17.000Z",
+      "time": "2026-12-20T20:45:33.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#16769",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Customize: Correct the nav menu preview filter PHPDoc",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16769",
+      "time": "2026-12-20T20:18:20.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#16986",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Administration: Widen the Count/Posts list table column for longer translations",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16986",
+      "time": "2026-12-20T18:00:08.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -12544,30 +12574,15 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#16815",
+      "id": "github:WordPress/gutenberg#88867",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
       ],
       "type": "pull",
-      "title": "Comments: Preserve four-byte UTF-8 characters in utf8mb3 comment columns",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16815",
-      "time": "2026-12-20T04:34:45.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#14810",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "REST API: Return 400 when an upload is rejected for a client reason",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/14810",
-      "time": "2026-12-19T22:57:51.000Z",
+      "title": "CustomGradientPicker: Allow adding gradient control points with the keyboard",
+      "url": "https://github.com/WordPress/gutenberg/pull/88867",
+      "time": "2026-12-20T20:13:37.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -12778,21 +12793,6 @@
       "title": "RichText: Remove empty link formats during parse and edit.",
       "url": "https://github.com/WordPress/gutenberg/pull/82174",
       "time": "2026-12-20T09:47:50.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#78824",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Add notes panel command & keyboard shortcut to toggle Notes panel",
-      "url": "https://github.com/WordPress/gutenberg/pull/78824",
-      "time": "2026-12-20T09:23:20.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13249,6 +13249,126 @@
       "confidence": 1
     },
     {
+      "id": "github:WordPress/wordpress-playground#5002",
+      "source": "github",
+      "teams": [
+        "playground"
+      ],
+      "type": "pull",
+      "title": "[PHP-WASM] Support exclusive locks on Windows append streams",
+      "url": "https://github.com/WordPress/wordpress-playground/pull/5002",
+      "time": "2026-12-20T21:17:21.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-playground#5000",
+      "source": "github",
+      "teams": [
+        "playground"
+      ],
+      "type": "pull",
+      "title": "[Blueprints] Skip the default WP-CLI download for custom binary paths",
+      "url": "https://github.com/WordPress/wordpress-playground/pull/5000",
+      "time": "2026-12-20T21:02:10.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-playground#4999",
+      "source": "github",
+      "teams": [
+        "playground"
+      ],
+      "type": "pull",
+      "title": "[PHP-WASM] Name missing Comlink methods in errors",
+      "url": "https://github.com/WordPress/wordpress-playground/pull/4999",
+      "time": "2026-12-20T20:07:34.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-playground#5001",
+      "source": "github",
+      "teams": [
+        "playground"
+      ],
+      "type": "pull",
+      "title": "[Blueprints] Refresh the latest WordPress.org plugin download",
+      "url": "https://github.com/WordPress/wordpress-playground/pull/5001",
+      "time": "2026-12-20T20:07:03.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-playground#4985",
+      "source": "github",
+      "teams": [
+        "playground"
+      ],
+      "type": "pull",
+      "title": "[Website] Guide WordPress and Gutenberg PR preview users to GitHub comments",
+      "url": "https://github.com/WordPress/wordpress-playground/pull/4985",
+      "time": "2026-12-20T19:42:54.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-playground#4543",
+      "source": "github",
+      "teams": [
+        "playground"
+      ],
+      "type": "pull",
+      "title": "[docs] Document WordPress abilities with four translations",
+      "url": "https://github.com/WordPress/wordpress-playground/pull/4543",
+      "time": "2026-12-20T19:42:53.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-playground#4981",
+      "source": "github",
+      "teams": [
+        "playground"
+      ],
+      "type": "pull",
+      "title": "[i18n] Add Marathi (mr) translation for 5 Guides pages",
+      "url": "https://github.com/WordPress/wordpress-playground/pull/4981",
+      "time": "2026-12-20T19:42:51.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-playground#4993",
+      "source": "github",
+      "teams": [
+        "playground"
+      ],
+      "type": "pull",
+      "title": "[i18n] Add French translation for blueprints/intro.md",
+      "url": "https://github.com/WordPress/wordpress-playground/pull/4993",
+      "time": "2026-12-20T19:38:40.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/wordpress-playground#4998",
       "source": "github",
       "teams": [
@@ -13279,51 +13399,6 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-playground#4988",
-      "source": "github",
-      "teams": [
-        "playground"
-      ],
-      "type": "pull",
-      "title": "[i18n] Sync the Hindi Query API page with English and the Hindi glossary",
-      "url": "https://github.com/WordPress/wordpress-playground/pull/4988",
-      "time": "2026-12-19T21:39:04.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-playground#4982",
-      "source": "github",
-      "teams": [
-        "playground"
-      ],
-      "type": "pull",
-      "title": "[i18n] Add French translation for developers/23-architecture/12-browser-service-workers.md",
-      "url": "https://github.com/WordPress/wordpress-playground/pull/4982",
-      "time": "2026-12-19T21:05:37.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-playground#4981",
-      "source": "github",
-      "teams": [
-        "playground"
-      ],
-      "type": "pull",
-      "title": "[i18n] Add Marathi (mr) translation for 5 Guides pages",
-      "url": "https://github.com/WordPress/wordpress-playground/pull/4981",
-      "time": "2026-12-19T20:58:59.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
       "id": "github:WordPress/wordpress-playground#4635",
       "source": "github",
       "teams": [
@@ -13348,51 +13423,6 @@
       "title": "[Website] Open the matching Dock pane from the overlay query parameter",
       "url": "https://github.com/WordPress/wordpress-playground/pull/4601",
       "time": "2026-12-19T14:36:03.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-playground#4994",
-      "source": "github",
-      "teams": [
-        "playground"
-      ],
-      "type": "pull",
-      "title": "[i18n] Add French translation for blueprints/05-steps.md",
-      "url": "https://github.com/WordPress/wordpress-playground/pull/4994",
-      "time": "2026-12-19T08:41:32.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-playground#4995",
-      "source": "github",
-      "teams": [
-        "playground"
-      ],
-      "type": "pull",
-      "title": "[i18n] Add French translation for blueprints/07-json-api-and-function-api.md",
-      "url": "https://github.com/WordPress/wordpress-playground/pull/4995",
-      "time": "2026-12-19T08:40:26.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-playground#4993",
-      "source": "github",
-      "teams": [
-        "playground"
-      ],
-      "type": "pull",
-      "title": "[i18n] Add French translation for blueprints/intro.md",
-      "url": "https://github.com/WordPress/wordpress-playground/pull/4993",
-      "time": "2026-12-19T08:39:06.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13438,36 +13468,6 @@
       "title": "[PHP] Bump to 8.5.14, 8.4.29, 8.3.38 and 8.2.37",
       "url": "https://github.com/WordPress/wordpress-playground/pull/4986",
       "time": "2026-12-18T11:56:53.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-playground#4985",
-      "source": "github",
-      "teams": [
-        "playground"
-      ],
-      "type": "pull",
-      "title": "[Website] Guide WordPress and Gutenberg PR preview users to GitHub comments",
-      "url": "https://github.com/WordPress/wordpress-playground/pull/4985",
-      "time": "2026-12-18T10:53:27.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-playground#4984",
-      "source": "github",
-      "teams": [
-        "playground"
-      ],
-      "type": "pull",
-      "title": "[CLI] Reject requests with more than one Host header",
-      "url": "https://github.com/WordPress/wordpress-playground/pull/4984",
-      "time": "2026-12-18T09:39:37.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13699,6 +13699,66 @@
       "confidence": 1
     },
     {
+      "id": "github:WordPress/Learn#3807",
+      "source": "github",
+      "teams": [
+        "training"
+      ],
+      "type": "issue",
+      "title": "Course: Building WordPress Sites Locally with WordPress Studio",
+      "url": "https://github.com/WordPress/Learn/issues/3807",
+      "time": "2026-12-20T20:24:22.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/Learn#3978",
+      "source": "github",
+      "teams": [
+        "training"
+      ],
+      "type": "issue",
+      "title": "Lesson - Practical: Create your first local site",
+      "url": "https://github.com/WordPress/Learn/issues/3978",
+      "time": "2026-12-20T20:18:18.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/Learn#3973",
+      "source": "github",
+      "teams": [
+        "training"
+      ],
+      "type": "issue",
+      "title": "Marathi Course Translation for \"WordPress meetup organizer training\"",
+      "url": "https://github.com/WordPress/Learn/issues/3973",
+      "time": "2026-12-20T19:39:43.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/Learn#3974",
+      "source": "github",
+      "teams": [
+        "training"
+      ],
+      "type": "issue",
+      "title": "SPANISH translation for \"Practical: Connect an AI Provider\"",
+      "url": "https://github.com/WordPress/Learn/issues/3974",
+      "time": "2026-12-20T19:35:01.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/Learn#3977",
       "source": "github",
       "teams": [
@@ -13707,7 +13767,22 @@
       "type": "issue",
       "title": "Lesson: Installing WordPress Studio",
       "url": "https://github.com/WordPress/Learn/issues/3977",
-      "time": "2026-12-20T16:08:19.000Z",
+      "time": "2026-12-20T19:29:21.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/Learn#3976",
+      "source": "github",
+      "teams": [
+        "training"
+      ],
+      "type": "issue",
+      "title": "SPANISH translation for \"MODULE 1 QUIZ QUIZ\"",
+      "url": "https://github.com/WordPress/Learn/issues/3976",
+      "time": "2026-12-20T19:17:44.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13759,21 +13834,6 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/Learn#3807",
-      "source": "github",
-      "teams": [
-        "training"
-      ],
-      "type": "issue",
-      "title": "Course: Building WordPress Sites Locally with WordPress Studio",
-      "url": "https://github.com/WordPress/Learn/issues/3807",
-      "time": "2026-12-19T21:35:57.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
       "id": "github:WordPress/Learn#3811",
       "source": "github",
       "teams": [
@@ -13798,51 +13858,6 @@
       "title": "Title: Explore text-to-speech / read-aloud for course lesson content",
       "url": "https://github.com/WordPress/Learn/issues/3649",
       "time": "2026-12-19T11:51:05.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/Learn#3976",
-      "source": "github",
-      "teams": [
-        "training"
-      ],
-      "type": "issue",
-      "title": "SPANISH translation for \"MODULE 1 QUIZ QUIZ\"",
-      "url": "https://github.com/WordPress/Learn/issues/3976",
-      "time": "2026-12-19T02:17:00.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/Learn#3974",
-      "source": "github",
-      "teams": [
-        "training"
-      ],
-      "type": "issue",
-      "title": "SPANISH translation for \"Practical: Connect an AI Provider\"",
-      "url": "https://github.com/WordPress/Learn/issues/3974",
-      "time": "2026-12-18T16:03:08.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/Learn#3973",
-      "source": "github",
-      "teams": [
-        "training"
-      ],
-      "type": "issue",
-      "title": "Marathi Course Translation for \"WordPress meetup organizer training\"",
-      "url": "https://github.com/WordPress/Learn/issues/3973",
-      "time": "2026-12-18T11:27:26.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13903,21 +13918,6 @@
       "title": "Marathi translation for \"Planning a variety of events\"",
       "url": "https://github.com/WordPress/Learn/issues/3969",
       "time": "2026-12-18T10:59:03.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/Learn#3968",
-      "source": "github",
-      "teams": [
-        "training"
-      ],
-      "type": "issue",
-      "title": "Marathi translation for \"Getting started\"",
-      "url": "https://github.com/WordPress/Learn/issues/3968",
-      "time": "2026-12-18T10:57:02.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
