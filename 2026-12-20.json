@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T03:21:25.793Z",
+  "generatedAt": "2026-12-20T06:25:30.540Z",
   "items": [
     {
       "id": "make:core:127742",
@@ -1950,6 +1950,20 @@
       "confidence": 1
     },
     {
+      "id": "make:polyglots:79122",
+      "source": "make",
+      "teams": [
+        "polyglots"
+      ],
+      "type": "post",
+      "title": "Title: PTE Request for Talab Mubasher (Arabic)",
+      "url": "https://make.wordpress.org/polyglots/2026/12/20/title-pte-request-for-talab-mubasher-arabic/",
+      "time": "2026-12-20T06:05:47Z",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "make:polyglots:79114",
       "source": "make",
       "teams": [
@@ -2351,20 +2365,6 @@
       "title": "PTE Request for Admin Plugins Description",
       "url": "https://make.wordpress.org/polyglots/2026/12/17/pte-request-for-admin-plugins-description/",
       "time": "2026-12-17T22:24:08Z",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "make:polyglots:78979",
-      "source": "make",
-      "teams": [
-        "polyglots"
-      ],
-      "type": "post",
-      "title": "Translation review request for NiceMenu: French and Italian",
-      "url": "https://make.wordpress.org/polyglots/2026/12/17/translation-review-request-for-nicemenu-french-and-italian/",
-      "time": "2026-12-17T22:05:26Z",
       "ask": "none",
       "personas": [],
       "confidence": 1
@@ -10958,6 +10958,20 @@
       "ask": "none",
       "personas": [],
       "confidence": 1,
+      "time": "2026-12-20T05:42:02.000Z",
+      "id": "trac:meta:changeset:15856",
+      "type": "commit",
+      "title": "[15856] BuddyPress Codex: Prevent horizontal scrolling in the article footer.  ...",
+      "url": "https://meta.trac.wordpress.org/changeset/15856"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "meta"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
       "time": "2026-12-19T16:42:03.000Z",
       "id": "trac:meta:ticket:5928",
       "type": "ticket",
@@ -12335,18 +12349,49 @@
       "url": "https://meta.trac.wordpress.org/ticket/6307#comment:2"
     },
     {
-      "source": "trac",
+      "id": "github:WordPress/wordpress-develop#16983",
+      "source": "github",
       "teams": [
-        "meta"
+        "core"
       ],
+      "type": "pull",
+      "title": "Code Quality: Use recursive PHPStan types for parsed blocks and file listings",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16983",
+      "time": "2026-12-20T05:16:08.000Z",
+      "status": "open",
       "ask": "none",
       "personas": [],
-      "confidence": 1,
-      "time": "2026-12-16T22:59:46.000Z",
-      "id": "trac:meta:changeset:15829",
-      "type": "commit",
-      "title": "[15829] Translate Site & Plugins: Read locale editors and resources from the ...",
-      "url": "https://meta.trac.wordpress.org/changeset/15829"
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#16982",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Administration: Hide other users' non-public posts from unprivileged list tables",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16982",
+      "time": "2026-12-20T04:49:14.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#16815",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Comments: Preserve four-byte UTF-8 characters in utf8mb3 comment columns",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16815",
+      "time": "2026-12-20T04:34:45.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
     },
     {
       "id": "github:WordPress/wordpress-develop#14810",
@@ -12529,45 +12574,90 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#16958",
+      "id": "github:WordPress/gutenberg#88715",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
       ],
       "type": "pull",
-      "title": "Site Editor: Skip block-theme-only REST preloads for classic themes",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16958",
-      "time": "2026-12-19T09:57:11.000Z",
+      "title": "Template field: Show templates added with theme_templates filters in block themes",
+      "url": "https://github.com/WordPress/gutenberg/pull/88715",
+      "time": "2026-12-20T06:18:38.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#16975",
+      "id": "github:WordPress/gutenberg#88796",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
       ],
       "type": "pull",
-      "title": "Options, Meta APIs: Resolve localized setting reset defaults in site locale",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16975",
-      "time": "2026-12-19T09:55:09.000Z",
+      "title": "Block Editor: Don't cut blocks that can't be removed",
+      "url": "https://github.com/WordPress/gutenberg/pull/88796",
+      "time": "2026-12-20T05:58:58.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#16864",
+      "id": "github:WordPress/gutenberg#86850",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
       ],
       "type": "pull",
-      "title": "Posts, Post Types: Reject out-of-range times in _wp_translate_postdata()",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16864",
-      "time": "2026-12-19T09:53:26.000Z",
+      "title": "Focus the post title when entering the Code Editor",
+      "url": "https://github.com/WordPress/gutenberg/pull/86850",
+      "time": "2026-12-20T05:56:00.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88615",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Plugin: Bump minimum required WordPress version to 7.1",
+      "url": "https://github.com/WordPress/gutenberg/pull/88615",
+      "time": "2026-12-20T04:37:54.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88747",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Block descriptions: decide on the descriptions that don't start with a verb",
+      "url": "https://github.com/WordPress/gutenberg/issues/88747",
+      "time": "2026-12-20T03:43:42.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88767",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Navigation Block > Add native layout controls for slide-over drawer overlays (max-width, side anchor, shadow, and admin-bar offset)",
+      "url": "https://github.com/WordPress/gutenberg/issues/88767",
+      "time": "2026-12-20T03:36:44.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -12709,96 +12799,6 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#88866",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Notes: Gate \"Add a new note\" shortcut by post type support",
-      "url": "https://github.com/WordPress/gutenberg/pull/88866",
-      "time": "2026-12-19T19:27:48.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88476",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Block Supports: Allow CSS math functions in block gap values",
-      "url": "https://github.com/WordPress/gutenberg/pull/88476",
-      "time": "2026-12-19T17:51:32.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#9340",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Media Modal (wp.media) hooks not working in some instances",
-      "url": "https://github.com/WordPress/gutenberg/issues/9340",
-      "time": "2026-12-19T17:35:15.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88865",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "MediaUpload: Announce new media frames so plugins can attach listeners",
-      "url": "https://github.com/WordPress/gutenberg/pull/88865",
-      "time": "2026-12-19T17:35:14.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88233",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Navigation: Skip the menu description request when the block has no ref",
-      "url": "https://github.com/WordPress/gutenberg/pull/88233",
-      "time": "2026-12-19T16:05:24.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#86836",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "RSS Block: Fix PHP deprecation notice for feed items without a title",
-      "url": "https://github.com/WordPress/gutenberg/pull/86836",
-      "time": "2026-12-19T16:04:50.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
       "id": "github:WordPress/performance#2284",
       "source": "github",
       "teams": [
@@ -12807,7 +12807,7 @@
       "type": "issue",
       "title": "Sunset the Web Worker Offloading plugin",
       "url": "https://github.com/WordPress/performance/issues/2284",
-      "time": "2026-12-19T19:55:37.000Z",
+      "time": "2026-12-20T04:26:35.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13024,6 +13024,21 @@
       "confidence": 1
     },
     {
+      "id": "github:WordPress/ai#1571",
+      "source": "github",
+      "teams": [
+        "core-ai"
+      ],
+      "type": "pull",
+      "title": "Text to Speech: Fix audio failing when no speech models are preferred",
+      "url": "https://github.com/WordPress/ai/pull/1571",
+      "time": "2026-12-20T06:08:53.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/ai#1569",
       "source": "github",
       "teams": [
@@ -13228,21 +13243,6 @@
       "title": "Proposal: Extensible agent context and instructions for WordPress",
       "url": "https://github.com/WordPress/ai/issues/1526",
       "time": "2026-12-17T12:16:30.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/ai#1156",
-      "source": "github",
-      "teams": [
-        "core-ai"
-      ],
-      "type": "pull",
-      "title": "Add Personas experiment for persona-driven content generation",
-      "url": "https://github.com/WordPress/ai/pull/1156",
-      "time": "2026-12-17T10:17:18.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13482,9 +13482,24 @@
       "type": "issue",
       "title": "Dependency Dashboard",
       "url": "https://github.com/WordPress/openverse/issues/255",
-      "time": "2026-12-20T00:24:55.000Z",
+      "time": "2026-12-20T06:15:32.000Z",
       "status": "open",
       "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/openverse#560",
+      "source": "github",
+      "teams": [
+        "openverse"
+      ],
+      "type": "issue",
+      "title": "Unexpected url from Provider link in Single result view",
+      "url": "https://github.com/WordPress/openverse/issues/560",
+      "time": "2026-12-20T05:40:13.000Z",
+      "status": "open",
+      "ask": "join",
       "personas": [],
       "confidence": 1
     },
@@ -13678,21 +13693,6 @@
       "title": "Add integration tests for pagination page, page_size and response shape",
       "url": "https://github.com/WordPress/openverse/pull/5941",
       "time": "2026-12-18T12:40:21.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/openverse#5956",
-      "source": "github",
-      "teams": [
-        "openverse"
-      ],
-      "type": "issue",
-      "title": "Cloudflare managed challenge (403) on api.openverse.org for every request from our server, with verified credentials too",
-      "url": "https://github.com/WordPress/openverse/issues/5956",
-      "time": "2026-12-18T12:14:58.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
