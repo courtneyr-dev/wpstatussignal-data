@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T09:19:36.030Z",
+  "generatedAt": "2026-12-20T12:22:19.184Z",
   "items": [
     {
       "id": "make:core:127742",
@@ -1950,6 +1950,20 @@
       "confidence": 1
     },
     {
+      "id": "make:polyglots:79146",
+      "source": "make",
+      "teams": [
+        "polyglots"
+      ],
+      "type": "post",
+      "title": "PTE Request for ChatReact –…",
+      "url": "https://make.wordpress.org/polyglots/2026/12/20/pte-request-for-chatreact/",
+      "time": "2026-12-20T11:38:39Z",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "make:polyglots:79142",
       "source": "make",
       "teams": [
@@ -2351,20 +2365,6 @@
       "title": "PTE Request for Sortline",
       "url": "https://make.wordpress.org/polyglots/2026/12/18/pte-request-for-sortline/",
       "time": "2026-12-18T11:29:37Z",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "make:polyglots:78998",
-      "source": "make",
-      "teams": [
-        "polyglots"
-      ],
-      "type": "post",
-      "title": "PTE Request for Sabriel AI (Italian)",
-      "url": "https://make.wordpress.org/polyglots/2026/12/18/pte-request-for-sabriel-ai-italian/",
-      "time": "2026-12-18T11:23:32Z",
       "ask": "none",
       "personas": [],
       "confidence": 1
@@ -12349,6 +12349,51 @@
       "url": "https://meta.trac.wordpress.org/ticket/6307#comment:2"
     },
     {
+      "id": "github:WordPress/wordpress-develop#13363",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Database: Prevent SQL FROM keyword matching inside string literals in wpdb::get_table_from_query()",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/13363",
+      "time": "2026-12-20T12:04:09.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#16984",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Query: Do not trigger date query notices for out-of-range date values in the request URL",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16984",
+      "time": "2026-12-20T11:52:55.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#16868",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Tests: Group the REST client fixture generator with asset-dependent tests",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16868",
+      "time": "2026-12-20T10:43:59.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/wordpress-develop#16983",
       "source": "github",
       "teams": [
@@ -12529,45 +12574,15 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#16980",
+      "id": "github:WordPress/gutenberg#88868",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
       ],
-      "type": "pull",
-      "title": "Administration: Indent sub-items in the Publish and Save meta boxes.",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16980",
-      "time": "2026-12-19T12:43:38.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#16979",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "REST API: Pin comment author details for authenticated non-moderators",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16979",
-      "time": "2026-12-19T10:42:40.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#16978",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Tests: Check that package stylesheets from the style registry are registered",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16978",
-      "time": "2026-12-19T10:02:25.000Z",
+      "type": "issue",
+      "title": "Paragraph → Poetry (Verse) transform keeps source newlines after `<br>`: blank line between every line once saved, not visible in the editor until reload",
+      "url": "https://github.com/WordPress/gutenberg/issues/88868",
+      "time": "2026-12-20T10:34:18.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -12580,9 +12595,54 @@
         "core-editor"
       ],
       "type": "pull",
-      "title": "Blocks: Skip disallowed block types in Convert to blocks",
+      "title": "Blocks: Convert disallowed blocks to allowed ones in Convert to blocks",
       "url": "https://github.com/WordPress/gutenberg/pull/84183",
-      "time": "2026-12-20T08:48:35.000Z",
+      "time": "2026-12-20T10:29:32.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#79878",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "fix(block-editor): handle paste across blocks for single-line text",
+      "url": "https://github.com/WordPress/gutenberg/pull/79878",
+      "time": "2026-12-20T10:24:50.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#82174",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "RichText: Remove empty link formats during parse and edit.",
+      "url": "https://github.com/WordPress/gutenberg/pull/82174",
+      "time": "2026-12-20T09:47:50.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#78824",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Add notes panel command & keyboard shortcut to toggle Notes panel",
+      "url": "https://github.com/WordPress/gutenberg/pull/78824",
+      "time": "2026-12-20T09:23:20.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -12733,66 +12793,6 @@
       "title": "Focus the post title when entering the Code Editor",
       "url": "https://github.com/WordPress/gutenberg/pull/86850",
       "time": "2026-12-20T05:56:00.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88747",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Block descriptions: decide on the descriptions that don't start with a verb",
-      "url": "https://github.com/WordPress/gutenberg/issues/88747",
-      "time": "2026-12-20T03:43:42.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88767",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Navigation Block > Add native layout controls for slide-over drawer overlays (max-width, side anchor, shadow, and admin-bar offset)",
-      "url": "https://github.com/WordPress/gutenberg/issues/88767",
-      "time": "2026-12-20T03:36:44.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88873",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "fix(core-data): save widgets when the batch route is blocked",
-      "url": "https://github.com/WordPress/gutenberg/pull/88873",
-      "time": "2026-12-20T03:17:42.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88778",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Widget Block Editor (Appeareance > Widgets) reports the response is not a valid json response",
-      "url": "https://github.com/WordPress/gutenberg/issues/88778",
-      "time": "2026-12-20T03:17:34.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13024,6 +13024,21 @@
       "confidence": 1
     },
     {
+      "id": "github:WordPress/ai#1572",
+      "source": "github",
+      "teams": [
+        "core-ai"
+      ],
+      "type": "pull",
+      "title": "fix(logging): attribute usage to right source",
+      "url": "https://github.com/WordPress/ai/pull/1572",
+      "time": "2026-12-20T10:06:28.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/ai#1571",
       "source": "github",
       "teams": [
@@ -13228,21 +13243,6 @@
       "title": "TEST: Consolidate remaining Experiments tests (441 → 216)",
       "url": "https://github.com/WordPress/ai/pull/1523",
       "time": "2026-12-17T14:55:28.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/ai#1526",
-      "source": "github",
-      "teams": [
-        "core-ai"
-      ],
-      "type": "issue",
-      "title": "Proposal: Extensible agent context and instructions for WordPress",
-      "url": "https://github.com/WordPress/ai/issues/1526",
-      "time": "2026-12-17T12:16:30.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13482,7 +13482,7 @@
       "type": "issue",
       "title": "Dependency Dashboard",
       "url": "https://github.com/WordPress/openverse/issues/255",
-      "time": "2026-12-20T06:15:32.000Z",
+      "time": "2026-12-20T12:12:58.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13699,6 +13699,21 @@
       "confidence": 1
     },
     {
+      "id": "github:WordPress/Learn#3975",
+      "source": "github",
+      "teams": [
+        "training"
+      ],
+      "type": "issue",
+      "title": "Online Workshop: Design and Submit Block Patterns with AI (Bangla)",
+      "url": "https://github.com/WordPress/Learn/issues/3975",
+      "time": "2026-12-20T10:34:39.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/Learn#3944",
       "source": "github",
       "teams": [
@@ -13708,21 +13723,6 @@
       "title": "SPANISH translation for \"UNDERSTANDING AI PROVIDERS\"",
       "url": "https://github.com/WordPress/Learn/issues/3944",
       "time": "2026-12-20T08:54:04.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/Learn#3975",
-      "source": "github",
-      "teams": [
-        "training"
-      ],
-      "type": "issue",
-      "title": "Online Workshop: Design and Submit Block Patterns with AI (Bangla)",
-      "url": "https://github.com/WordPress/Learn/issues/3975",
-      "time": "2026-12-20T08:32:14.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
