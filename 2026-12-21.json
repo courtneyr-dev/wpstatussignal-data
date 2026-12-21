@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T00:42:40.599Z",
+  "generatedAt": "2026-12-21T03:23:32.185Z",
   "items": [
     {
       "id": "make:core:127742",
@@ -12349,6 +12349,21 @@
       "url": "https://meta.trac.wordpress.org/ticket/6307#comment:2"
     },
     {
+      "id": "github:WordPress/wordpress-develop#16923",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Abilities API: Take the author of the content write abilities as an object",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16923",
+      "time": "2026-12-21T02:32:15.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/wordpress-develop#16987",
       "source": "github",
       "teams": [
@@ -12559,15 +12574,120 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#16982",
+      "id": "github:WordPress/gutenberg#87866",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
       ],
       "type": "pull",
-      "title": "Administration: Hide other users' non-public posts from unprivileged list tables",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16982",
-      "time": "2026-12-20T04:49:14.000Z",
+      "title": "Show template mode: hide the post content block",
+      "url": "https://github.com/WordPress/gutenberg/pull/87866",
+      "time": "2026-12-21T03:18:29.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#81276",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "[WIP]Editor: show the welcome guide before the pattern modal",
+      "url": "https://github.com/WordPress/gutenberg/pull/81276",
+      "time": "2026-12-21T03:08:34.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#56842",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Post editor: saving after switching to and editing template on new post returns 400",
+      "url": "https://github.com/WordPress/gutenberg/issues/56842",
+      "time": "2026-12-21T02:48:51.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#79879",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "fix(block-editor): add sticky offset control",
+      "url": "https://github.com/WordPress/gutenberg/pull/79879",
+      "time": "2026-12-21T02:37:11.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#87276",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Block visibility: Keep differing settings of selected blocks in the Hide modal",
+      "url": "https://github.com/WordPress/gutenberg/pull/87276",
+      "time": "2026-12-21T01:53:09.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#74507",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "List View: Add \"Expand all\" and \"Collapse all\" to the row Options menu",
+      "url": "https://github.com/WordPress/gutenberg/pull/74507",
+      "time": "2026-12-21T01:42:26.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88720",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Docgen: Require Node.js 24.18.0",
+      "url": "https://github.com/WordPress/gutenberg/pull/88720",
+      "time": "2026-12-21T01:12:28.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88883",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Grid: Block loses its span and position when a Paragraph is transformed into a List",
+      "url": "https://github.com/WordPress/gutenberg/issues/88883",
+      "time": "2026-12-21T00:51:19.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -12673,126 +12793,6 @@
       "title": "Client-side media: finalize overwrites original_image and orphans the uploaded file when the main file is replaced twice",
       "url": "https://github.com/WordPress/gutenberg/issues/88878",
       "time": "2026-12-20T23:03:50.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88877",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Docs: Fix links to block source files that moved to TypeScript",
-      "url": "https://github.com/WordPress/gutenberg/pull/88877",
-      "time": "2026-12-20T22:23:28.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88867",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "CustomGradientPicker: Allow adding gradient control points with the keyboard",
-      "url": "https://github.com/WordPress/gutenberg/pull/88867",
-      "time": "2026-12-20T20:13:37.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#80731",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Block Style Variations: Remove variation styles when a dynamic block renders no markup",
-      "url": "https://github.com/WordPress/gutenberg/pull/80731",
-      "time": "2026-12-20T18:13:08.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88876",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Tabs block: Add opt-in server-side rendering on first activation",
-      "url": "https://github.com/WordPress/gutenberg/issues/88876",
-      "time": "2026-12-20T17:51:30.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88875",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "GradientPicker: Remove control points with the Delete and Backspace keys",
-      "url": "https://github.com/WordPress/gutenberg/pull/88875",
-      "time": "2026-12-20T17:26:26.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#50521",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Gradient: Improve removing control points",
-      "url": "https://github.com/WordPress/gutenberg/issues/50521",
-      "time": "2026-12-20T16:17:39.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#84010",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Navigation: Preserve focus when saving inline menu blocks",
-      "url": "https://github.com/WordPress/gutenberg/pull/84010",
-      "time": "2026-12-20T16:17:12.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88233",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Navigation: Skip the menu description request when the block has no ref",
-      "url": "https://github.com/WordPress/gutenberg/pull/88233",
-      "time": "2026-12-20T15:52:36.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
