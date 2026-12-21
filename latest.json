@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T21:19:58.153Z",
+  "generatedAt": "2026-12-21T00:42:40.599Z",
   "items": [
     {
       "id": "make:core:127742",
@@ -5018,6 +5018,20 @@
       "confidence": 1
     },
     {
+      "id": "make:openverse:3031",
+      "source": "make",
+      "teams": [
+        "openverse"
+      ],
+      "type": "post",
+      "title": "A week in Openverse: 2026-12-14 – 2026-12-21",
+      "url": "https://make.wordpress.org/openverse/2026/12/21/last-week-openverse-2026-12-14-2026-12-21/",
+      "time": "2026-12-21T00:23:53Z",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "make:openverse:3030",
       "source": "make",
       "teams": [
@@ -5405,20 +5419,6 @@
       "title": "A week in Openverse: 2025-10-13 – 2025-10-20",
       "url": "https://make.wordpress.org/openverse/2025/10/20/last-week-openverse-2025-10-13-2025-10-20/",
       "time": "2025-10-20T00:26:11Z",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "make:openverse:2416",
-      "source": "make",
-      "teams": [
-        "openverse"
-      ],
-      "type": "post",
-      "title": "A week in Openverse: 2025-09-29 – 2025-10-06",
-      "url": "https://make.wordpress.org/openverse/2025/10/06/last-week-openverse-2025-09-29-2025-10-06/",
-      "time": "2025-10-06T00:24:16Z",
       "ask": "none",
       "personas": [],
       "confidence": 1
@@ -12357,7 +12357,7 @@
       "type": "pull",
       "title": "Administration: Prevent page content from shifting when switching Help tabs",
       "url": "https://github.com/WordPress/wordpress-develop/pull/16987",
-      "time": "2026-12-20T21:18:12.000Z",
+      "time": "2026-12-20T21:22:21.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -12574,6 +12574,126 @@
       "confidence": 1
     },
     {
+      "id": "github:WordPress/gutenberg#88882",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Global Styles: Changing the content width deletes block settings such as \"Enlarge on click\"",
+      "url": "https://github.com/WordPress/gutenberg/issues/88882",
+      "time": "2026-12-21T00:39:50.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88881",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Global Styles: Toggling a block setting copies the site's palette and fonts into that block",
+      "url": "https://github.com/WordPress/gutenberg/issues/88881",
+      "time": "2026-12-21T00:29:03.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88880",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Autosave: Typing after an autosave of a draft doesn't make the post dirty again, and the text can be lost",
+      "url": "https://github.com/WordPress/gutenberg/issues/88880",
+      "time": "2026-12-21T00:20:14.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88879",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "API Fetch: Expired nonce isn't refreshed for requests made with `parse: false`",
+      "url": "https://github.com/WordPress/gutenberg/issues/88879",
+      "time": "2026-12-21T00:08:55.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#85474",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Block Tools: Open the block Options menu on right-click in the canvas",
+      "url": "https://github.com/WordPress/gutenberg/pull/85474",
+      "time": "2026-12-20T23:25:09.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88344",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "wp-build: generated PHP trips Plugin Check (asset-file guard, globals, text domain)",
+      "url": "https://github.com/WordPress/gutenberg/issues/88344",
+      "time": "2026-12-20T23:17:04.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88878",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Client-side media: finalize overwrites original_image and orphans the uploaded file when the main file is replaced twice",
+      "url": "https://github.com/WordPress/gutenberg/issues/88878",
+      "time": "2026-12-20T23:03:50.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88877",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Docs: Fix links to block source files that moved to TypeScript",
+      "url": "https://github.com/WordPress/gutenberg/pull/88877",
+      "time": "2026-12-20T22:23:28.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/gutenberg#88867",
       "source": "github",
       "teams": [
@@ -12673,126 +12793,6 @@
       "title": "Navigation: Skip the menu description request when the block has no ref",
       "url": "https://github.com/WordPress/gutenberg/pull/88233",
       "time": "2026-12-20T15:52:36.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#87297",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "List View: Focus moves from the new block to the List View after pressing Enter in the post title",
-      "url": "https://github.com/WordPress/gutenberg/issues/87297",
-      "time": "2026-12-20T14:12:06.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88874",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Interactivity Router: Skip stale screen reader announcements",
-      "url": "https://github.com/WordPress/gutenberg/pull/88874",
-      "time": "2026-12-20T13:38:52.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88752",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Interactivity Router: \"Loading page\" can be announced after \"Page Loaded.\"",
-      "url": "https://github.com/WordPress/gutenberg/issues/88752",
-      "time": "2026-12-20T13:24:07.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88767",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Navigation Block > Add native layout controls for slide-over drawer overlays (max-width, side anchor, shadow, and admin-bar offset)",
-      "url": "https://github.com/WordPress/gutenberg/issues/88767",
-      "time": "2026-12-20T12:46:03.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88868",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Paragraph → Poetry (Verse) transform keeps source newlines after `<br>`: blank line between every line once saved, not visible in the editor until reload",
-      "url": "https://github.com/WordPress/gutenberg/issues/88868",
-      "time": "2026-12-20T10:34:18.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#84183",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Blocks: Convert disallowed blocks to allowed ones in Convert to blocks",
-      "url": "https://github.com/WordPress/gutenberg/pull/84183",
-      "time": "2026-12-20T10:29:32.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#79878",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "fix(block-editor): handle paste across blocks for single-line text",
-      "url": "https://github.com/WordPress/gutenberg/pull/79878",
-      "time": "2026-12-20T10:24:50.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#82174",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "RichText: Remove empty link formats during parse and edit.",
-      "url": "https://github.com/WordPress/gutenberg/pull/82174",
-      "time": "2026-12-20T09:47:50.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13257,7 +13257,7 @@
       "type": "pull",
       "title": "[PHP-WASM] Support exclusive locks on Windows append streams",
       "url": "https://github.com/WordPress/wordpress-playground/pull/5002",
-      "time": "2026-12-20T21:17:21.000Z",
+      "time": "2026-12-20T23:24:06.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
