@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T00:36:07.927Z",
+  "generatedAt": "2026-12-22T03:21:39.278Z",
   "items": [
     {
       "id": "make:core:127771",
@@ -12191,6 +12191,51 @@
       "url": "https://meta.trac.wordpress.org/changeset/15831"
     },
     {
+      "id": "github:WordPress/wordpress-develop#15451",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Code Quality: Fix the `binaryOp.invalid` PHPStan errors and remove the baseline",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/15451",
+      "time": "2026-12-22T03:09:14.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#14081",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Upgrader: Support concurrent downloads",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/14081",
+      "time": "2026-12-22T02:36:36.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#16280",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Editor: Move theme.json sanitization into its own class and record what it removes",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16280",
+      "time": "2026-12-22T02:23:10.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/wordpress-develop#12310",
       "source": "github",
       "teams": [
@@ -12199,7 +12244,37 @@
       "type": "pull",
       "title": "Comments: Add filter for comment types excluded from queries by default",
       "url": "https://github.com/WordPress/wordpress-develop/pull/12310",
-      "time": "2026-12-22T00:10:28.000Z",
+      "time": "2026-12-22T01:55:36.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#7555",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "REST API: Add author filtering to autosave collections.",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/7555",
+      "time": "2026-12-22T01:04:51.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#16369",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Comments: Only email the post author when a note is created.",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16369",
+      "time": "2026-12-22T00:54:38.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -12230,21 +12305,6 @@
       "title": "Editor: Skip spacing sizes for a zero spacing scale multiplier",
       "url": "https://github.com/WordPress/wordpress-develop/pull/16988",
       "time": "2026-12-21T23:41:39.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#14081",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Upgrader: Support concurrent downloads",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/14081",
-      "time": "2026-12-21T23:02:11.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -12356,90 +12416,135 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#16369",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Comments: Only email the post author when a note is created.",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16369",
-      "time": "2026-12-21T21:11:08.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#7555",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "REST API: Add author filtering to autosave collections.",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/7555",
-      "time": "2026-12-21T21:04:01.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#13020",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "52220 - Fixed displaying posts from first week of year",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/13020",
-      "time": "2026-12-21T20:37:48.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#13026",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Comments: Notes thread followers, and notifications when a thread is resolved or reopened",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/13026",
-      "time": "2026-12-21T18:51:41.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88929",
+      "id": "github:WordPress/gutenberg#88931",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Cover: Remove the flaky isDark test for the editable canvas",
-      "url": "https://github.com/WordPress/gutenberg/pull/88929",
-      "time": "2026-12-22T00:36:42.000Z",
+      "title": "Code Quality: Remove `any` and `unknown` casts of `window`",
+      "url": "https://github.com/WordPress/gutenberg/pull/88931",
+      "time": "2026-12-22T03:17:55.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#83411",
+      "id": "github:WordPress/gutenberg#86836",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Optimize existing media: compare before and after, with a quality slider",
-      "url": "https://github.com/WordPress/gutenberg/pull/83411",
-      "time": "2026-12-22T00:36:09.000Z",
+      "title": "RSS Block: Fix PHP deprecation notice for feed items without a title",
+      "url": "https://github.com/WordPress/gutenberg/pull/86836",
+      "time": "2026-12-22T03:13:24.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88485",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Media Editor Route: Try an edit-in-place mode for the media REST API and in the editor",
+      "url": "https://github.com/WordPress/gutenberg/pull/88485",
+      "time": "2026-12-22T03:10:16.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88913",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Site Editor: Offer a wider desktop layout preset for pages with multi-column content",
+      "url": "https://github.com/WordPress/gutenberg/issues/88913",
+      "time": "2026-12-22T02:49:58.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88682",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Block editor crashes on WordPress 7.2 but works on 7.1.5",
+      "url": "https://github.com/WordPress/gutenberg/issues/88682",
+      "time": "2026-12-22T02:47:30.000Z",
+      "status": "open",
+      "ask": "needs-testing",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88904",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Browser support: Decide how to handle older browsers that users can't upgrade",
+      "url": "https://github.com/WordPress/gutenberg/issues/88904",
+      "time": "2026-12-22T02:43:07.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88922",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Site Editor: Move focus to the screen title in sidebar drilldowns, and expose the widget settings state",
+      "url": "https://github.com/WordPress/gutenberg/pull/88922",
+      "time": "2026-12-22T02:23:49.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#81558",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "WordPress 7.2 and beyond: Pattern Editing follow ups",
+      "url": "https://github.com/WordPress/gutenberg/issues/81558",
+      "time": "2026-12-22T01:54:21.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88405",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Block editor: add non-contiguous selection store foundations",
+      "url": "https://github.com/WordPress/gutenberg/pull/88405",
+      "time": "2026-12-22T01:53:24.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -12454,7 +12559,67 @@
       "type": "pull",
       "title": "Block Library: Reword container block descriptions and document the preferred form",
       "url": "https://github.com/WordPress/gutenberg/pull/88746",
-      "time": "2026-12-22T00:34:26.000Z",
+      "time": "2026-12-22T01:22:35.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#81276",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Editor: show the welcome guide before the pattern modal",
+      "url": "https://github.com/WordPress/gutenberg/pull/81276",
+      "time": "2026-12-22T01:20:33.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88930",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Button text overflows at 200% text-only zoom (fixed height regression of #15359)",
+      "url": "https://github.com/WordPress/gutenberg/issues/88930",
+      "time": "2026-12-22T01:12:46.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#82035",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Media: make the uploader queue extensible",
+      "url": "https://github.com/WordPress/gutenberg/issues/82035",
+      "time": "2026-12-22T01:10:50.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#83411",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Optimize existing media: compare before and after, with a quality slider",
+      "url": "https://github.com/WordPress/gutenberg/pull/83411",
+      "time": "2026-12-22T00:39:58.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -12470,171 +12635,6 @@
       "title": "Notes: Explore a dedicated wp/v2/notes REST endpoint",
       "url": "https://github.com/WordPress/gutenberg/pull/81599",
       "time": "2026-12-22T00:28:19.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88861",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Notes: Read and write notes through the notes entity",
-      "url": "https://github.com/WordPress/gutenberg/pull/88861",
-      "time": "2026-12-22T00:28:14.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88860",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Notes: Add a reactions route under wp/v2/notes",
-      "url": "https://github.com/WordPress/gutenberg/pull/88860",
-      "time": "2026-12-22T00:27:48.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#81546",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Notes: Add a per-action lock for notes",
-      "url": "https://github.com/WordPress/gutenberg/pull/81546",
-      "time": "2026-12-22T00:27:31.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#79406",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Client-side media: Generate a local poster during video upload",
-      "url": "https://github.com/WordPress/gutenberg/pull/79406",
-      "time": "2026-12-22T00:10:11.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#79879",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "fix(block-editor): add sticky offset control",
-      "url": "https://github.com/WordPress/gutenberg/pull/79879",
-      "time": "2026-12-21T23:56:05.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#87083",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Boot: Turn off the save shortcut while an editor canvas is shown",
-      "url": "https://github.com/WordPress/gutenberg/pull/87083",
-      "time": "2026-12-21T23:49:49.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88865",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "MediaUpload: Announce new media frames so plugins can attach listeners",
-      "url": "https://github.com/WordPress/gutenberg/pull/88865",
-      "time": "2026-12-21T23:35:51.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88904",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Browser support: Decide how to handle older browsers that users can't upgrade",
-      "url": "https://github.com/WordPress/gutenberg/issues/88904",
-      "time": "2026-12-21T23:27:11.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88926",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Theme: Add a strong neutral text color for headings",
-      "url": "https://github.com/WordPress/gutenberg/pull/88926",
-      "time": "2026-12-21T23:05:14.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#82294",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Theme: Generate perceptually balanced color ramps",
-      "url": "https://github.com/WordPress/gutenberg/pull/82294",
-      "time": "2026-12-21T23:04:45.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88927",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Theme: Stop hard-coding generated colors in tests and stories",
-      "url": "https://github.com/WordPress/gutenberg/pull/88927",
-      "time": "2026-12-21T22:56:34.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
