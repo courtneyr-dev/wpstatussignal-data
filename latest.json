@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T00:37:31.885Z",
+  "generatedAt": "2026-12-23T03:21:58.944Z",
   "items": [
     {
       "id": "make:core:127771",
@@ -12148,6 +12148,36 @@
       "url": "https://meta.trac.wordpress.org/changeset/15834"
     },
     {
+      "id": "github:WordPress/wordpress-develop#12311",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Comments: Introduce a register_comment_type() API",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/12311",
+      "time": "2026-12-23T02:54:29.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#16950",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Upgrade/Install: Support batched AJAX requests for plugin and theme updates",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16950",
+      "time": "2026-12-23T00:40:57.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/wordpress-develop#16981",
       "source": "github",
       "teams": [
@@ -12193,21 +12223,6 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#12311",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Comments: Introduce a register_comment_type() API",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/12311",
-      "time": "2026-12-23T00:07:54.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
       "id": "github:WordPress/wordpress-develop#16260",
       "source": "github",
       "teams": [
@@ -12217,21 +12232,6 @@
       "title": "Code Quality: Type wpdb query results from the columns selected",
       "url": "https://github.com/WordPress/wordpress-develop/pull/16260",
       "time": "2026-12-22T23:27:45.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#16950",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Upgrade/Install: Support batched AJAX requests for plugin and theme updates",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16950",
-      "time": "2026-12-22T23:26:57.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -12373,81 +12373,6 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#88042",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Image: Use the native dialog element for the lightbox",
-      "url": "https://github.com/WordPress/gutenberg/pull/88042",
-      "time": "2026-12-23T00:37:54.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88297",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Editor: Fix inserter hidden behind the sidebar on mobile",
-      "url": "https://github.com/WordPress/gutenberg/pull/88297",
-      "time": "2026-12-23T00:37:44.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#85426",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Editor: Use the `item_draft_saved` post type label for the draft saved notice",
-      "url": "https://github.com/WordPress/gutenberg/pull/85426",
-      "time": "2026-12-23T00:37:20.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#80432",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Suggestion mode 6/9: review UI (Apply / Reject sidebar and summary)",
-      "url": "https://github.com/WordPress/gutenberg/pull/80432",
-      "time": "2026-12-23T00:36:47.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88571",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "CircularOptionPicker: Mark the selected swatch with a ring instead of a checkmark",
-      "url": "https://github.com/WordPress/gutenberg/pull/88571",
-      "time": "2026-12-23T00:36:45.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
       "id": "github:WordPress/gutenberg#88477",
       "source": "github",
       "teams": [
@@ -12456,127 +12381,97 @@
       "type": "pull",
       "title": "try dragging to add block to canvas",
       "url": "https://github.com/WordPress/gutenberg/pull/88477",
-      "time": "2026-12-23T00:36:44.000Z",
+      "time": "2026-12-23T03:20:25.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#88417",
+      "id": "github:WordPress/gutenberg#81558",
       "source": "github",
       "teams": [
         "core-editor"
       ],
-      "type": "pull",
-      "title": "Commands: Clear the search when the command palette closes",
-      "url": "https://github.com/WordPress/gutenberg/pull/88417",
-      "time": "2026-12-23T00:36:01.000Z",
+      "type": "issue",
+      "title": "WordPress 7.3 and beyond: Pattern Editing follow ups",
+      "url": "https://github.com/WordPress/gutenberg/issues/81558",
+      "time": "2026-12-23T03:17:05.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#88956",
+      "id": "github:WordPress/gutenberg#82048",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "CustomGradientPicker: Add a border to the gradient bar",
-      "url": "https://github.com/WordPress/gutenberg/pull/88956",
-      "time": "2026-12-23T00:35:11.000Z",
+      "title": "Suggestion mode 9/9: end-to-end test suite",
+      "url": "https://github.com/WordPress/gutenberg/pull/82048",
+      "time": "2026-12-23T03:15:28.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#88253",
+      "id": "github:WordPress/gutenberg#78994",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "ComboboxControl, MenuItemsChoice: Infer the value type from the options",
-      "url": "https://github.com/WordPress/gutenberg/pull/88253",
-      "time": "2026-12-23T00:35:09.000Z",
+      "title": "Suggestion mode: combined feature branch for Playground testing (draft)",
+      "url": "https://github.com/WordPress/gutenberg/pull/78994",
+      "time": "2026-12-23T03:10:26.000Z",
+      "status": "open",
+      "ask": "needs-testing",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88999",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Editor: Keep the welcome guide state private",
+      "url": "https://github.com/WordPress/gutenberg/pull/88999",
+      "time": "2026-12-23T02:58:32.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#88615",
+      "id": "github:WordPress/gutenberg#89000",
       "source": "github",
       "teams": [
         "core-editor"
       ],
-      "type": "pull",
-      "title": "Plugin: Bump minimum required WordPress version to 7.1",
-      "url": "https://github.com/WordPress/gutenberg/pull/88615",
-      "time": "2026-12-23T00:34:44.000Z",
+      "type": "issue",
+      "title": "Canvas grid iteration for 7.3",
+      "url": "https://github.com/WordPress/gutenberg/issues/89000",
+      "time": "2026-12-23T02:54:02.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#88052",
+      "id": "github:WordPress/gutenberg#80430",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Tabs: Unify the indicator as a border using the WPDS border width token",
-      "url": "https://github.com/WordPress/gutenberg/pull/88052",
-      "time": "2026-12-23T00:32:41.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88485",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Media Editor Route: Try an edit-in-place mode for the media REST API and in the editor",
-      "url": "https://github.com/WordPress/gutenberg/pull/88485",
-      "time": "2026-12-23T00:31:05.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88190",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Writing flow: Keep the select all multi-selection when the page regains focus",
-      "url": "https://github.com/WordPress/gutenberg/pull/88190",
-      "time": "2026-12-23T00:30:29.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88573",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Placeholder: Match the block toolbar surface",
-      "url": "https://github.com/WordPress/gutenberg/pull/88573",
-      "time": "2026-12-23T00:30:27.000Z",
+      "title": "Suggestion mode 4/9: inline marker primitive",
+      "url": "https://github.com/WordPress/gutenberg/pull/80430",
+      "time": "2026-12-23T02:46:04.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -12591,7 +12486,112 @@
       "type": "pull",
       "title": "Suggestion mode 5/9: inline suggestion operations",
       "url": "https://github.com/WordPress/gutenberg/pull/80431",
-      "time": "2026-12-23T00:27:17.000Z",
+      "time": "2026-12-23T02:43:34.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#82224",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Search: Migrate width to the dimensions block support",
+      "url": "https://github.com/WordPress/gutenberg/pull/82224",
+      "time": "2026-12-23T02:41:51.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#80429",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Suggestion mode 3/9: block-level capture (attribute and structural)",
+      "url": "https://github.com/WordPress/gutenberg/pull/80429",
+      "time": "2026-12-23T02:41:47.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#80433",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Suggestion mode 7/9: inline live wiring",
+      "url": "https://github.com/WordPress/gutenberg/pull/80433",
+      "time": "2026-12-23T02:40:38.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#87381",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Navigation: Don't add a link for a new published page when the menu has a Page List",
+      "url": "https://github.com/WordPress/gutenberg/pull/87381",
+      "time": "2026-12-23T02:38:30.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#80427",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Suggestion mode 1/9: editor intent (edit/suggest) and experiment gate",
+      "url": "https://github.com/WordPress/gutenberg/pull/80427",
+      "time": "2026-12-23T02:37:35.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#80432",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Suggestion mode 6/9: review UI (Apply / Reject sidebar and summary)",
+      "url": "https://github.com/WordPress/gutenberg/pull/80432",
+      "time": "2026-12-23T02:37:32.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#80428",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Suggestion mode 2/9: suggestion storage, REST controller, and provider",
+      "url": "https://github.com/WordPress/gutenberg/pull/80428",
+      "time": "2026-12-23T02:37:19.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13273,6 +13273,51 @@
       "confidence": 1
     },
     {
+      "id": "github:WordPress/openverse#5980",
+      "source": "github",
+      "teams": [
+        "openverse"
+      ],
+      "type": "pull",
+      "title": "Add unit tests for VSnackbar component",
+      "url": "https://github.com/WordPress/openverse/pull/5980",
+      "time": "2026-12-23T01:59:41.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/openverse#5979",
+      "source": "github",
+      "teams": [
+        "openverse"
+      ],
+      "type": "pull",
+      "title": "Ping originally requested comment-only reviewers in PR reminder DAG",
+      "url": "https://github.com/WordPress/openverse/pull/5979",
+      "time": "2026-12-23T01:58:43.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/openverse#5978",
+      "source": "github",
+      "teams": [
+        "openverse"
+      ],
+      "type": "pull",
+      "title": "Validate extracted image extensions in ingestion server",
+      "url": "https://github.com/WordPress/openverse/pull/5978",
+      "time": "2026-12-23T01:44:28.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/openverse#255",
       "source": "github",
       "teams": [
@@ -13447,51 +13492,6 @@
       "title": "Exclude search and bare collection routes from Nuxt sitemap",
       "url": "https://github.com/WordPress/openverse/pull/5968",
       "time": "2026-12-21T16:21:37.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/openverse#5967",
-      "source": "github",
-      "teams": [
-        "openverse"
-      ],
-      "type": "pull",
-      "title": "Sync Storybook languageDirection with in-page language switcher",
-      "url": "https://github.com/WordPress/openverse/pull/5967",
-      "time": "2026-12-21T16:13:34.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/openverse#560",
-      "source": "github",
-      "teams": [
-        "openverse"
-      ],
-      "type": "issue",
-      "title": "Unexpected url from Provider link in Single result view",
-      "url": "https://github.com/WordPress/openverse/issues/560",
-      "time": "2026-12-20T05:40:13.000Z",
-      "status": "open",
-      "ask": "join",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/openverse#5966",
-      "source": "github",
-      "teams": [
-        "openverse"
-      ],
-      "type": "pull",
-      "title": "Avoid re-querying unchanged search results when navigating back",
-      "url": "https://github.com/WordPress/openverse/pull/5966",
-      "time": "2026-12-19T21:22:25.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
