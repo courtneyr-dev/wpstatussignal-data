@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T03:21:32.101Z",
+  "generatedAt": "2026-12-25T06:27:45.983Z",
   "items": [
     {
       "id": "make:core:127808",
@@ -9431,6 +9431,50 @@
       "ask": "none",
       "personas": [],
       "confidence": 1,
+      "time": "2026-12-25T06:18:01.000Z",
+      "id": "trac:core:ticket:66797",
+      "type": "ticket",
+      "title": "#66797 Word count: Words separated by a non-breaking space are counted as one word",
+      "status": "closed",
+      "url": "https://core.trac.wordpress.org/ticket/66797#comment:6"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
+      "time": "2026-12-25T06:18:00.000Z",
+      "id": "trac:core:changeset:66134",
+      "type": "commit",
+      "title": "[66134] Editor: Treat Unicode spaces as separators in the word count.  The ...",
+      "url": "https://core.trac.wordpress.org/changeset/66134"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
+      "time": "2026-12-25T05:57:29.000Z",
+      "id": "trac:core:ticket:67241",
+      "type": "ticket",
+      "title": "#67241 Comments: Bulk action notices do not format the comment count for the ...",
+      "status": "created",
+      "url": "https://core.trac.wordpress.org/ticket/67241"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
       "time": "2026-12-25T00:21:57.000Z",
       "id": "trac:core:ticket:67240",
       "type": "ticket",
@@ -10785,51 +10829,6 @@
       "type": "commit",
       "title": "[66117] Interactivity API: Replace redeclared context properties instead of ...",
       "url": "https://core.trac.wordpress.org/changeset/66117"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-12-23T12:26:27.000Z",
-      "id": "trac:core:ticket:67186",
-      "type": "ticket",
-      "title": "#67186 Comments: Quick Edit allows saving whitespace-only comment content",
-      "status": "created",
-      "url": "https://core.trac.wordpress.org/ticket/67186"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-12-23T12:12:39.000Z",
-      "id": "trac:core:ticket:67185",
-      "type": "ticket",
-      "title": "#67185 Encode quotes in shortcode attributes when KSES filtered the post",
-      "status": "created",
-      "url": "https://core.trac.wordpress.org/ticket/67185"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-12-23T12:01:21.000Z",
-      "id": "trac:core:ticket:67184",
-      "type": "ticket",
-      "title": "#67184 Privacy: Personal data export removes backslashes from the exported data",
-      "status": "created",
-      "url": "https://core.trac.wordpress.org/ticket/67184"
     },
     {
       "source": "trac",
@@ -12234,6 +12233,51 @@
       "url": "https://meta.trac.wordpress.org/changeset/15839"
     },
     {
+      "id": "github:WordPress/wordpress-develop#17109",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "REST API: Return 400 when a plugin rejects an upload or file is empty",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/17109",
+      "time": "2026-12-25T06:15:16.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#17162",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Comments: Format the comment counts in bulk action notices",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/17162",
+      "time": "2026-12-25T06:02:18.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#17063",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Editor: Show the status of synced patterns as read-only.",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/17063",
+      "time": "2026-12-25T03:32:05.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/wordpress-develop#17161",
       "source": "github",
       "teams": [
@@ -12414,225 +12458,105 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#16934",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "REST API: Return a 400 error for a slug that sanitizes to empty when updating a user or creating one on multisite",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16934",
-      "time": "2026-12-24T20:22:31.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#16406",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "REST API: Apply the query arguments of a taxonomy to the terms of a post and their total",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16406",
-      "time": "2026-12-24T20:18:02.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#16407",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "REST API: Let term collections use a LIMIT and page `parent` queries",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16407",
-      "time": "2026-12-24T20:15:20.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88615",
+      "id": "github:WordPress/gutenberg#88063",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Plugin: Bump minimum required WordPress version to 7.1",
-      "url": "https://github.com/WordPress/gutenberg/pull/88615",
-      "time": "2026-12-25T03:15:05.000Z",
+      "title": "BorderBoxControl: Keep split controls on their physical sides in RTL",
+      "url": "https://github.com/WordPress/gutenberg/pull/88063",
+      "time": "2026-12-25T06:27:52.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#88735",
+      "id": "github:WordPress/gutenberg#88573",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Media blocks: Keep focus on the media controls when media is added or…",
-      "url": "https://github.com/WordPress/gutenberg/pull/88735",
-      "time": "2026-12-25T03:14:02.000Z",
+      "title": "Placeholder: Match the block toolbar surface",
+      "url": "https://github.com/WordPress/gutenberg/pull/88573",
+      "time": "2026-12-25T06:27:45.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#89058",
+      "id": "github:WordPress/gutenberg#84428",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Block Editor: Include resolved bound content when copying blocks",
+      "url": "https://github.com/WordPress/gutenberg/pull/84428",
+      "time": "2026-12-25T06:23:21.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#86850",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Focus the post title when entering the Code Editor",
+      "url": "https://github.com/WordPress/gutenberg/pull/86850",
+      "time": "2026-12-25T06:23:20.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#84298",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Visual revisions: Introduce contextual image comparison with a reveal slider",
+      "url": "https://github.com/WordPress/gutenberg/pull/84298",
+      "time": "2026-12-25T06:23:20.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#89079",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Media blocks: Reconnect Video, Audio, File and Playlist to a resumed upload",
+      "url": "https://github.com/WordPress/gutenberg/pull/89079",
+      "time": "2026-12-25T06:22:29.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#89068",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "issue",
-      "title": "Explore ways to communicate min/max limits on numeric InputControl",
-      "url": "https://github.com/WordPress/gutenberg/issues/89058",
-      "time": "2026-12-25T03:02:46.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#89060",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Media upload: a failed upload is not reported and saving stays disabled when `onFileChange` throws",
-      "url": "https://github.com/WordPress/gutenberg/issues/89060",
-      "time": "2026-12-25T03:01:24.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#89061",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Editor: `mediaUpload` drops the abort signal passed by the upload-media queue",
-      "url": "https://github.com/WordPress/gutenberg/issues/89061",
-      "time": "2026-12-25T03:01:05.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#89073",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "List View: the editor crashes with React error #185 when a row is expanded right after a block in another collapsed row is selected (WordPress 7.2)",
-      "url": "https://github.com/WordPress/gutenberg/issues/89073",
-      "time": "2026-12-25T02:58:50.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#89033",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "eslint-plugin: move ESLint plugins to peerDependencies",
-      "url": "https://github.com/WordPress/gutenberg/pull/89033",
-      "time": "2026-12-25T02:57:00.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#89074",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Search: Remove the legacy width attributes and migrate them in block templates",
-      "url": "https://github.com/WordPress/gutenberg/pull/89074",
-      "time": "2026-12-25T02:56:19.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#89054",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Block Mover: Align tooltips with the other block toolbar tooltips",
-      "url": "https://github.com/WordPress/gutenberg/pull/89054",
-      "time": "2026-12-25T02:51:50.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#89055",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Release tools: Convert standalone release scripts to TypeScript",
-      "url": "https://github.com/WordPress/gutenberg/pull/89055",
-      "time": "2026-12-25T02:50:37.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#89056",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "wp-build: Avoid unprefixed global variables in generated PHP",
-      "url": "https://github.com/WordPress/gutenberg/pull/89056",
-      "time": "2026-12-25T02:46:57.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#89069",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Image: Keep the names of the lightbox buttons while it is closed",
-      "url": "https://github.com/WordPress/gutenberg/pull/89069",
-      "time": "2026-12-25T02:43:34.000Z",
+      "title": "Media blocks: reconnect Video, Audio, File and Playlist tracks to a resumed upload",
+      "url": "https://github.com/WordPress/gutenberg/issues/89068",
+      "time": "2026-12-25T06:22:01.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -12647,37 +12571,112 @@
       "type": "pull",
       "title": "MediaEdit: Fix move buttons moving images the wrong way in RTL languages",
       "url": "https://github.com/WordPress/gutenberg/pull/89070",
-      "time": "2026-12-25T02:41:36.000Z",
+      "time": "2026-12-25T06:20:33.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#89049",
+      "id": "github:WordPress/gutenberg#79696",
       "source": "github",
       "teams": [
         "core-editor"
       ],
-      "type": "pull",
-      "title": "Heading: Don't regenerate the anchor after it is cleared",
-      "url": "https://github.com/WordPress/gutenberg/pull/89049",
-      "time": "2026-12-25T02:25:12.000Z",
+      "type": "issue",
+      "title": "Archive template is listed in singular post's template select",
+      "url": "https://github.com/WordPress/gutenberg/issues/79696",
+      "time": "2026-12-25T06:20:32.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#83538",
+      "id": "github:WordPress/gutenberg#89077",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Add emoji picker with Autocomplete grid ",
-      "url": "https://github.com/WordPress/gutenberg/pull/83538",
-      "time": "2026-12-24T23:37:26.000Z",
+      "title": "Editor: Fix the block tools toggle arrow pointing the wrong way in RTL languages",
+      "url": "https://github.com/WordPress/gutenberg/pull/89077",
+      "time": "2026-12-25T06:20:03.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#89078",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Query Total: Format the result counts for the site locale",
+      "url": "https://github.com/WordPress/gutenberg/pull/89078",
+      "time": "2026-12-25T06:19:29.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#89076",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Query Total block: result counts are not formatted for the site locale",
+      "url": "https://github.com/WordPress/gutenberg/issues/89076",
+      "time": "2026-12-25T06:19:06.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#85497",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Style Book: Align keyboard focus with the header layout",
+      "url": "https://github.com/WordPress/gutenberg/pull/85497",
+      "time": "2026-12-25T06:18:50.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#85261",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Respect parent restrictions when wrapping blocks",
+      "url": "https://github.com/WordPress/gutenberg/pull/85261",
+      "time": "2026-12-25T06:18:50.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#84115",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "List: Keep nested lists when pasting a copied list item into a list",
+      "url": "https://github.com/WordPress/gutenberg/pull/84115",
+      "time": "2026-12-25T06:15:54.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -12917,7 +12916,7 @@
       "type": "issue",
       "title": "Markdown Feeds: custom post type archive feed rewrite can omit markdown",
       "url": "https://github.com/WordPress/ai/issues/1583",
-      "time": "2026-12-25T03:15:22.000Z",
+      "time": "2026-12-25T05:48:51.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13359,6 +13358,21 @@
       "confidence": 1
     },
     {
+      "id": "github:WordPress/openverse#255",
+      "source": "github",
+      "teams": [
+        "openverse"
+      ],
+      "type": "issue",
+      "title": "Dependency Dashboard",
+      "url": "https://github.com/WordPress/openverse/issues/255",
+      "time": "2026-12-25T06:17:53.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/openverse#5613",
       "source": "github",
       "teams": [
@@ -13368,21 +13382,6 @@
       "title": "API: verified OAuth2 client still rate-limited as anonymous",
       "url": "https://github.com/WordPress/openverse/issues/5613",
       "time": "2026-12-25T02:44:51.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/openverse#255",
-      "source": "github",
-      "teams": [
-        "openverse"
-      ],
-      "type": "issue",
-      "title": "Dependency Dashboard",
-      "url": "https://github.com/WordPress/openverse/issues/255",
-      "time": "2026-12-25T00:25:24.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
