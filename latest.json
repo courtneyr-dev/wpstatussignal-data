@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T21:19:56.818Z",
+  "generatedAt": "2026-12-26T00:36:42.581Z",
   "items": [
     {
       "id": "make:core:127808",
@@ -1909,6 +1909,20 @@
       "confidence": 1
     },
     {
+      "id": "make:polyglots:79733",
+      "source": "make",
+      "teams": [
+        "polyglots"
+      ],
+      "type": "post",
+      "title": "PTE Request for Aironev Pazaryeri Entegrasyonu for Hepsiburada",
+      "url": "https://make.wordpress.org/polyglots/2026/12/25/pte-request-for-aironev-pazaryeri-entegrasyonu-for-hepsiburada/",
+      "time": "2026-12-25T23:42:10Z",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "make:polyglots:79723",
       "source": "make",
       "teams": [
@@ -2310,20 +2324,6 @@
       "title": "PTE Request for Concedo",
       "url": "https://make.wordpress.org/polyglots/2026/12/24/pte-request-for-concedo/",
       "time": "2026-12-24T11:37:14Z",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "make:polyglots:79587",
-      "source": "make",
-      "teams": [
-        "polyglots"
-      ],
-      "type": "post",
-      "title": "PTE Request for SiteLint",
-      "url": "https://make.wordpress.org/polyglots/2026/12/24/pte-request-for-sitelint/",
-      "time": "2026-12-24T11:37:08Z",
       "ask": "none",
       "personas": [],
       "confidence": 1
@@ -9431,6 +9431,35 @@
       "ask": "none",
       "personas": [],
       "confidence": 1,
+      "time": "2026-12-25T23:48:43.000Z",
+      "id": "trac:core:ticket:67225",
+      "type": "ticket",
+      "title": "#67225 External Libraries: Update getID3 to version 1.9.29",
+      "status": "closed",
+      "url": "https://core.trac.wordpress.org/ticket/67225#comment:5"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
+      "time": "2026-12-25T23:48:42.000Z",
+      "id": "trac:core:changeset:66135",
+      "type": "commit",
+      "title": "[66135] External Libraries: Update getID3 to version 1.9.29.  This update ...",
+      "url": "https://core.trac.wordpress.org/changeset/66135"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
       "time": "2026-12-25T10:50:35.000Z",
       "id": "trac:core:ticket:58991",
       "type": "ticket",
@@ -9825,21 +9854,6 @@
       "title": "#67227 Site Health: Warn when the PHP version may be missing patch-level ...",
       "status": "created",
       "url": "https://core.trac.wordpress.org/ticket/67227"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-12-24T12:06:27.000Z",
-      "id": "trac:core:ticket:67225",
-      "type": "ticket",
-      "title": "#67225 External Libraries: Update getID3 to version 1.9.29",
-      "status": "created",
-      "url": "https://core.trac.wordpress.org/ticket/67225"
     },
     {
       "source": "trac",
@@ -10806,34 +10820,6 @@
       "type": "commit",
       "title": "[66124] Toolbar: Use the admin bar height custom property instead of hardcoded ...",
       "url": "https://core.trac.wordpress.org/changeset/66124"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-12-23T17:52:27.000Z",
-      "id": "trac:core:changeset:66123",
-      "type": "commit",
-      "title": "[66123] Tests: Check network option cache isolation.  Give an option different ...",
-      "url": "https://core.trac.wordpress.org/changeset/66123"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-12-23T17:51:12.000Z",
-      "id": "trac:core:changeset:66122",
-      "type": "commit",
-      "title": "[66122] Tests: Check that `get_options()` uses one query.  Request an uncached ...",
-      "url": "https://core.trac.wordpress.org/changeset/66122"
     },
     {
       "source": "trac",
@@ -12240,6 +12226,51 @@
       "url": "https://meta.trac.wordpress.org/ticket/8523#comment:5"
     },
     {
+      "id": "github:WordPress/wordpress-develop#17157",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "REST API: Accept any emoji as a note reaction",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/17157",
+      "time": "2026-12-26T00:12:13.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#17178",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Tests: Fix the order of expected and actual values in assertions",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/17178",
+      "time": "2026-12-25T23:41:26.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#17179",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Tests: Use more specific assertions in various tests",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/17179",
+      "time": "2026-12-25T23:41:18.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/wordpress-develop#17177",
       "source": "github",
       "teams": [
@@ -12420,45 +12451,60 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#17171",
+      "id": "github:WordPress/gutenberg#83538",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
       ],
       "type": "pull",
-      "title": "Build/Test Tools: Update PHPStan to 2.4.1.",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/17171",
-      "time": "2026-12-25T10:21:22.000Z",
+      "title": "Add emoji picker with Autocomplete grid ",
+      "url": "https://github.com/WordPress/gutenberg/pull/83538",
+      "time": "2026-12-26T00:31:31.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#17170",
+      "id": "github:WordPress/gutenberg#89099",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
       ],
       "type": "pull",
-      "title": "Upgrade/Install: Show language names in the translation updates list",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/17170",
-      "time": "2026-12-25T09:30:20.000Z",
+      "title": "DataViews: Preserve the selected density across layout changes",
+      "url": "https://github.com/WordPress/gutenberg/pull/89099",
+      "time": "2026-12-26T00:25:43.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#17169",
+      "id": "github:WordPress/gutenberg#76380",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "DataViews density option: preserve selection across layout selection",
+      "url": "https://github.com/WordPress/gutenberg/issues/76380",
+      "time": "2026-12-26T00:25:28.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#89049",
+      "source": "github",
+      "teams": [
+        "core-editor"
       ],
       "type": "pull",
-      "title": "General: Format post counts for the locale in wp_get_archives()",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/17169",
-      "time": "2026-12-25T09:18:32.000Z",
+      "title": "Heading: Don't regenerate the anchor after it is cleared",
+      "url": "https://github.com/WordPress/gutenberg/pull/89049",
+      "time": "2026-12-25T22:47:20.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -12615,21 +12661,6 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#83538",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Add emoji picker with Autocomplete grid ",
-      "url": "https://github.com/WordPress/gutenberg/pull/83538",
-      "time": "2026-12-25T18:03:50.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
       "id": "github:WordPress/gutenberg#88792",
       "source": "github",
       "teams": [
@@ -12645,45 +12676,30 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#88253",
+      "id": "github:WordPress/performance#2803",
       "source": "github",
       "teams": [
-        "core-editor"
+        "core-performance"
       ],
       "type": "pull",
-      "title": "ComboboxControl, MenuItemsChoice: Infer the value type from the options",
-      "url": "https://github.com/WordPress/gutenberg/pull/88253",
-      "time": "2026-12-25T17:32:21.000Z",
+      "title": "Call wp_sizes_attribute_includes_valid_auto() directly in Image Prioritizer",
+      "url": "https://github.com/WordPress/performance/pull/2803",
+      "time": "2026-12-26T00:13:33.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#88991",
+      "id": "github:WordPress/performance#2811",
       "source": "github",
       "teams": [
-        "core-editor"
+        "core-performance"
       ],
       "type": "pull",
-      "title": "Editor: Use a weaker stroke for the dividers inside panels",
-      "url": "https://github.com/WordPress/gutenberg/pull/88991",
-      "time": "2026-12-25T17:31:33.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#89095",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Paste: Audio elements are not converted to an Audio block",
-      "url": "https://github.com/WordPress/gutenberg/issues/89095",
-      "time": "2026-12-25T17:30:39.000Z",
+      "title": "Run PHPUnit tests with WP_DEBUG enabled",
+      "url": "https://github.com/WordPress/performance/pull/2811",
+      "time": "2026-12-26T00:12:09.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -12714,21 +12730,6 @@
       "title": "Add support for chronological and pagination transitions",
       "url": "https://github.com/WordPress/performance/pull/2336",
       "time": "2026-12-24T08:17:46.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/performance#2803",
-      "source": "github",
-      "teams": [
-        "core-performance"
-      ],
-      "type": "pull",
-      "title": "Call wp_sizes_attribute_includes_valid_auto() directly in Image Prioritizer",
-      "url": "https://github.com/WordPress/performance/pull/2803",
-      "time": "2026-12-24T04:03:56.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -12894,21 +12895,6 @@
       "title": "Improve query var normalization",
       "url": "https://github.com/WordPress/performance/pull/1949",
       "time": "2026-12-17T14:29:17.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/performance#2550",
-      "source": "github",
-      "teams": [
-        "core-performance"
-      ],
-      "type": "pull",
-      "title": "Feature: CSS Gradient Low Quality Image Placeholders",
-      "url": "https://github.com/WordPress/performance/pull/2550",
-      "time": "2026-12-17T10:05:46.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13817,34 +13803,6 @@
   ],
   "meetings": [
     {
-      "team": "sustainability",
-      "title": "DEIB Working Group: DEIB Meeting",
-      "startsAt": "2026-12-25T13:00:00Z",
-      "channel": "deib-working-group",
-      "url": "https://make.wordpress.org/sustainability/"
-    },
-    {
-      "team": "playground",
-      "title": "Playground: Playground Team Meeting",
-      "startsAt": "2026-12-25T14:00:00Z",
-      "channel": "playground",
-      "url": "https://make.wordpress.org/playground/"
-    },
-    {
-      "team": "unassigned",
-      "title": "GatherPress: GatherPress Huddle",
-      "startsAt": "2026-12-25T15:00:00Z",
-      "channel": "gatherpress",
-      "url": "https://make.wordpress.org/meetings/"
-    },
-    {
-      "team": "training",
-      "title": "Training: Training Team  Office Hours",
-      "startsAt": "2026-12-25T15:00:00Z",
-      "channel": "training",
-      "url": "https://make.wordpress.org/training/"
-    },
-    {
       "team": "training",
       "title": "Training: Training Team weekly meetings",
       "startsAt": "2026-12-29T07:00:00Z",
@@ -13939,6 +13897,26 @@
       "startsAt": "2026-12-31T15:00:00Z",
       "channel": "wptv",
       "url": "https://make.wordpress.org/tv/"
+    },
+    {
+      "team": "photos",
+      "title": "Photos: Photo Directory Team Meeting",
+      "startsAt": "2027-01-01T13:00:00Z",
+      "channel": "photos",
+      "url": "https://make.wordpress.org/photos/"
+    },
+    {
+      "team": "unassigned",
+      "title": "DEIB working group: DEIB office hours",
+      "startsAt": "2027-01-01T14:00:00Z",
+      "url": "https://make.wordpress.org/meetings/"
+    },
+    {
+      "team": "unassigned",
+      "title": "GatherPress: GatherPress Huddle",
+      "startsAt": "2027-01-01T15:00:00Z",
+      "channel": "gatherpress",
+      "url": "https://make.wordpress.org/meetings/"
     }
   ],
   "tickets": []
