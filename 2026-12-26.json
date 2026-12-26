@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T18:28:39.002Z",
+  "generatedAt": "2026-12-26T21:19:14.417Z",
   "items": [
     {
       "id": "make:core:127808",
@@ -1909,6 +1909,20 @@
       "confidence": 1
     },
     {
+      "id": "make:polyglots:79818",
+      "source": "make",
+      "teams": [
+        "polyglots"
+      ],
+      "type": "post",
+      "title": "PTE Request for Georg Kloster Connect Hub",
+      "url": "https://make.wordpress.org/polyglots/2026/12/26/pte-request-for-georg-kloster-connect-hub/",
+      "time": "2026-12-26T19:40:04Z",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "make:polyglots:79812",
       "source": "make",
       "teams": [
@@ -2310,20 +2324,6 @@
       "title": "PTE Request for Logvia –…",
       "url": "https://make.wordpress.org/polyglots/2026/12/25/pte-request-for-logvia/",
       "time": "2026-12-25T12:49:07Z",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "make:polyglots:79659",
-      "source": "make",
-      "teams": [
-        "polyglots"
-      ],
-      "type": "post",
-      "title": "PTE Request for SmokyForms (tr_TR)",
-      "url": "https://make.wordpress.org/polyglots/2026/12/25/pte-request-for-smokyforms-tr_tr/",
-      "time": "2026-12-25T12:38:53Z",
       "ask": "none",
       "personas": [],
       "confidence": 1
@@ -9401,6 +9401,20 @@
       "ask": "none",
       "personas": [],
       "confidence": 1,
+      "time": "2026-12-26T19:42:34.000Z",
+      "id": "trac:core:changeset:66136",
+      "type": "commit",
+      "title": "[66136] Build/Test Tools: Update PHPStan to 2.4.1.  The extensions ...",
+      "url": "https://core.trac.wordpress.org/changeset/66136"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
       "time": "2026-12-26T17:48:57.000Z",
       "id": "trac:core:ticket:67252",
       "type": "ticket",
@@ -10777,20 +10791,6 @@
       "title": "#67190 Comments: The new note email shows the markup of mentions",
       "status": "created",
       "url": "https://core.trac.wordpress.org/ticket/67190"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-12-23T20:43:18.000Z",
-      "id": "trac:core:changeset:66125",
-      "type": "commit",
-      "title": "[66125] REST API: Avoid infinite recursion when a post is its own parent.  ...",
-      "url": "https://core.trac.wordpress.org/changeset/66125"
     },
     {
       "source": "trac",
@@ -12197,6 +12197,51 @@
       "url": "https://meta.trac.wordpress.org/ticket/8523#comment:5"
     },
     {
+      "id": "github:WordPress/wordpress-develop#17185",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Build/Test Tools: Enable stricter PHPStan checks in the strict paths",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/17185",
+      "time": "2026-12-26T21:19:22.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#17183",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Bootstrap/Load: Make the wp_die() back link work under a strict CSP",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/17183",
+      "time": "2026-12-26T21:09:08.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#17184",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Build/Test Tools: Add a PHPStan return type extension for wp_slash()",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/17184",
+      "time": "2026-12-26T20:57:08.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/wordpress-develop#12311",
       "source": "github",
       "teams": [
@@ -12205,7 +12250,37 @@
       "type": "pull",
       "title": "Comments: Introduce a register_comment_type() API",
       "url": "https://github.com/WordPress/wordpress-develop/pull/12311",
-      "time": "2026-12-26T17:38:10.000Z",
+      "time": "2026-12-26T20:39:54.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#17179",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Tests: Use more specific assertions in various tests",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/17179",
+      "time": "2026-12-26T19:17:51.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#17178",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Tests: Fix the order of expected and actual values in assertions",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/17178",
+      "time": "2026-12-26T19:17:51.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -12221,36 +12296,6 @@
       "title": "Media: Use client-side processing for Media Library image edits",
       "url": "https://github.com/WordPress/wordpress-develop/pull/16840",
       "time": "2026-12-26T16:31:49.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#17179",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Tests: Use more specific assertions in various tests",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/17179",
-      "time": "2026-12-26T14:57:53.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#17178",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Tests: Fix the order of expected and actual values in assertions",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/17178",
-      "time": "2026-12-26T14:56:22.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -12377,45 +12422,30 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#17177",
+      "id": "github:WordPress/gutenberg#89100",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
       ],
       "type": "pull",
-      "title": "Tests: Check that `wp_load_alloptions()` returns an empty array supplied by a filter",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/17177",
-      "time": "2026-12-25T20:15:48.000Z",
+      "title": "Navigation Link: Use logical CSS margins",
+      "url": "https://github.com/WordPress/gutenberg/pull/89100",
+      "time": "2026-12-26T21:08:56.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#16260",
+      "id": "github:WordPress/gutenberg#88913",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
       ],
-      "type": "pull",
-      "title": "Code Quality: Type wpdb query results from the columns selected",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16260",
-      "time": "2026-12-25T19:21:01.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#17176",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Security: Remove cookies with the Secure option on HTTPS requests",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/17176",
-      "time": "2026-12-25T18:43:46.000Z",
+      "type": "issue",
+      "title": "Site Editor: Offer a wider desktop layout preset for pages with multi-column content",
+      "url": "https://github.com/WordPress/gutenberg/issues/88913",
+      "time": "2026-12-26T20:35:46.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -12617,30 +12647,15 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#89087",
+      "id": "github:WordPress/performance#2829",
       "source": "github",
       "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Buttons: Review which typography properties the button link should inherit",
-      "url": "https://github.com/WordPress/gutenberg/issues/89087",
-      "time": "2026-12-26T12:44:30.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#89055",
-      "source": "github",
-      "teams": [
-        "core-editor"
+        "core-performance"
       ],
       "type": "pull",
-      "title": "Release tools: Convert standalone release scripts to TypeScript",
-      "url": "https://github.com/WordPress/gutenberg/pull/89055",
-      "time": "2026-12-26T12:38:38.000Z",
+      "title": "Optimization Detective: Exclude detection scripts from WP Rocket and Perfmatters JS delay",
+      "url": "https://github.com/WordPress/performance/pull/2829",
+      "time": "2026-12-26T20:00:24.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -12686,21 +12701,6 @@
       "title": "Speculative Loading: Exclude WooCommerce cart and checkout pages",
       "url": "https://github.com/WordPress/performance/pull/2830",
       "time": "2026-12-26T09:31:48.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/performance#2829",
-      "source": "github",
-      "teams": [
-        "core-performance"
-      ],
-      "type": "pull",
-      "title": "Optimization Detective: Exclude detection scripts from WP Rocket and Perfmatters JS delay",
-      "url": "https://github.com/WordPress/performance/pull/2829",
-      "time": "2026-12-26T09:02:36.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -12880,7 +12880,7 @@
       "type": "pull",
       "title": "Add `decide()`, an API for asking AI models typed questions",
       "url": "https://github.com/WordPress/ai/pull/1606",
-      "time": "2026-12-26T18:27:35.000Z",
+      "time": "2026-12-26T19:11:13.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13097,6 +13097,126 @@
       "confidence": 1
     },
     {
+      "id": "github:WordPress/wordpress-playground#4729",
+      "source": "github",
+      "teams": [
+        "playground"
+      ],
+      "type": "pull",
+      "title": "[Website] Allow expanding Blueprint Editor pane and collapsing file list",
+      "url": "https://github.com/WordPress/wordpress-playground/pull/4729",
+      "time": "2026-12-26T21:15:38.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-playground#4862",
+      "source": "github",
+      "teams": [
+        "playground"
+      ],
+      "type": "issue",
+      "title": "[Enhancement]: Add the Props Bot workflow to credit issue reporters, testers and reviewers",
+      "url": "https://github.com/WordPress/wordpress-playground/issues/4862",
+      "time": "2026-12-26T19:25:48.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-playground#5027",
+      "source": "github",
+      "teams": [
+        "playground"
+      ],
+      "type": "pull",
+      "title": "[CI] Split Chromium storage tests across isolated runners and fix CLI mount timeouts",
+      "url": "https://github.com/WordPress/wordpress-playground/pull/5027",
+      "time": "2026-12-26T19:15:58.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-playground#4857",
+      "source": "github",
+      "teams": [
+        "playground"
+      ],
+      "type": "issue",
+      "title": "core-pr previews fail to boot: \"Failed to download WordPress ZIP (HTTP 400)\"",
+      "url": "https://github.com/WordPress/wordpress-playground/issues/4857",
+      "time": "2026-12-26T19:11:13.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-playground#4906",
+      "source": "github",
+      "teams": [
+        "playground"
+      ],
+      "type": "pull",
+      "title": "fix(blueprints): disable WP-CLI 3.x pager in wpCliOverrides",
+      "url": "https://github.com/WordPress/wordpress-playground/pull/4906",
+      "time": "2026-12-26T19:06:39.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-playground#3753",
+      "source": "github",
+      "teams": [
+        "playground"
+      ],
+      "type": "issue",
+      "title": "Epic: Improve CI runner speed and parallelism",
+      "url": "https://github.com/WordPress/wordpress-playground/issues/3753",
+      "time": "2026-12-26T18:49:20.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-playground#4985",
+      "source": "github",
+      "teams": [
+        "playground"
+      ],
+      "type": "pull",
+      "title": "[Website] Resolve PR preview URLs using artifact-pinned comment links",
+      "url": "https://github.com/WordPress/wordpress-playground/pull/4985",
+      "time": "2026-12-26T18:39:40.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-playground#5024",
+      "source": "github",
+      "teams": [
+        "playground"
+      ],
+      "type": "pull",
+      "title": "[MCP] Read site info on scoped multisites",
+      "url": "https://github.com/WordPress/wordpress-playground/pull/5024",
+      "time": "2026-12-26T18:37:15.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/wordpress-playground#5026",
       "source": "github",
       "teams": [
@@ -13105,7 +13225,7 @@
       "type": "pull",
       "title": "fix: preserve requests across scoped redirects",
       "url": "https://github.com/WordPress/wordpress-playground/pull/5026",
-      "time": "2026-12-26T18:28:16.000Z",
+      "time": "2026-12-26T18:30:01.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13136,21 +13256,6 @@
       "title": "[PHP-WASM] Make PHP 8.3 Fibers work in the web build (draft)",
       "url": "https://github.com/WordPress/wordpress-playground/pull/5007",
       "time": "2026-12-26T16:10:11.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-playground#5024",
-      "source": "github",
-      "teams": [
-        "playground"
-      ],
-      "type": "pull",
-      "title": "[MCP] Read site info on scoped multisites",
-      "url": "https://github.com/WordPress/wordpress-playground/pull/5024",
-      "time": "2026-12-26T12:55:15.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13211,111 +13316,6 @@
       "title": "[PHP-WASM] Name missing Comlink methods in errors",
       "url": "https://github.com/WordPress/wordpress-playground/pull/4999",
       "time": "2026-12-26T03:33:44.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-playground#3753",
-      "source": "github",
-      "teams": [
-        "playground"
-      ],
-      "type": "issue",
-      "title": "Epic: Improve CI runner speed and parallelism",
-      "url": "https://github.com/WordPress/wordpress-playground/issues/3753",
-      "time": "2026-12-25T18:27:27.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-playground#5021",
-      "source": "github",
-      "teams": [
-        "playground"
-      ],
-      "type": "pull",
-      "title": "[CLI] Include the reason in \"Could not configure Xdebug\" errors",
-      "url": "https://github.com/WordPress/wordpress-playground/pull/5021",
-      "time": "2026-12-25T16:18:14.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-playground#5020",
-      "source": "github",
-      "teams": [
-        "playground"
-      ],
-      "type": "issue",
-      "title": "CLI: \"Could not configure Xdebug\" no longer shows the reason (regression in 3.1.3)",
-      "url": "https://github.com/WordPress/wordpress-playground/issues/5020",
-      "time": "2026-12-25T16:02:30.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-playground#4909",
-      "source": "github",
-      "teams": [
-        "playground"
-      ],
-      "type": "pull",
-      "title": "[php-wasm] Encode non-ISO-8859-1 response header values in the service worker",
-      "url": "https://github.com/WordPress/wordpress-playground/pull/4909",
-      "time": "2026-12-24T20:16:42.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-playground#5003",
-      "source": "github",
-      "teams": [
-        "playground"
-      ],
-      "type": "pull",
-      "title": "[Docs] Fix the live demo link in the README",
-      "url": "https://github.com/WordPress/wordpress-playground/pull/5003",
-      "time": "2026-12-24T18:08:54.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-playground#5018",
-      "source": "github",
-      "teams": [
-        "playground"
-      ],
-      "type": "pull",
-      "title": "[PHP.wasm] Check cached NODEFS nodes against the host on lookup",
-      "url": "https://github.com/WordPress/wordpress-playground/pull/5018",
-      "time": "2026-12-24T09:41:10.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-playground#3437",
-      "source": "github",
-      "teams": [
-        "playground"
-      ],
-      "type": "pull",
-      "title": "[CLI] Optimization: Serve static files without occupying PHP workers",
-      "url": "https://github.com/WordPress/wordpress-playground/pull/3437",
-      "time": "2026-12-24T07:09:54.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
