@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T06:25:59.971Z",
+  "generatedAt": "2026-12-26T09:20:08.036Z",
   "items": [
     {
       "id": "make:core:127808",
@@ -1909,6 +1909,20 @@
       "confidence": 1
     },
     {
+      "id": "make:polyglots:79750",
+      "source": "make",
+      "teams": [
+        "polyglots"
+      ],
+      "type": "post",
+      "title": "PTE Request for Nora AI Publisher",
+      "url": "https://make.wordpress.org/polyglots/2026/12/26/pte-request-for-nora-ai-publisher/",
+      "time": "2026-12-26T08:41:25Z",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "make:polyglots:79733",
       "source": "make",
       "teams": [
@@ -2310,20 +2324,6 @@
       "title": "PTE Request for Shevitsa SEO & GEO",
       "url": "https://make.wordpress.org/polyglots/2026/12/24/pte-request-for-shevitsa-seo-geo/",
       "time": "2026-12-24T11:37:20Z",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "make:polyglots:79591",
-      "source": "make",
-      "teams": [
-        "polyglots"
-      ],
-      "type": "post",
-      "title": "PTE Request for Concedo",
-      "url": "https://make.wordpress.org/polyglots/2026/12/24/pte-request-for-concedo/",
-      "time": "2026-12-24T11:37:14Z",
       "ask": "none",
       "personas": [],
       "confidence": 1
@@ -9334,36 +9334,6 @@
       "via": "WordPress.tv"
     },
     {
-      "id": "site:wordpress-tv:https://wordpress.tv/2026/11/11/el-futuro-de-las-webs-multilingues-en-wordpress%ef%bc%9avoz-chatbots-e-ia-accesible/",
-      "source": "site",
-      "teams": [
-        "tv"
-      ],
-      "type": "video",
-      "title": "El futuro de las webs multilingües en WordPress：Voz, Chatbots e IA Accesible",
-      "url": "https://wordpress.tv/2026/11/11/el-futuro-de-las-webs-multilingues-en-wordpress%ef%bc%9avoz-chatbots-e-ia-accesible/",
-      "time": "2026-11-11T08:05:03.000Z",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "via": "WordPress.tv"
-    },
-    {
-      "id": "site:wordpress-tv:https://wordpress.tv/2026/11/11/donde-se-te-esta-escapando-el-dinero-en-tu-tienda-wordpress/",
-      "source": "site",
-      "teams": [
-        "tv"
-      ],
-      "type": "video",
-      "title": "Dónde se te está escapando el dinero en tu tienda WordPress",
-      "url": "https://wordpress.tv/2026/11/11/donde-se-te-esta-escapando-el-dinero-en-tu-tienda-wordpress/",
-      "time": "2026-11-11T08:00:49.000Z",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "via": "WordPress.tv"
-    },
-    {
       "id": "site:learn-courses:https://learn.wordpress.org/course/wordpress-meetup-organizer-orientation/",
       "source": "site",
       "teams": [
@@ -12227,15 +12197,15 @@
       "url": "https://meta.trac.wordpress.org/ticket/8523#comment:5"
     },
     {
-      "id": "github:WordPress/wordpress-develop#17109",
+      "id": "github:WordPress/wordpress-develop#17147",
       "source": "github",
       "teams": [
         "core"
       ],
       "type": "pull",
-      "title": "REST API: Return 400 when a plugin rejects an upload or file is empty",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/17109",
-      "time": "2026-12-26T06:08:33.000Z",
+      "title": "REST API: Report one page of comments when a query has no limit",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/17147",
+      "time": "2026-12-26T06:57:27.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -12250,7 +12220,37 @@
       "type": "pull",
       "title": "Media: Preserve image sizes excluded from an edit when overwriting",
       "url": "https://github.com/WordPress/wordpress-develop/pull/17181",
-      "time": "2026-12-26T03:59:54.000Z",
+      "time": "2026-12-26T06:35:21.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#13030",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Editor: allow notes on the global styles post type.",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/13030",
+      "time": "2026-12-26T06:33:11.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#17109",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "REST API: Return 400 when a plugin rejects an upload or file is empty",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/17109",
+      "time": "2026-12-26T06:08:33.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -12422,30 +12422,120 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#17156",
+      "id": "github:WordPress/gutenberg#89049",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
       ],
       "type": "pull",
-      "title": "Abilities API: Allow site owners to turn off the API or a single channel",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/17156",
-      "time": "2026-12-25T12:16:46.000Z",
+      "title": "Heading: Don't regenerate the anchor after it is cleared",
+      "url": "https://github.com/WordPress/gutenberg/pull/89049",
+      "time": "2026-12-26T09:16:29.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#17173",
+      "id": "github:WordPress/gutenberg#88052",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
       ],
       "type": "pull",
-      "title": "Script Loader: Validate and escape inline script translations JSON",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/17173",
-      "time": "2026-12-25T10:42:41.000Z",
+      "title": "Tabs: Unify the indicator as a border using the WPDS border width token",
+      "url": "https://github.com/WordPress/gutenberg/pull/88052",
+      "time": "2026-12-26T08:28:11.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88253",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "ComboboxControl, MenuItemsChoice: Infer the value type from the options",
+      "url": "https://github.com/WordPress/gutenberg/pull/88253",
+      "time": "2026-12-26T08:27:45.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#88171",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Validate sub-size against maxUploadFileSize before sideloading",
+      "url": "https://github.com/WordPress/gutenberg/pull/88171",
+      "time": "2026-12-26T07:38:50.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#89104",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Verse: Keep inline formatting and spacing when pasting",
+      "url": "https://github.com/WordPress/gutenberg/pull/89104",
+      "time": "2026-12-26T06:48:32.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#57624",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Verse Block: Do Not Strip Text Formatting (italic, bold, etc.)",
+      "url": "https://github.com/WordPress/gutenberg/issues/57624",
+      "time": "2026-12-26T06:47:35.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#89103",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Post Terms: Preview term assignments while editing a post",
+      "url": "https://github.com/WordPress/gutenberg/pull/89103",
+      "time": "2026-12-26T06:43:32.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#65239",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Categories, Tags, Post Terms blocks do not reflect changes made in the editor",
+      "url": "https://github.com/WordPress/gutenberg/issues/65239",
+      "time": "2026-12-26T06:43:16.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -12460,7 +12550,7 @@
       "type": "pull",
       "title": "Date: Translate PHP formats for localized Moment aliases",
       "url": "https://github.com/WordPress/gutenberg/pull/89102",
-      "time": "2026-12-26T06:26:33.000Z",
+      "time": "2026-12-26T06:28:21.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -12476,21 +12566,6 @@
       "title": "Moment localized date formats broken",
       "url": "https://github.com/WordPress/gutenberg/issues/12626",
       "time": "2026-12-26T06:26:32.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88253",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "ComboboxControl, MenuItemsChoice: Infer the value type from the options",
-      "url": "https://github.com/WordPress/gutenberg/pull/88253",
-      "time": "2026-12-26T05:26:40.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -12572,120 +12647,45 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#84200",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Notes: Add a filter for the limited preset emoji reaction list",
-      "url": "https://github.com/WordPress/gutenberg/pull/84200",
-      "time": "2026-12-26T03:55:32.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#79375",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Client-side media: Add video transcoding to web-safe formats",
-      "url": "https://github.com/WordPress/gutenberg/pull/79375",
-      "time": "2026-12-26T03:55:32.000Z",
-      "status": "open",
-      "ask": "needs-testing",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#81544",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Notes: notify thread followers when a thread is resolved or reopened",
-      "url": "https://github.com/WordPress/gutenberg/pull/81544",
-      "time": "2026-12-26T03:55:20.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#82368",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Notes: expose the sidebar threads as a list instead of a tree",
-      "url": "https://github.com/WordPress/gutenberg/pull/82368",
-      "time": "2026-12-26T03:55:06.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88222",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Client-side media: Send Document-Isolation-Policy to WebKit browsers",
-      "url": "https://github.com/WordPress/gutenberg/pull/88222",
-      "time": "2026-12-26T03:54:43.000Z",
-      "status": "open",
-      "ask": "needs-testing",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#85324",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Real-time collaboration: Keep the HTML serialization of rich-text values read from the shared document",
-      "url": "https://github.com/WordPress/gutenberg/pull/85324",
-      "time": "2026-12-26T03:54:20.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#80281",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Notes: subscribe thread participants as followers and notify them of replies",
-      "url": "https://github.com/WordPress/gutenberg/pull/80281",
-      "time": "2026-12-26T03:54:16.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/performance#2811",
+      "id": "github:WordPress/performance#2830",
       "source": "github",
       "teams": [
         "core-performance"
       ],
       "type": "pull",
-      "title": "Run PHPUnit tests with WP_DEBUG enabled",
-      "url": "https://github.com/WordPress/performance/pull/2811",
-      "time": "2026-12-26T06:26:05.000Z",
+      "title": "Speculative Loading: Exclude WooCommerce cart and checkout pages",
+      "url": "https://github.com/WordPress/performance/pull/2830",
+      "time": "2026-12-26T09:17:53.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/performance#2829",
+      "source": "github",
+      "teams": [
+        "core-performance"
+      ],
+      "type": "pull",
+      "title": "Optimization Detective: Exclude detection scripts from WP Rocket and Perfmatters JS delay",
+      "url": "https://github.com/WordPress/performance/pull/2829",
+      "time": "2026-12-26T09:02:36.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/performance#2810",
+      "source": "github",
+      "teams": [
+        "core-performance"
+      ],
+      "type": "pull",
+      "title": "Modern Image Formats: Add filter to prevent conversion of full-size images",
+      "url": "https://github.com/WordPress/performance/pull/2810",
+      "time": "2026-12-26T06:27:40.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -12872,30 +12872,15 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/performance#2821",
+      "id": "github:WordPress/ai#1603",
       "source": "github",
       "teams": [
-        "core-performance"
+        "core-ai"
       ],
       "type": "pull",
-      "title": "Speculative Loading: Register WordPress Abilities API abilities",
-      "url": "https://github.com/WordPress/performance/pull/2821",
-      "time": "2026-12-18T03:32:36.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/performance#1949",
-      "source": "github",
-      "teams": [
-        "core-performance"
-      ],
-      "type": "pull",
-      "title": "Improve query var normalization",
-      "url": "https://github.com/WordPress/performance/pull/1949",
-      "time": "2026-12-17T14:29:17.000Z",
+      "title": "Docs: Fix the Title Generation example in the installation guide",
+      "url": "https://github.com/WordPress/ai/pull/1603",
+      "time": "2026-12-26T09:14:22.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13112,15 +13097,15 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/ai#1590",
+      "id": "github:WordPress/wordpress-playground#5007",
       "source": "github",
       "teams": [
-        "core-ai"
+        "playground"
       ],
       "type": "pull",
-      "title": "Title Generation: Show regeneration errors inside the dialog",
-      "url": "https://github.com/WordPress/ai/pull/1590",
-      "time": "2026-12-25T11:38:35.000Z",
+      "title": "[PHP-WASM] Make PHP 8.3 Fibers work in the web build (draft)",
+      "url": "https://github.com/WordPress/wordpress-playground/pull/5007",
+      "time": "2026-12-26T08:56:41.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13166,21 +13151,6 @@
       "title": "[PHP-WASM] Name missing Comlink methods in errors",
       "url": "https://github.com/WordPress/wordpress-playground/pull/4999",
       "time": "2026-12-26T03:33:44.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-playground#5007",
-      "source": "github",
-      "teams": [
-        "playground"
-      ],
-      "type": "pull",
-      "title": "[PHP-WASM] Make PHP 8.3 Fibers work in the web build (draft)",
-      "url": "https://github.com/WordPress/wordpress-playground/pull/5007",
-      "time": "2026-12-25T19:18:39.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
