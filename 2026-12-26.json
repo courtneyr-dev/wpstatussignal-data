@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T15:19:39.058Z",
+  "generatedAt": "2026-12-26T18:28:39.002Z",
   "items": [
     {
       "id": "make:core:127808",
@@ -1909,6 +1909,48 @@
       "confidence": 1
     },
     {
+      "id": "make:polyglots:79812",
+      "source": "make",
+      "teams": [
+        "polyglots"
+      ],
+      "type": "post",
+      "title": "Hello Polyglots, I am the…",
+      "url": "https://make.wordpress.org/polyglots/2026/12/26/hello-polyglots-i-am-the-681/",
+      "time": "2026-12-26T18:02:45Z",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "make:polyglots:79810",
+      "source": "make",
+      "teams": [
+        "polyglots"
+      ],
+      "type": "post",
+      "title": "Hello Polyglots Team, I am…",
+      "url": "https://make.wordpress.org/polyglots/2026/12/26/hello-polyglots-team-i-am-14/",
+      "time": "2026-12-26T17:10:42Z",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "make:polyglots:79786",
+      "source": "make",
+      "teams": [
+        "polyglots"
+      ],
+      "type": "post",
+      "title": "PTE Request for Netkeep –…",
+      "url": "https://make.wordpress.org/polyglots/2026/12/26/pte-request-for-netkeep/",
+      "time": "2026-12-26T15:25:56Z",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "make:polyglots:79782",
       "source": "make",
       "teams": [
@@ -2282,48 +2324,6 @@
       "title": "PTE Request for SmokyForms (tr_TR)",
       "url": "https://make.wordpress.org/polyglots/2026/12/25/pte-request-for-smokyforms-tr_tr/",
       "time": "2026-12-25T12:38:53Z",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "make:polyglots:79657",
-      "source": "make",
-      "teams": [
-        "polyglots"
-      ],
-      "type": "post",
-      "title": "PTE Request for SmokyFrame (tr_TR)",
-      "url": "https://make.wordpress.org/polyglots/2026/12/25/pte-request-for-smokyframe-tr_tr/",
-      "time": "2026-12-25T12:30:44Z",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "make:polyglots:79623",
-      "source": "make",
-      "teams": [
-        "polyglots"
-      ],
-      "type": "post",
-      "title": "PTE Request for wplabru Pickup…",
-      "url": "https://make.wordpress.org/polyglots/2026/12/24/pte-request-for-wplabru-pickup/",
-      "time": "2026-12-24T23:06:05Z",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "make:polyglots:79608",
-      "source": "make",
-      "teams": [
-        "polyglots"
-      ],
-      "type": "post",
-      "title": "PTE Request for Taselo Gallery (Italian)",
-      "url": "https://make.wordpress.org/polyglots/2026/12/24/pte-request-for-taselo-gallery-italian/",
-      "time": "2026-12-24T12:04:20Z",
       "ask": "none",
       "personas": [],
       "confidence": 1
@@ -9401,6 +9401,21 @@
       "ask": "none",
       "personas": [],
       "confidence": 1,
+      "time": "2026-12-26T17:48:57.000Z",
+      "id": "trac:core:ticket:67252",
+      "type": "ticket",
+      "title": "#67252 I18N: Allow administrators to remove unused language packs in wp-admin",
+      "status": "created",
+      "url": "https://core.trac.wordpress.org/ticket/67252"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
       "time": "2026-12-26T10:03:29.000Z",
       "id": "trac:core:ticket:67251",
       "type": "ticket",
@@ -10776,21 +10791,6 @@
       "type": "commit",
       "title": "[66125] REST API: Avoid infinite recursion when a post is its own parent.  ...",
       "url": "https://core.trac.wordpress.org/changeset/66125"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-12-23T19:10:44.000Z",
-      "id": "trac:core:ticket:67189",
-      "type": "ticket",
-      "title": "#67189 REST API: Return 400 when a plugin rejects an upload or the file is empty",
-      "status": "created",
-      "url": "https://core.trac.wordpress.org/ticket/67189"
     },
     {
       "source": "trac",
@@ -12197,6 +12197,36 @@
       "url": "https://meta.trac.wordpress.org/ticket/8523#comment:5"
     },
     {
+      "id": "github:WordPress/wordpress-develop#12311",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Comments: Introduce a register_comment_type() API",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/12311",
+      "time": "2026-12-26T17:38:10.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#16840",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Media: Use client-side processing for Media Library image edits",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/16840",
+      "time": "2026-12-26T16:31:49.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/wordpress-develop#17179",
       "source": "github",
       "teams": [
@@ -12392,30 +12422,15 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#17010",
+      "id": "github:WordPress/gutenberg#89107",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
       ],
       "type": "pull",
-      "title": "REST API: Fix the pagination links of terms and users for a very large page",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/17010",
-      "time": "2026-12-25T18:08:56.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#12311",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Comments: Introduce a register_comment_type() API",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/12311",
-      "time": "2026-12-25T17:50:42.000Z",
+      "title": "Description List: Add align and minimum width and height support",
+      "url": "https://github.com/WordPress/gutenberg/pull/89107",
+      "time": "2026-12-26T15:56:38.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -12430,7 +12445,7 @@
       "type": "pull",
       "title": "Description List: Add shadow support to the list, term and detail blocks",
       "url": "https://github.com/WordPress/gutenberg/pull/89106",
-      "time": "2026-12-26T14:54:44.000Z",
+      "time": "2026-12-26T15:52:10.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -12632,17 +12647,17 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#67691",
+      "id": "github:WordPress/performance#1946",
       "source": "github",
       "teams": [
-        "core-editor"
+        "core-performance"
       ],
-      "type": "issue",
-      "title": "Convert packages to TypeScript",
-      "url": "https://github.com/WordPress/gutenberg/issues/67691",
-      "time": "2026-12-26T12:12:26.000Z",
+      "type": "pull",
+      "title": "Improve Test Coverage for Webp-Uploads Plugin",
+      "url": "https://github.com/WordPress/performance/pull/1946",
+      "time": "2026-12-26T16:58:10.000Z",
       "status": "open",
-      "ask": "join",
+      "ask": "none",
       "personas": [],
       "confidence": 1
     },
@@ -12857,15 +12872,45 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/performance#2694",
+      "id": "github:WordPress/ai#1606",
       "source": "github",
       "teams": [
-        "core-performance"
+        "core-ai"
       ],
       "type": "pull",
-      "title": "Harden Optimization Detective XPath data against HTML-mangling plugins",
-      "url": "https://github.com/WordPress/performance/pull/2694",
-      "time": "2026-12-19T19:52:15.000Z",
+      "title": "Add `decide()`, an API for asking AI models typed questions",
+      "url": "https://github.com/WordPress/ai/pull/1606",
+      "time": "2026-12-26T18:27:35.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/ai#1605",
+      "source": "github",
+      "teams": [
+        "core-ai"
+      ],
+      "type": "issue",
+      "title": "Proposal: a small API for AI decisions, starting with Comment Moderation",
+      "url": "https://github.com/WordPress/ai/issues/1605",
+      "time": "2026-12-26T18:20:57.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/ai#1604",
+      "source": "github",
+      "teams": [
+        "core-ai"
+      ],
+      "type": "pull",
+      "title": "Preserve line breaks in edited table caption suggestions",
+      "url": "https://github.com/WordPress/ai/pull/1604",
+      "time": "2026-12-26T16:52:24.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13052,45 +13097,45 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/ai#1583",
+      "id": "github:WordPress/wordpress-playground#5026",
       "source": "github",
       "teams": [
-        "core-ai"
+        "playground"
+      ],
+      "type": "pull",
+      "title": "fix: preserve requests across scoped redirects",
+      "url": "https://github.com/WordPress/wordpress-playground/pull/5026",
+      "time": "2026-12-26T18:28:16.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-playground#5025",
+      "source": "github",
+      "teams": [
+        "playground"
       ],
       "type": "issue",
-      "title": "Markdown Feeds: custom post type archive feed rewrite can omit markdown",
-      "url": "https://github.com/WordPress/ai/issues/1583",
-      "time": "2026-12-25T12:16:30.000Z",
+      "title": "[Bug]: Scoped redirects can change POST requests to GET",
+      "url": "https://github.com/WordPress/wordpress-playground/issues/5025",
+      "time": "2026-12-26T18:12:50.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/ai#1591",
+      "id": "github:WordPress/wordpress-playground#5007",
       "source": "github",
       "teams": [
-        "core-ai"
+        "playground"
       ],
       "type": "pull",
-      "title": "Docs: remove outdated MCP roadmap entry",
-      "url": "https://github.com/WordPress/ai/pull/1591",
-      "time": "2026-12-25T11:42:38.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/ai#1587",
-      "source": "github",
-      "teams": [
-        "core-ai"
-      ],
-      "type": "pull",
-      "title": "Fix error visibility and announcements in the Meta Description dialog",
-      "url": "https://github.com/WordPress/ai/pull/1587",
-      "time": "2026-12-25T11:41:17.000Z",
+      "title": "[PHP-WASM] Make PHP 8.3 Fibers work in the web build (draft)",
+      "url": "https://github.com/WordPress/wordpress-playground/pull/5007",
+      "time": "2026-12-26T16:10:11.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13121,21 +13166,6 @@
       "title": "[wasm-posix-kernel] WordPress Playground Web Kandelo Performance - Proof of concept",
       "url": "https://github.com/WordPress/wordpress-playground/pull/4469",
       "time": "2026-12-26T11:37:46.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-playground#5007",
-      "source": "github",
-      "teams": [
-        "playground"
-      ],
-      "type": "pull",
-      "title": "[PHP-WASM] Make PHP 8.3 Fibers work in the web build (draft)",
-      "url": "https://github.com/WordPress/wordpress-playground/pull/5007",
-      "time": "2026-12-26T08:56:41.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13292,30 +13322,15 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-playground#5016",
+      "id": "github:WordPress/openverse#5982",
       "source": "github",
       "teams": [
-        "playground"
+        "openverse"
       ],
       "type": "pull",
-      "title": "[Remote] Add a viewport meta tag to the new-tab wrapper page",
-      "url": "https://github.com/WordPress/wordpress-playground/pull/5016",
-      "time": "2026-12-23T22:32:13.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-playground#4908",
-      "source": "github",
-      "teams": [
-        "playground"
-      ],
-      "type": "issue",
-      "title": "Pages opened in a new tab render at desktop width on phones (wordpress-popup.html has no viewport meta)",
-      "url": "https://github.com/WordPress/wordpress-playground/issues/4908",
-      "time": "2026-12-23T22:29:36.000Z",
+      "title": "Update dependency axios to v1.22.0 [SECURITY]",
+      "url": "https://github.com/WordPress/openverse/pull/5982",
+      "time": "2026-12-26T18:26:49.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13330,7 +13345,7 @@
       "type": "issue",
       "title": "Dependency Dashboard",
       "url": "https://github.com/WordPress/openverse/issues/255",
-      "time": "2026-12-26T12:13:22.000Z",
+      "time": "2026-12-26T18:18:22.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13496,21 +13511,6 @@
       "title": "Privileged pagination access request: max_page_size 240 / max_result_count 4800",
       "url": "https://github.com/WordPress/openverse/issues/5908",
       "time": "2026-12-23T08:14:31.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/openverse#5982",
-      "source": "github",
-      "teams": [
-        "openverse"
-      ],
-      "type": "pull",
-      "title": "Update dependency axios to v1.21.0 [SECURITY]",
-      "url": "https://github.com/WordPress/openverse/pull/5982",
-      "time": "2026-12-23T06:26:13.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
