@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T00:36:42.581Z",
+  "generatedAt": "2026-12-26T03:20:59.000Z",
   "items": [
     {
       "id": "make:core:127808",
@@ -9431,6 +9431,21 @@
       "ask": "none",
       "personas": [],
       "confidence": 1,
+      "time": "2026-12-26T02:56:57.000Z",
+      "id": "trac:core:ticket:67249",
+      "type": "ticket",
+      "title": "#67249 Media Library swaps crop width and height limits after a 180° rotation",
+      "status": "created",
+      "url": "https://core.trac.wordpress.org/ticket/67249"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
       "time": "2026-12-25T23:48:43.000Z",
       "id": "trac:core:ticket:67225",
       "type": "ticket",
@@ -10806,20 +10821,6 @@
       "title": "#67158 Use --wp-admin--admin-bar--height instead of hardcoded 32px/46px",
       "status": "closed",
       "url": "https://core.trac.wordpress.org/ticket/67158#comment:4"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-12-23T17:58:07.000Z",
-      "id": "trac:core:changeset:66124",
-      "type": "commit",
-      "title": "[66124] Toolbar: Use the admin bar height custom property instead of hardcoded ...",
-      "url": "https://core.trac.wordpress.org/changeset/66124"
     },
     {
       "source": "trac",
@@ -12226,6 +12227,21 @@
       "url": "https://meta.trac.wordpress.org/ticket/8523#comment:5"
     },
     {
+      "id": "github:WordPress/wordpress-develop#17180",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Media: Preserve crop limits after rotating an image 180 degrees",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/17180",
+      "time": "2026-12-26T03:12:26.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/wordpress-develop#17157",
       "source": "github",
       "teams": [
@@ -12436,15 +12452,60 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#17172",
+      "id": "github:WordPress/gutenberg#89101",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Resumable uploads: make leaving and coming back to a batch of images smoother",
+      "url": "https://github.com/WordPress/gutenberg/issues/89101",
+      "time": "2026-12-26T03:19:25.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#79389",
+      "source": "github",
+      "teams": [
+        "core-editor"
       ],
       "type": "pull",
-      "title": "Widgets: Display (no title) for untitled posts in Recent Comments wid…",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/17172",
-      "time": "2026-12-25T10:32:25.000Z",
+      "title": "Durable upload queue - resume uploads after reload/crash",
+      "url": "https://github.com/WordPress/gutenberg/pull/79389",
+      "time": "2026-12-26T03:19:24.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#89100",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Navigation Link: Use logical CSS margins",
+      "url": "https://github.com/WordPress/gutenberg/pull/89100",
+      "time": "2026-12-26T01:52:04.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#89099",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "DataViews: Preserve the selected density across layout changes",
+      "url": "https://github.com/WordPress/gutenberg/pull/89099",
+      "time": "2026-12-26T00:53:00.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -12460,21 +12521,6 @@
       "title": "Add emoji picker with Autocomplete grid ",
       "url": "https://github.com/WordPress/gutenberg/pull/83538",
       "time": "2026-12-26T00:31:31.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#89099",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "DataViews: Preserve the selected density across layout changes",
-      "url": "https://github.com/WordPress/gutenberg/pull/89099",
-      "time": "2026-12-26T00:25:43.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -12631,45 +12677,15 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#79375",
+      "id": "github:WordPress/performance#2801",
       "source": "github",
       "teams": [
-        "core-editor"
+        "core-performance"
       ],
       "type": "pull",
-      "title": "Client-side media: Add video transcoding to web-safe formats",
-      "url": "https://github.com/WordPress/gutenberg/pull/79375",
-      "time": "2026-12-25T18:04:33.000Z",
-      "status": "open",
-      "ask": "needs-testing",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#89066",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Client-side media: Show video conversion progress and a notice for long videos",
-      "url": "https://github.com/WordPress/gutenberg/pull/89066",
-      "time": "2026-12-25T18:04:07.000Z",
-      "status": "open",
-      "ask": "needs-testing",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88792",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "DataForm: Don't fill the panel edit button when its row is hovered",
-      "url": "https://github.com/WordPress/gutenberg/pull/88792",
-      "time": "2026-12-25T17:48:21.000Z",
+      "title": "Modern Image Formats: Generate and serve JPEG fallback for WebP/AVIF uploads",
+      "url": "https://github.com/WordPress/performance/pull/2801",
+      "time": "2026-12-26T00:53:53.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -12880,21 +12896,6 @@
       "title": "Speculative Loading: Register WordPress Abilities API abilities",
       "url": "https://github.com/WordPress/performance/pull/2821",
       "time": "2026-12-18T03:32:36.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/performance#1949",
-      "source": "github",
-      "teams": [
-        "core-performance"
-      ],
-      "type": "pull",
-      "title": "Improve query var normalization",
-      "url": "https://github.com/WordPress/performance/pull/1949",
-      "time": "2026-12-17T14:29:17.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
