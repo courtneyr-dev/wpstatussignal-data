@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T03:21:50.823Z",
+  "generatedAt": "2026-12-27T06:25:13.274Z",
   "items": [
     {
       "id": "make:core:127808",
@@ -1909,6 +1909,20 @@
       "confidence": 1
     },
     {
+      "id": "make:polyglots:79841",
+      "source": "make",
+      "teams": [
+        "polyglots"
+      ],
+      "type": "post",
+      "title": "PTE Request for Takasworks AI Article Writer",
+      "url": "https://make.wordpress.org/polyglots/2026/12/27/pte-request-for-takasworks-ai-article-writer/",
+      "time": "2026-12-27T04:41:45Z",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "make:polyglots:79816",
       "source": "make",
       "teams": [
@@ -2310,20 +2324,6 @@
       "title": "Plugin translation review and PTE request: Idiomaly (es_ES)",
       "url": "https://make.wordpress.org/polyglots/2026/12/25/plugin-translation-review-and-pte-request-idiomaly-es_es/",
       "time": "2026-12-25T12:49:32Z",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "make:polyglots:79626",
-      "source": "make",
-      "teams": [
-        "polyglots"
-      ],
-      "type": "post",
-      "title": "PTE Request for OnReply AI Web Widget",
-      "url": "https://make.wordpress.org/polyglots/2026/12/25/pte-request-for-onreply-ai-web-widget/",
-      "time": "2026-12-25T12:49:25Z",
       "ask": "none",
       "personas": [],
       "confidence": 1
@@ -12196,6 +12196,51 @@
       "url": "https://meta.trac.wordpress.org/ticket/8523#comment:5"
     },
     {
+      "id": "github:WordPress/wordpress-develop#14058",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Build/Test Tools: Opt in to the npm supply chain defaults",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/14058",
+      "time": "2026-12-27T05:51:43.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#17187",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Administration: Make three more back links work under a strict CSP",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/17187",
+      "time": "2026-12-27T05:04:25.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#17175",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Docs: Add missing global tags for undocumented globals.",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/17175",
+      "time": "2026-12-27T04:21:37.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/wordpress-develop#13030",
       "source": "github",
       "teams": [
@@ -12376,45 +12421,60 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#17147",
+      "id": "github:WordPress/gutenberg#82849",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
       ],
       "type": "pull",
-      "title": "REST API: Report one page of comments when a query has no limit",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/17147",
-      "time": "2026-12-26T06:57:27.000Z",
+      "title": "Try: Strict, isolated installs on npm 12 with manifest repairs",
+      "url": "https://github.com/WordPress/gutenberg/pull/82849",
+      "time": "2026-12-27T06:23:49.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#17181",
+      "id": "github:WordPress/gutenberg#84322",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
       ],
       "type": "pull",
-      "title": "Media: Preserve image sizes excluded from an edit when overwriting",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/17181",
-      "time": "2026-12-26T06:35:21.000Z",
+      "title": "CI: Harden setup-npm cache handling",
+      "url": "https://github.com/WordPress/gutenberg/pull/84322",
+      "time": "2026-12-27T05:56:47.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#17109",
+      "id": "github:WordPress/gutenberg#67691",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Convert packages to TypeScript",
+      "url": "https://github.com/WordPress/gutenberg/issues/67691",
+      "time": "2026-12-27T05:46:47.000Z",
+      "status": "open",
+      "ask": "join",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#85458",
+      "source": "github",
+      "teams": [
+        "core-editor"
       ],
       "type": "pull",
-      "title": "REST API: Return 400 when a plugin rejects an upload or file is empty",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/17109",
-      "time": "2026-12-26T06:08:33.000Z",
+      "title": "Improve image lightbox trigger accessible name",
+      "url": "https://github.com/WordPress/gutenberg/pull/85458",
+      "time": "2026-12-27T03:46:28.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -12579,66 +12639,6 @@
       "type": "pull",
       "title": "Post Featured Image: Stop the placeholder covering the next block in a Stack",
       "url": "https://github.com/WordPress/gutenberg/pull/88959",
-      "time": "2026-12-26T13:40:14.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88958",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Buttons: Keep the alignment when transforming an old Button block",
-      "url": "https://github.com/WordPress/gutenberg/pull/88958",
-      "time": "2026-12-26T13:40:14.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88957",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Block List: Fix \"Attempt recovery\" doing nothing when the template is locked",
-      "url": "https://github.com/WordPress/gutenberg/pull/88957",
-      "time": "2026-12-26T13:40:14.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88955",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Block Patterns: Show the names of the pagination buttons in tooltips",
-      "url": "https://github.com/WordPress/gutenberg/pull/88955",
-      "time": "2026-12-26T13:40:14.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88954",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "RichText: Fix autocompleters and Enter in fields outside a block",
-      "url": "https://github.com/WordPress/gutenberg/pull/88954",
       "time": "2026-12-26T13:40:14.000Z",
       "status": "open",
       "ask": "none",
@@ -13096,21 +13096,6 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-playground#5028",
-      "source": "github",
-      "teams": [
-        "playground"
-      ],
-      "type": "pull",
-      "title": "[Website] Allow the initial browser save to finish in the ZIP import test",
-      "url": "https://github.com/WordPress/wordpress-playground/pull/5028",
-      "time": "2026-12-27T03:18:31.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
       "id": "github:WordPress/wordpress-playground#5024",
       "source": "github",
       "teams": [
@@ -13119,7 +13104,22 @@
       "type": "pull",
       "title": "[MCP] Read site info on scoped multisites",
       "url": "https://github.com/WordPress/wordpress-playground/pull/5024",
-      "time": "2026-12-27T03:13:13.000Z",
+      "time": "2026-12-27T04:45:47.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-playground#5028",
+      "source": "github",
+      "teams": [
+        "playground"
+      ],
+      "type": "pull",
+      "title": "[Website] Allow the initial browser save to finish in the ZIP import test",
+      "url": "https://github.com/WordPress/wordpress-playground/pull/5028",
+      "time": "2026-12-27T03:52:14.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13134,7 +13134,7 @@
       "type": "pull",
       "title": "[PHP-WASM] Name missing Comlink methods in errors",
       "url": "https://github.com/WordPress/wordpress-playground/pull/4999",
-      "time": "2026-12-27T03:10:56.000Z",
+      "time": "2026-12-27T03:35:11.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13329,7 +13329,7 @@
       "type": "issue",
       "title": "Dependency Dashboard",
       "url": "https://github.com/WordPress/openverse/issues/255",
-      "time": "2026-12-27T00:26:58.000Z",
+      "time": "2026-12-27T06:16:23.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13546,6 +13546,66 @@
       "confidence": 1
     },
     {
+      "id": "github:WordPress/Learn#3880",
+      "source": "github",
+      "teams": [
+        "training"
+      ],
+      "type": "issue",
+      "title": "Indonesian translation for \"Getting started with the WordPress dashboard\"",
+      "url": "https://github.com/WordPress/Learn/issues/3880",
+      "time": "2026-12-27T04:46:57.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/Learn#3860",
+      "source": "github",
+      "teams": [
+        "training"
+      ],
+      "type": "issue",
+      "title": "Indonesian translation for \"Choosing and installing a plugin\"",
+      "url": "https://github.com/WordPress/Learn/issues/3860",
+      "time": "2026-12-27T04:44:48.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/Learn#3879",
+      "source": "github",
+      "teams": [
+        "training"
+      ],
+      "type": "issue",
+      "title": "Indonesian translation for \"Choosing and installing a theme\"",
+      "url": "https://github.com/WordPress/Learn/issues/3879",
+      "time": "2026-12-27T04:43:10.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/Learn#3859",
+      "source": "github",
+      "teams": [
+        "training"
+      ],
+      "type": "issue",
+      "title": "Indonesian translation for \"WordPress essentials: Domains and hosting\"",
+      "url": "https://github.com/WordPress/Learn/issues/3859",
+      "time": "2026-12-27T03:57:45.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/Learn#4071",
       "source": "github",
       "teams": [
@@ -13621,51 +13681,6 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/Learn#3880",
-      "source": "github",
-      "teams": [
-        "training"
-      ],
-      "type": "issue",
-      "title": "Indonesian translation for \"Getting started with the WordPress dashboard\"",
-      "url": "https://github.com/WordPress/Learn/issues/3880",
-      "time": "2026-12-25T09:11:47.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/Learn#3860",
-      "source": "github",
-      "teams": [
-        "training"
-      ],
-      "type": "issue",
-      "title": "Indonesian translation for \"Choosing and installing a plugin\"",
-      "url": "https://github.com/WordPress/Learn/issues/3860",
-      "time": "2026-12-25T09:10:44.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/Learn#3879",
-      "source": "github",
-      "teams": [
-        "training"
-      ],
-      "type": "issue",
-      "title": "Indonesian translation for \"Choosing and installing a theme\"",
-      "url": "https://github.com/WordPress/Learn/issues/3879",
-      "time": "2026-12-25T09:09:25.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
       "id": "github:WordPress/Learn#3857",
       "source": "github",
       "teams": [
@@ -13675,21 +13690,6 @@
       "title": "Indonesia Course Translation for \"Beginner WordPress User\"",
       "url": "https://github.com/WordPress/Learn/issues/3857",
       "time": "2026-12-25T09:08:13.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/Learn#3859",
-      "source": "github",
-      "teams": [
-        "training"
-      ],
-      "type": "issue",
-      "title": "Indonesian translation for \"WordPress essentials: Domains and hosting\"",
-      "url": "https://github.com/WordPress/Learn/issues/3859",
-      "time": "2026-12-25T09:06:36.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
