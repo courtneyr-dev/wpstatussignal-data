@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T15:18:55.833Z",
+  "generatedAt": "2026-12-27T18:19:29.943Z",
   "items": [
     {
       "id": "make:core:127808",
@@ -1909,6 +1909,34 @@
       "confidence": 1
     },
     {
+      "id": "make:polyglots:79900",
+      "source": "make",
+      "teams": [
+        "polyglots"
+      ],
+      "type": "post",
+      "title": "PTE Request for Eats All Over",
+      "url": "https://make.wordpress.org/polyglots/2026/12/27/pte-request-for-eats-all-over/",
+      "time": "2026-12-27T15:25:57Z",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "make:polyglots:79902",
+      "source": "make",
+      "teams": [
+        "polyglots"
+      ],
+      "type": "post",
+      "title": "PTE Request for Dealroot (de_DE)",
+      "url": "https://make.wordpress.org/polyglots/2026/12/27/pte-request-for-dealroot-de_de/",
+      "time": "2026-12-27T15:21:53Z",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "make:polyglots:79898",
       "source": "make",
       "teams": [
@@ -2296,34 +2324,6 @@
       "title": "PTE Request for PiezaLabs Payments…",
       "url": "https://make.wordpress.org/polyglots/2026/12/25/pte-request-for-piezalabs-payments/",
       "time": "2026-12-25T19:49:13Z",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "make:polyglots:79700",
-      "source": "make",
-      "teams": [
-        "polyglots"
-      ],
-      "type": "post",
-      "title": "PTE Request for OneClickBoost –…",
-      "url": "https://make.wordpress.org/polyglots/2026/12/25/pte-request-for-oneclickboost/",
-      "time": "2026-12-25T17:49:09Z",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "make:polyglots:79704",
-      "source": "make",
-      "teams": [
-        "polyglots"
-      ],
-      "type": "post",
-      "title": "PTE Request for Escalonix –…",
-      "url": "https://make.wordpress.org/polyglots/2026/12/25/pte-request-for-escalonix/",
-      "time": "2026-12-25T17:49:01Z",
       "ask": "none",
       "personas": [],
       "confidence": 1
@@ -10798,6 +10798,21 @@
       "ask": "none",
       "personas": [],
       "confidence": 1,
+      "time": "2026-12-27T18:08:54.000Z",
+      "id": "trac:meta:ticket:8556",
+      "type": "ticket",
+      "title": "#8556 Plugin Directory: The previous versions dropdown has no accessible name",
+      "status": "created",
+      "url": "https://meta.trac.wordpress.org/ticket/8556"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "meta"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
       "time": "2026-12-25T17:57:29.000Z",
       "id": "trac:meta:ticket:8555",
       "type": "ticket",
@@ -12180,19 +12195,19 @@
       "url": "https://meta.trac.wordpress.org/changeset/15841"
     },
     {
-      "source": "trac",
+      "id": "github:WordPress/wordpress-develop#17191",
+      "source": "github",
       "teams": [
-        "meta"
+        "core"
       ],
+      "type": "pull",
+      "title": "Administration: Allow access to post types nested under another post type's menu.",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/17191",
+      "time": "2026-12-27T18:13:58.000Z",
+      "status": "open",
       "ask": "none",
       "personas": [],
-      "confidence": 1,
-      "time": "2026-12-17T17:14:34.000Z",
-      "id": "trac:meta:ticket:8523",
-      "type": "ticket",
-      "title": "#8523 Profiles: Recent Plugins SVN commits not showing in profile ...",
-      "status": "closed",
-      "url": "https://meta.trac.wordpress.org/ticket/8523#comment:5"
+      "confidence": 1
     },
     {
       "id": "github:WordPress/wordpress-develop#17189",
@@ -12405,15 +12420,30 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#15707",
+      "id": "github:WordPress/gutenberg#89055",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
       ],
       "type": "pull",
-      "title": "Build/Test Tools: Upgrade Node.js to 24.x in the 6.3 branch",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/15707",
-      "time": "2026-12-26T23:45:28.000Z",
+      "title": "Release tools: Convert standalone release scripts to TypeScript",
+      "url": "https://github.com/WordPress/gutenberg/pull/89055",
+      "time": "2026-12-27T18:16:52.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#89113",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "wp-env: Name plugins and themes from ZIP files after their folder",
+      "url": "https://github.com/WordPress/gutenberg/pull/89113",
+      "time": "2026-12-27T15:34:50.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -12429,21 +12459,6 @@
       "title": "Improve wp-env handling of zipped packages where archived folder is not the same as the zip file name",
       "url": "https://github.com/WordPress/gutenberg/issues/73433",
       "time": "2026-12-27T15:13:14.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#89113",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "wp-env: Name plugins and themes from ZIP files after their folder",
-      "url": "https://github.com/WordPress/gutenberg/pull/89113",
-      "time": "2026-12-27T15:12:51.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -12624,21 +12639,6 @@
       "title": "plugin-zip only compresses certain folders and ignores others",
       "url": "https://github.com/WordPress/gutenberg/issues/69736",
       "time": "2026-12-27T12:10:48.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#89108",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "wp-env: Support running as the root user",
-      "url": "https://github.com/WordPress/gutenberg/pull/89108",
-      "time": "2026-12-27T11:26:33.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13328,7 +13328,22 @@
       "type": "issue",
       "title": "Dependency Dashboard",
       "url": "https://github.com/WordPress/openverse/issues/255",
-      "time": "2026-12-27T12:14:03.000Z",
+      "time": "2026-12-27T18:12:09.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/openverse#5927",
+      "source": "github",
+      "teams": [
+        "openverse"
+      ],
+      "type": "pull",
+      "title": "Invalidate the filtered sources cache when a content source changes",
+      "url": "https://github.com/WordPress/openverse/pull/5927",
+      "time": "2026-12-27T15:56:11.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13524,21 +13539,6 @@
       "title": "Log failed shards for Elasticsearch queries",
       "url": "https://github.com/WordPress/openverse/pull/5983",
       "time": "2026-12-23T12:54:47.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/openverse#5984",
-      "source": "github",
-      "teams": [
-        "openverse"
-      ],
-      "type": "pull",
-      "title": "Fix flaky constraint remapping during parallel data refreshes",
-      "url": "https://github.com/WordPress/openverse/pull/5984",
-      "time": "2026-12-23T11:34:43.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
