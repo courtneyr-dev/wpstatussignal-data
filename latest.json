@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T00:43:04.413Z",
+  "generatedAt": "2026-12-29T03:27:56.053Z",
   "items": [
     {
       "id": "make:core:127808",
@@ -9566,6 +9566,49 @@
       "ask": "none",
       "personas": [],
       "confidence": 1,
+      "time": "2026-12-29T02:56:13.000Z",
+      "id": "trac:core:changeset:66152",
+      "type": "commit",
+      "title": "[66152] Editor: Add the theme.json sanitizer files missed in r66151.  r66151 ...",
+      "url": "https://core.trac.wordpress.org/changeset/66152"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
+      "time": "2026-12-29T02:16:31.000Z",
+      "id": "trac:core:ticket:66837",
+      "type": "ticket",
+      "title": "#66837 Global Styles: Move theme.json sanitization into its own class and ...",
+      "status": "closed",
+      "url": "https://core.trac.wordpress.org/ticket/66837#comment:5"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
+      "time": "2026-12-29T02:16:30.000Z",
+      "id": "trac:core:changeset:66151",
+      "type": "commit",
+      "title": "[66151] Editor: Move theme.json sanitization into its own class.  Moves the ...",
+      "url": "https://core.trac.wordpress.org/changeset/66151"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
       "time": "2026-12-28T23:53:24.000Z",
       "id": "trac:core:changeset:66150",
       "type": "commit",
@@ -10932,51 +10975,6 @@
       "title": "#67207 REST API: Templates schema uses invalid \"bool\" type instead of \"boolean\"",
       "status": "created",
       "url": "https://core.trac.wordpress.org/ticket/67207"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-12-24T08:03:56.000Z",
-      "id": "trac:core:ticket:67205",
-      "type": "ticket",
-      "title": "#67205 Privacy: Show \"No requests found.\" on empty request tables",
-      "status": "created",
-      "url": "https://core.trac.wordpress.org/ticket/67205"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-12-24T08:03:51.000Z",
-      "id": "trac:core:ticket:67204",
-      "type": "ticket",
-      "title": "#67204 Media: Use the real big image threshold in the upload error message",
-      "status": "created",
-      "url": "https://core.trac.wordpress.org/ticket/67204"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-12-24T08:03:46.000Z",
-      "id": "trac:core:ticket:67203",
-      "type": "ticket",
-      "title": "#67203 Administration: Accept array values for comma separated ID lists",
-      "status": "created",
-      "url": "https://core.trac.wordpress.org/ticket/67203"
     },
     {
       "source": "trac",
@@ -12382,21 +12380,6 @@
       "url": "https://meta.trac.wordpress.org/changeset/15845"
     },
     {
-      "id": "github:WordPress/wordpress-develop#17200",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Docs: Correct referenced hook docblock parameter types",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/17200",
-      "time": "2026-12-28T23:58:55.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
       "id": "github:WordPress/wordpress-develop#17093",
       "source": "github",
       "teams": [
@@ -12405,7 +12388,22 @@
       "type": "pull",
       "title": "Comment Template: Remove render tests duplicated in Gutenberg",
       "url": "https://github.com/WordPress/wordpress-develop/pull/17093",
-      "time": "2026-12-28T23:53:44.000Z",
+      "time": "2026-12-29T01:34:14.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#17200",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Docs: Correct referenced hook docblock parameter types",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/17200",
+      "time": "2026-12-29T01:04:37.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -12607,6 +12605,111 @@
       "confidence": 1
     },
     {
+      "id": "github:WordPress/gutenberg#89159",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Theme JSON: Report bad values that validation misses",
+      "url": "https://github.com/WordPress/gutenberg/pull/89159",
+      "time": "2026-12-29T03:28:21.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#89158",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Media Editor: Add Crop to content",
+      "url": "https://github.com/WordPress/gutenberg/pull/89158",
+      "time": "2026-12-29T03:25:22.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#43241",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Tracking: Addressing Design Tooling Consistency",
+      "url": "https://github.com/WordPress/gutenberg/issues/43241",
+      "time": "2026-12-29T02:37:26.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#89024",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "State Styles: Remove the Core render filter that Gutenberg replaces",
+      "url": "https://github.com/WordPress/gutenberg/pull/89024",
+      "time": "2026-12-29T02:28:13.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#89153",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Image Editor: Zoom in proportion to the scroll or pinch",
+      "url": "https://github.com/WordPress/gutenberg/pull/89153",
+      "time": "2026-12-29T02:20:38.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#87225",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Background: Don't add has-background to blocks that skip serialization",
+      "url": "https://github.com/WordPress/gutenberg/pull/87225",
+      "time": "2026-12-29T02:00:56.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#89157",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Theme JSON: Follow-ups for theme.json validation",
+      "url": "https://github.com/WordPress/gutenberg/issues/89157",
+      "time": "2026-12-29T01:46:11.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/gutenberg#89154",
       "source": "github",
       "teams": [
@@ -12615,7 +12718,52 @@
       "type": "pull",
       "title": "Aspect ratio controls: Group the options by orientation",
       "url": "https://github.com/WordPress/gutenberg/pull/89154",
-      "time": "2026-12-29T00:41:31.000Z",
+      "time": "2026-12-29T01:39:21.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#89129",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Global Styles: Skip theme slugs when adding a custom color, gradient or duotone",
+      "url": "https://github.com/WordPress/gutenberg/pull/89129",
+      "time": "2026-12-29T01:35:20.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#87183",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "wp-build: Emit translation stubs in --no-script-debug builds",
+      "url": "https://github.com/WordPress/gutenberg/pull/87183",
+      "time": "2026-12-29T01:32:03.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#89152",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Upload Media: Keep images when a site's security policy blocks workers",
+      "url": "https://github.com/WordPress/gutenberg/pull/89152",
+      "time": "2026-12-29T01:12:26.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -12652,51 +12800,6 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#89116",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Schemas: Remove redundant definitions from the theme.json schema",
-      "url": "https://github.com/WordPress/gutenberg/pull/89116",
-      "time": "2026-12-29T00:35:22.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#89152",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Upload Media: Keep images when a site's security policy blocks workers",
-      "url": "https://github.com/WordPress/gutenberg/pull/89152",
-      "time": "2026-12-29T00:33:49.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#89153",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Image Editor: Zoom in proportion to the scroll or pinch",
-      "url": "https://github.com/WordPress/gutenberg/pull/89153",
-      "time": "2026-12-29T00:32:53.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
       "id": "github:WordPress/gutenberg#86083",
       "source": "github",
       "teams": [
@@ -12712,21 +12815,6 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#89155",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "theme.json schema: Reject nested variations for Query Total",
-      "url": "https://github.com/WordPress/gutenberg/pull/89155",
-      "time": "2026-12-29T00:03:35.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
       "id": "github:WordPress/gutenberg#83305",
       "source": "github",
       "teams": [
@@ -12736,96 +12824,6 @@
       "title": "Background styles: Improve interoperability between different types of background style",
       "url": "https://github.com/WordPress/gutenberg/issues/83305",
       "time": "2026-12-28T23:58:57.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#85545",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "ImageEditor: Use design system focus ring for cropper",
-      "url": "https://github.com/WordPress/gutenberg/pull/85545",
-      "time": "2026-12-28T23:42:12.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#83106",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Embed: Fit the in-cover minimum size to the space available",
-      "url": "https://github.com/WordPress/gutenberg/pull/83106",
-      "time": "2026-12-28T23:40:47.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#83160",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Query Pagination: Allow editing hidden labels in the block settings",
-      "url": "https://github.com/WordPress/gutenberg/pull/83160",
-      "time": "2026-12-28T23:27:41.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#85049",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "WordPress 7.3 Iteration: Media Editing",
-      "url": "https://github.com/WordPress/gutenberg/issues/85049",
-      "time": "2026-12-28T23:03:29.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#83350",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Latest Posts: Let the title link follow the block's text decoration",
-      "url": "https://github.com/WordPress/gutenberg/pull/83350",
-      "time": "2026-12-28T22:51:54.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#67980",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Revisit the Style Book icon",
-      "url": "https://github.com/WordPress/gutenberg/issues/67980",
-      "time": "2026-12-28T22:36:26.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
