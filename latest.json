@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T06:27:35.524Z",
+  "generatedAt": "2026-12-30T09:20:20.970Z",
   "items": [
     {
       "id": "make:core:127815",
@@ -10224,6 +10224,36 @@
       "ask": "none",
       "personas": [],
       "confidence": 1,
+      "time": "2026-12-30T07:40:55.000Z",
+      "id": "trac:core:ticket:67285",
+      "type": "ticket",
+      "title": "#67285 Ipsum: Page templates don't show comments when comments are open",
+      "status": "created",
+      "url": "https://core.trac.wordpress.org/ticket/67285"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
+      "time": "2026-12-30T06:30:26.000Z",
+      "id": "trac:core:ticket:67284",
+      "type": "ticket",
+      "title": "#67284 REST API: Revisions collections announce extra pages when the query ...",
+      "status": "created",
+      "url": "https://core.trac.wordpress.org/ticket/67284"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
       "time": "2026-12-30T01:34:18.000Z",
       "id": "trac:core:ticket:67262",
       "type": "ticket",
@@ -11567,32 +11597,16 @@
     {
       "source": "trac",
       "teams": [
-        "core"
+        "meta"
       ],
       "ask": "none",
       "personas": [],
       "confidence": 1,
-      "time": "2026-12-24T15:37:28.000Z",
-      "id": "trac:core:ticket:67238",
-      "type": "ticket",
-      "title": "#67238 REST API: Comments endpoint reports extra pages when a filter removes ...",
-      "status": "created",
-      "url": "https://core.trac.wordpress.org/ticket/67238"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-12-24T14:39:35.000Z",
-      "id": "trac:core:ticket:67237",
-      "type": "ticket",
-      "title": "#67237 General: Treat a null key as an empty string in add_query_arg()",
-      "status": "created",
-      "url": "https://core.trac.wordpress.org/ticket/67237"
+      "time": "2026-12-30T08:50:37.000Z",
+      "id": "trac:meta:changeset:15871",
+      "type": "commit",
+      "title": "[15871] Support Forums: Load fewer topics on the forms to merge, split and ...",
+      "url": "https://meta.trac.wordpress.org/changeset/15871"
     },
     {
       "source": "trac",
@@ -12996,19 +13010,214 @@
       "url": "https://meta.trac.wordpress.org/ticket/8333#comment:3"
     },
     {
-      "source": "trac",
+      "id": "github:WordPress/wordpress-develop#17248",
+      "source": "github",
       "teams": [
-        "meta"
+        "core"
       ],
+      "type": "pull",
+      "title": "Media: Deduplicate attachment deletion in client-side upload pipeline.",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/17248",
+      "time": "2026-12-30T09:19:58.000Z",
+      "status": "open",
       "ask": "none",
       "personas": [],
-      "confidence": 1,
-      "time": "2026-12-18T14:35:35.000Z",
-      "id": "trac:meta:ticket:8512",
-      "type": "ticket",
-      "title": "#8512 Theme SVN commit forbidden for theme author (verba)",
-      "status": "closed",
-      "url": "https://meta.trac.wordpress.org/ticket/8512#comment:3"
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#12369",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Scripts: Add classic script data passing filter",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/12369",
+      "time": "2026-12-30T09:15:20.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#11703",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Administration: Round meta box corners to match the dashboard widgets",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/11703",
+      "time": "2026-12-30T09:14:52.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#17269",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Site Health: Pass data to the script with the client data filter",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/17269",
+      "time": "2026-12-30T09:04:31.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#17251",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Media: Restore grid filters after browser history navigation.",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/17251",
+      "time": "2026-12-30T09:01:14.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#17227",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "REST API: Count a single page when a posts query has no limit",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/17227",
+      "time": "2026-12-30T08:56:07.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#17266",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Embeds: Allow third-party links in auto-discovered embeds",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/17266",
+      "time": "2026-12-30T08:17:36.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#17268",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Taxonomy: Select an existing category when it is added again in the classic editor.",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/17268",
+      "time": "2026-12-30T07:55:26.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#17267",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Bundled Themes: Show comments on pages in Ipsum.",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/17267",
+      "time": "2026-12-30T07:48:20.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#17259",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "65735: privacy close request label",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/17259",
+      "time": "2026-12-30T07:37:43.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#17258",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Privacy: Fix warnings in the personal data export when profile meta is missing",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/17258",
+      "time": "2026-12-30T07:35:00.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#17265",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Editor: Keep the cursor marker out of iframe, style and script tags.",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/17265",
+      "time": "2026-12-30T07:28:37.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#13709",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Editor: Prevent a fatal error when a Template Part block's tagName is not a string.",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/13709",
+      "time": "2026-12-30T06:56:21.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#17264",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "REST API: Count a single page when a revisions query has no limit",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/17264",
+      "time": "2026-12-30T06:37:15.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
     },
     {
       "id": "github:WordPress/wordpress-develop#16697",
@@ -13026,375 +13235,120 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#17235",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Date/Time: Show a difference that rounds up to the next unit in that unit in `human_time_diff()`.",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/17235",
-      "time": "2026-12-30T06:17:13.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#11890",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "I18N: Add translator context to the \"Clear\" button strings",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/11890",
-      "time": "2026-12-30T06:04:46.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#17248",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Media: Deduplicate attachment deletion in client-side upload pipeline.",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/17248",
-      "time": "2026-12-30T05:53:04.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#17263",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Formatting: Promote rounded unit-boundary values in human_time_diff()",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/17263",
-      "time": "2026-12-30T04:48:09.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#17262",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Blocks: Guard against non-string tagName in filter_block_core_template_part_attributes()",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/17262",
-      "time": "2026-12-30T04:38:23.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#17258",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Privacy: Fix warnings in the personal data export when profile meta is missing",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/17258",
-      "time": "2026-12-30T04:18:01.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#17249",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Tests: Strengthen assertions for get_file_data()",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/17249",
-      "time": "2026-12-30T03:47:59.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#17202",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Editor: Use script tag helpers for classic editor initialization",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/17202",
-      "time": "2026-12-30T02:38:36.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#12311",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Comments: Introduce a register_comment_type() API",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/12311",
-      "time": "2026-12-30T00:43:34.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#7312",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "HTML API: Handle content after BODY, HTML where possible",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/7312",
-      "time": "2026-12-30T00:16:18.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#17032",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Comments: Follow-up fixes from #12310",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/17032",
-      "time": "2026-12-30T00:10:36.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#17260",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Run WP-CLI test suite for core changes",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/17260",
-      "time": "2026-12-29T23:22:39.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#14810",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "REST API: Return 400 when the type of an uploaded file is not allowed",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/14810",
-      "time": "2026-12-29T23:14:29.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#17259",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "65735 privacy close request label",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/17259",
-      "time": "2026-12-29T23:14:14.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#89123",
+      "id": "github:WordPress/gutenberg#89193",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Block Editor: Respect custom colors and font size when a block defines preset defaults",
-      "url": "https://github.com/WordPress/gutenberg/pull/89123",
-      "time": "2026-12-30T06:24:58.000Z",
+      "title": "Bump minimatch from 11.0.10 to 11.0.31 in /test/ai-development",
+      "url": "https://github.com/WordPress/gutenberg/pull/89193",
+      "time": "2026-12-30T09:19:13.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#85261",
+      "id": "github:WordPress/gutenberg#87908",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Respect parent restrictions when wrapping blocks",
-      "url": "https://github.com/WordPress/gutenberg/pull/85261",
-      "time": "2026-12-30T06:24:58.000Z",
+      "title": "Search: Resolve percentage widths against the parent when floated or in a Row",
+      "url": "https://github.com/WordPress/gutenberg/pull/87908",
+      "time": "2026-12-30T09:18:55.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#84428",
+      "id": "github:WordPress/gutenberg#89083",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Block Editor: Include resolved bound content when copying blocks",
-      "url": "https://github.com/WordPress/gutenberg/pull/84428",
-      "time": "2026-12-30T06:24:58.000Z",
+      "title": "Post Terms: Support non-publicly-queryable taxonomies and add isLink option",
+      "url": "https://github.com/WordPress/gutenberg/pull/89083",
+      "time": "2026-12-30T09:18:12.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#84389",
+      "id": "github:WordPress/gutenberg#84678",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Block Editor: Check supported bindings when copying selected text",
-      "url": "https://github.com/WordPress/gutenberg/pull/84389",
-      "time": "2026-12-30T06:24:58.000Z",
+      "title": "Site Logo: Point to identity settings in website editor over legacy settings",
+      "url": "https://github.com/WordPress/gutenberg/pull/84678",
+      "time": "2026-12-30T09:18:04.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#70492",
+      "id": "github:WordPress/gutenberg#89192",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Add support for custom label in archive dropdown",
-      "url": "https://github.com/WordPress/gutenberg/pull/70492",
-      "time": "2026-12-30T06:21:15.000Z",
+      "title": "Global Styles Engine: Prevent editor crash when a preset has no slug",
+      "url": "https://github.com/WordPress/gutenberg/pull/89192",
+      "time": "2026-12-30T09:17:50.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#89189",
+      "id": "github:WordPress/gutenberg#89145",
       "source": "github",
       "teams": [
         "core-editor"
       ],
-      "type": "pull",
-      "title": "Embed: Only let the embedded page resize its own preview",
-      "url": "https://github.com/WordPress/gutenberg/pull/89189",
-      "time": "2026-12-30T06:15:49.000Z",
+      "type": "issue",
+      "title": "Client-side media: resizing an iPhone HDR (gain map) JPEG throws WebAssembly.Exception, upload is deleted",
+      "url": "https://github.com/WordPress/gutenberg/issues/89145",
+      "time": "2026-12-30T09:07:27.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#89185",
+      "id": "github:WordPress/gutenberg#46219",
       "source": "github",
       "teams": [
         "core-editor"
       ],
-      "type": "pull",
-      "title": "Video: Keep all text tracks when uploading several at once",
-      "url": "https://github.com/WordPress/gutenberg/pull/89185",
-      "time": "2026-12-30T06:15:46.000Z",
+      "type": "issue",
+      "title": "Convert a Paragraph containing a Code element, get double-coded output",
+      "url": "https://github.com/WordPress/gutenberg/issues/46219",
+      "time": "2026-12-30T08:23:32.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#68568",
+      "id": "github:WordPress/gutenberg#87183",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Media and Text: Add aspect ratio support",
-      "url": "https://github.com/WordPress/gutenberg/pull/68568",
-      "time": "2026-12-30T06:28:17.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88485",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Media Editor Route: Try an edit-in-place mode for the media REST API and in the editor",
-      "url": "https://github.com/WordPress/gutenberg/pull/88485",
-      "time": "2026-12-30T05:48:25.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#89187",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Command Palette: Hide duplicate Transform to Group command",
-      "url": "https://github.com/WordPress/gutenberg/pull/89187",
-      "time": "2026-12-30T05:29:08.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#85458",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Improve image lightbox trigger accessible name",
-      "url": "https://github.com/WordPress/gutenberg/pull/85458",
-      "time": "2026-12-30T05:28:30.000Z",
+      "title": "wp-build: Emit translation stubs in --no-script-debug builds",
+      "url": "https://github.com/WordPress/gutenberg/pull/87183",
+      "time": "2026-12-30T08:22:49.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13409,52 +13363,97 @@
       "type": "pull",
       "title": "Block Patterns List: Defer and unmount offscreen pattern previews",
       "url": "https://github.com/WordPress/gutenberg/pull/89188",
-      "time": "2026-12-30T05:25:55.000Z",
+      "time": "2026-12-30T08:21:27.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#75019",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "OOM Crash in iOS Safari in the page editor as the pattern picker loads",
-      "url": "https://github.com/WordPress/gutenberg/issues/75019",
-      "time": "2026-12-30T05:09:07.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#54883",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Command Palette: remove duplicated \"group\" related command",
-      "url": "https://github.com/WordPress/gutenberg/issues/54883",
-      "time": "2026-12-30T05:06:43.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#88477",
+      "id": "github:WordPress/gutenberg#89167",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "try dragging to add block to canvas",
-      "url": "https://github.com/WordPress/gutenberg/pull/88477",
-      "time": "2026-12-30T04:31:45.000Z",
+      "title": "Theme JSON schema: Require name and slug for font size and font family presets",
+      "url": "https://github.com/WordPress/gutenberg/pull/89167",
+      "time": "2026-12-30T08:09:59.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#89191",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Align irreversible delete and reset flows with guidelines and AlertDialog",
+      "url": "https://github.com/WordPress/gutenberg/issues/89191",
+      "time": "2026-12-30T08:04:04.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#89170",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Gallery: Preserve image dimensions when previewing the transform from Image",
+      "url": "https://github.com/WordPress/gutenberg/pull/89170",
+      "time": "2026-12-30T07:51:53.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#87768",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Cover: Use the video frame to choose contrasting text",
+      "url": "https://github.com/WordPress/gutenberg/pull/87768",
+      "time": "2026-12-30T07:35:52.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#89185",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Video: Merge uploaded text tracks into the current track list",
+      "url": "https://github.com/WordPress/gutenberg/pull/89185",
+      "time": "2026-12-30T07:30:19.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#84010",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Navigation: Preserve focus when saving inline menu blocks",
+      "url": "https://github.com/WordPress/gutenberg/pull/84010",
+      "time": "2026-12-30T07:27:39.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13686,15 +13685,30 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/ai#1623",
+      "id": "github:WordPress/ai#1627",
       "source": "github",
       "teams": [
         "core-ai"
       ],
       "type": "pull",
-      "title": "Meta Description: Keep Yoast SEO and Rank Math in sync with Undo and Redo",
-      "url": "https://github.com/WordPress/ai/pull/1623",
-      "time": "2026-12-30T06:23:41.000Z",
+      "title": "Image Generation: Fix disabled Save to Media Library button after editing a prompt",
+      "url": "https://github.com/WordPress/ai/pull/1627",
+      "time": "2026-12-30T06:53:18.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/ai#1626",
+      "source": "github",
+      "teams": [
+        "core-ai"
+      ],
+      "type": "pull",
+      "title": "AI Workspace: Stop sending earlier turns' thinking back to the model",
+      "url": "https://github.com/WordPress/ai/pull/1626",
+      "time": "2026-12-30T06:40:36.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13709,7 +13723,22 @@
       "type": "pull",
       "title": "AI Workspace: stop replaying earlier turns' thinking to the model",
       "url": "https://github.com/WordPress/ai/pull/1528",
-      "time": "2026-12-30T06:16:10.000Z",
+      "time": "2026-12-30T06:38:17.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/ai#1623",
+      "source": "github",
+      "teams": [
+        "core-ai"
+      ],
+      "type": "pull",
+      "title": "Meta Description: Keep Yoast SEO and Rank Math in sync with Undo and Redo",
+      "url": "https://github.com/WordPress/ai/pull/1623",
+      "time": "2026-12-30T06:33:29.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13881,30 +13910,30 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/ai#1616",
+      "id": "github:WordPress/wordpress-playground#5003",
       "source": "github",
       "teams": [
-        "core-ai"
+        "playground"
       ],
-      "type": "issue",
-      "title": "Alt Text Generation: Regenerate in the media modal erases existing alt text when an image is judged decorative",
-      "url": "https://github.com/WordPress/ai/issues/1616",
-      "time": "2026-12-29T08:22:27.000Z",
+      "type": "pull",
+      "title": "[Docs] Fix the live demo link in the README",
+      "url": "https://github.com/WordPress/wordpress-playground/pull/5003",
+      "time": "2026-12-30T08:39:36.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
       "confidence": 1
     },
     {
-      "id": "github:WordPress/ai#1558",
+      "id": "github:WordPress/wordpress-playground#5043",
       "source": "github",
       "teams": [
-        "core-ai"
+        "playground"
       ],
       "type": "pull",
-      "title": "Content Translation: Let admins customize, reorder and reset target languages",
-      "url": "https://github.com/WordPress/ai/pull/1558",
-      "time": "2026-12-29T06:20:01.000Z",
+      "title": "Docs: dispose programmatic CLI servers in finite examples",
+      "url": "https://github.com/WordPress/wordpress-playground/pull/5043",
+      "time": "2026-12-30T08:03:21.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -14091,21 +14120,6 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-playground#5043",
-      "source": "github",
-      "teams": [
-        "playground"
-      ],
-      "type": "pull",
-      "title": "Docs: dispose programmatic CLI servers in finite examples",
-      "url": "https://github.com/WordPress/wordpress-playground/pull/5043",
-      "time": "2026-12-29T18:30:50.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
       "id": "github:WordPress/wordpress-playground#5022",
       "source": "github",
       "teams": [
@@ -14115,21 +14129,6 @@
       "title": "[CLI] Keep the boot error in debug mode when there is a PHP error log",
       "url": "https://github.com/WordPress/wordpress-playground/pull/5022",
       "time": "2026-12-29T16:53:24.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-playground#5040",
-      "source": "github",
-      "teams": [
-        "playground"
-      ],
-      "type": "issue",
-      "title": "[PHP-WASM] fs-journal: a saved file that is edited and then renamed comes back after a reload",
-      "url": "https://github.com/WordPress/wordpress-playground/issues/5040",
-      "time": "2026-12-29T16:12:05.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -14361,6 +14360,21 @@
       "confidence": 1
     },
     {
+      "id": "github:WordPress/Learn#3857",
+      "source": "github",
+      "teams": [
+        "training"
+      ],
+      "type": "issue",
+      "title": "Indonesia Course Translation for \"Beginner WordPress User\"",
+      "url": "https://github.com/WordPress/Learn/issues/3857",
+      "time": "2026-12-30T07:44:34.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/Learn#3865",
       "source": "github",
       "teams": [
@@ -14565,21 +14579,6 @@
       "title": "Marathi translation for \"Build Process\"",
       "url": "https://github.com/WordPress/Learn/issues/4122",
       "time": "2026-12-29T07:39:42.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/Learn#4121",
-      "source": "github",
-      "teams": [
-        "training"
-      ],
-      "type": "issue",
-      "title": "Marathi translation for \"JavaScript in Themes\"",
-      "url": "https://github.com/WordPress/Learn/issues/4121",
-      "time": "2026-12-29T07:36:40.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
