@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T12:24:08.498Z",
+  "generatedAt": "2026-12-31T15:19:09.222Z",
   "items": [
     {
       "id": "make:core:127815",
@@ -1909,6 +1909,48 @@
       "confidence": 1
     },
     {
+      "id": "make:polyglots:80354",
+      "source": "make",
+      "teams": [
+        "polyglots"
+      ],
+      "type": "post",
+      "title": "Hello Polyglots,",
+      "url": "https://make.wordpress.org/polyglots/2026/12/31/hello-polyglots-427/",
+      "time": "2026-12-31T13:48:31Z",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "make:polyglots:80352",
+      "source": "make",
+      "teams": [
+        "polyglots"
+      ],
+      "type": "post",
+      "title": "PTE Request for Masami Table…",
+      "url": "https://make.wordpress.org/polyglots/2026/12/31/pte-request-for-masami-table/",
+      "time": "2026-12-31T13:38:04Z",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "make:polyglots:80348",
+      "source": "make",
+      "teams": [
+        "polyglots"
+      ],
+      "type": "post",
+      "title": "PTE Request for SDAweb Channels for YouTube",
+      "url": "https://make.wordpress.org/polyglots/2026/12/31/pte-request-for-sdaweb-channels-for-youtube/",
+      "time": "2026-12-31T12:59:03Z",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "make:polyglots:80329",
       "source": "make",
       "teams": [
@@ -2282,48 +2324,6 @@
       "title": "I am the plugin author…",
       "url": "https://make.wordpress.org/polyglots/2026/12/29/i-am-the-plugin-author-274/",
       "time": "2026-12-29T20:19:03Z",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "make:polyglots:80153",
-      "source": "make",
-      "teams": [
-        "polyglots"
-      ],
-      "type": "post",
-      "title": "PTE Request for Candar Toolkit…",
-      "url": "https://make.wordpress.org/polyglots/2026/12/29/pte-request-for-candar-toolkit/",
-      "time": "2026-12-29T18:34:26Z",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "make:polyglots:80135",
-      "source": "make",
-      "teams": [
-        "polyglots"
-      ],
-      "type": "post",
-      "title": "PTE Request for SPL Simple Translations",
-      "url": "https://make.wordpress.org/polyglots/2026/12/29/pte-request-for-spl-simple-translations/",
-      "time": "2026-12-29T16:25:30Z",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "make:polyglots:80138",
-      "source": "make",
-      "teams": [
-        "polyglots"
-      ],
-      "type": "post",
-      "title": "PTE Request for Open Source Event Calendar",
-      "url": "https://make.wordpress.org/polyglots/2026/12/29/pte-request-for-open-source-event-calendar/",
-      "time": "2026-12-29T16:25:23Z",
       "ask": "none",
       "personas": [],
       "confidence": 1
@@ -10269,6 +10269,21 @@
       "ask": "none",
       "personas": [],
       "confidence": 1,
+      "time": "2026-12-31T14:45:20.000Z",
+      "id": "trac:core:ticket:67292",
+      "type": "ticket",
+      "title": "#67292 KSES: Overlay layouts break when an Author saves them, because `inset` ...",
+      "status": "created",
+      "url": "https://core.trac.wordpress.org/ticket/67292"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
       "time": "2026-12-31T12:03:17.000Z",
       "id": "trac:core:ticket:67291",
       "type": "ticket",
@@ -11590,21 +11605,6 @@
       "title": "#67252 I18N: Allow administrators to remove unused language packs in wp-admin",
       "status": "created",
       "url": "https://core.trac.wordpress.org/ticket/67252"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-12-26T03:52:03.000Z",
-      "id": "trac:core:ticket:67250",
-      "type": "ticket",
-      "title": "#67250 Image editor deletes image sizes excluded from an edit when ...",
-      "status": "created",
-      "url": "https://core.trac.wordpress.org/ticket/67250"
     },
     {
       "source": "trac",
@@ -13023,6 +13023,21 @@
       "url": "https://meta.trac.wordpress.org/changeset/15848"
     },
     {
+      "id": "github:WordPress/wordpress-develop#17289",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "KSES: Allow the `inset` CSS properties in inline styles.",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/17289",
+      "time": "2026-12-31T14:52:09.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/wordpress-develop#17288",
       "source": "github",
       "teams": [
@@ -13031,7 +13046,7 @@
       "type": "pull",
       "title": "REST API: Reject unknown term IDs when saving posts.",
       "url": "https://github.com/WordPress/wordpress-develop/pull/17288",
-      "time": "2026-12-31T12:09:30.000Z",
+      "time": "2026-12-31T12:33:04.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13233,15 +13248,120 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#16228",
+      "id": "github:WordPress/gutenberg#89229",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
       ],
       "type": "pull",
-      "title": "Block Supports: Fit rotated blocks to their content",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/16228",
-      "time": "2026-12-31T06:43:19.000Z",
+      "title": "enable a11y test for ValidatedContentEditableControl",
+      "url": "https://github.com/WordPress/gutenberg/pull/89229",
+      "time": "2026-12-31T14:57:43.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#89230",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Give the draggable area in the focal point picker an accessible name",
+      "url": "https://github.com/WordPress/gutenberg/pull/89230",
+      "time": "2026-12-31T14:52:12.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#89158",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Media Editor: Add Crop to content",
+      "url": "https://github.com/WordPress/gutenberg/pull/89158",
+      "time": "2026-12-31T14:20:21.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#81596",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Storybook: Resolve accessibility issues flagged in Storybook",
+      "url": "https://github.com/WordPress/gutenberg/issues/81596",
+      "time": "2026-12-31T13:59:48.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#89228",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Footnotes block: Fix reference and return links across page breaks",
+      "url": "https://github.com/WordPress/gutenberg/pull/89228",
+      "time": "2026-12-31T13:53:45.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#60989",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Add page-break support to Footnotes block",
+      "url": "https://github.com/WordPress/gutenberg/issues/60989",
+      "time": "2026-12-31T13:53:11.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#89133",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Bump the github-actions group across 1 directory with 4 updates",
+      "url": "https://github.com/WordPress/gutenberg/pull/89133",
+      "time": "2026-12-31T13:15:15.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#70151",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "Embed Variations: Align icon usage with brand guidelines and improve consistency",
+      "url": "https://github.com/WordPress/gutenberg/issues/70151",
+      "time": "2026-12-31T13:12:06.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13256,7 +13376,7 @@
       "type": "pull",
       "title": "Quick Draft: Allow saving with only a title or content",
       "url": "https://github.com/WordPress/gutenberg/pull/79547",
-      "time": "2026-12-31T12:22:32.000Z",
+      "time": "2026-12-31T12:45:00.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13271,7 +13391,22 @@
       "type": "pull",
       "title": "Change coloured embed variation icons to be monochrome",
       "url": "https://github.com/WordPress/gutenberg/pull/89208",
-      "time": "2026-12-31T12:19:24.000Z",
+      "time": "2026-12-31T12:32:01.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#89209",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Add missing brand icons to embed variations",
+      "url": "https://github.com/WordPress/gutenberg/pull/89209",
+      "time": "2026-12-31T12:27:51.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13338,135 +13473,15 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#89219",
+      "id": "github:WordPress/performance#2336",
       "source": "github",
       "teams": [
-        "core-editor"
+        "core-performance"
       ],
       "type": "pull",
-      "title": "MediaEdit: Refresh the Site Logo preview after reselecting a cropped image",
-      "url": "https://github.com/WordPress/gutenberg/pull/89219",
-      "time": "2026-12-31T10:44:33.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#89225",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "i18n: Add the verb context to the \"Clear\" button labels",
-      "url": "https://github.com/WordPress/gutenberg/pull/89225",
-      "time": "2026-12-31T10:40:09.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#89216",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Tests: Make background panel tests pass in any order",
-      "url": "https://github.com/WordPress/gutenberg/pull/89216",
-      "time": "2026-12-31T10:38:50.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#89226",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Search: Add wide and full alignment support",
-      "url": "https://github.com/WordPress/gutenberg/pull/89226",
-      "time": "2026-12-31T10:32:49.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#39073",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Add wide/full alignment to the Search block",
-      "url": "https://github.com/WordPress/gutenberg/issues/39073",
-      "time": "2026-12-31T10:31:59.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#59896",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Install several formats of the same font one by one is not possible",
-      "url": "https://github.com/WordPress/gutenberg/issues/59896",
-      "time": "2026-12-31T10:25:20.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#68568",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Media and Text: Add aspect ratio support",
-      "url": "https://github.com/WordPress/gutenberg/pull/68568",
-      "time": "2026-12-31T10:18:27.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#86484",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Performance tests: type with short taps and varied gaps instead of 1s key holds",
-      "url": "https://github.com/WordPress/gutenberg/pull/86484",
-      "time": "2026-12-31T09:55:32.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#64345",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Calendar: Add border support",
-      "url": "https://github.com/WordPress/gutenberg/pull/64345",
-      "time": "2026-12-31T09:51:23.000Z",
+      "title": "Add support for chronological and pagination transitions",
+      "url": "https://github.com/WordPress/performance/pull/2336",
+      "time": "2026-12-31T15:04:13.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13668,21 +13683,6 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/performance#2336",
-      "source": "github",
-      "teams": [
-        "core-performance"
-      ],
-      "type": "pull",
-      "title": "Add support for chronological and pagination transitions",
-      "url": "https://github.com/WordPress/performance/pull/2336",
-      "time": "2026-12-24T08:17:46.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
       "id": "github:WordPress/performance#2778",
       "source": "github",
       "teams": [
@@ -13692,6 +13692,36 @@
       "title": "Use specific JSDoc types to fix ESLint warnings",
       "url": "https://github.com/WordPress/performance/pull/2778",
       "time": "2026-12-24T03:56:41.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/ai#1630",
+      "source": "github",
+      "teams": [
+        "core-ai"
+      ],
+      "type": "pull",
+      "title": "Title Generation: Keep percentages such as `%50` in generated titles",
+      "url": "https://github.com/WordPress/ai/pull/1630",
+      "time": "2026-12-31T14:55:38.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/ai#1614",
+      "source": "github",
+      "teams": [
+        "core-ai"
+      ],
+      "type": "pull",
+      "title": "Connector Approval: Show the actual error message when a request fails",
+      "url": "https://github.com/WordPress/ai/pull/1614",
+      "time": "2026-12-31T14:37:29.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13848,21 +13878,6 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/ai#1630",
-      "source": "github",
-      "teams": [
-        "core-ai"
-      ],
-      "type": "pull",
-      "title": "Title Generation: Keep percentages such as `%50` in generated titles",
-      "url": "https://github.com/WordPress/ai/pull/1630",
-      "time": "2026-12-30T11:43:58.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
       "id": "github:WordPress/ai#1628",
       "source": "github",
       "teams": [
@@ -13902,21 +13917,6 @@
       "title": "Image Generation: Fix disabled Save to Media Library button after editing a prompt",
       "url": "https://github.com/WordPress/ai/pull/1627",
       "time": "2026-12-30T06:53:18.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/ai#1626",
-      "source": "github",
-      "teams": [
-        "core-ai"
-      ],
-      "type": "pull",
-      "title": "AI Workspace: Stop sending earlier turns' thinking back to the model",
-      "url": "https://github.com/WordPress/ai/pull/1626",
-      "time": "2026-12-30T06:40:36.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
