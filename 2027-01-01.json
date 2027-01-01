@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T03:23:23.482Z",
+  "generatedAt": "2027-01-01T06:27:59.061Z",
   "items": [
     {
       "id": "make:core:127815",
@@ -13045,7 +13045,7 @@
       "type": "pull",
       "title": "Comments: Add and enforce capabilities for comment types",
       "url": "https://github.com/WordPress/wordpress-develop/pull/17300",
-      "time": "2027-01-01T01:58:43.000Z",
+      "time": "2027-01-01T04:20:22.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13262,15 +13262,75 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#89234",
+      "id": "github:WordPress/gutenberg#86680",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "DataViews: Activity layout – show the date inline, aligned to the end of the item",
+      "url": "https://github.com/WordPress/gutenberg/issues/86680",
+      "time": "2027-01-01T06:24:54.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#89233",
       "source": "github",
       "teams": [
         "core-editor"
       ],
       "type": "pull",
-      "title": "Audio and Video: Preserve boolean playback settings when converting shortcodes",
-      "url": "https://github.com/WordPress/gutenberg/pull/89234",
-      "time": "2027-01-01T02:58:32.000Z",
+      "title": "E2E Tests: Convert gen-ultrahdr-fixture to TypeScript",
+      "url": "https://github.com/WordPress/gutenberg/pull/89233",
+      "time": "2027-01-01T06:10:49.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#89201",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Description List: Add transform to List block",
+      "url": "https://github.com/WordPress/gutenberg/pull/89201",
+      "time": "2027-01-01T06:09:22.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#82400",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "issue",
+      "title": "DataViews: reordering items",
+      "url": "https://github.com/WordPress/gutenberg/issues/82400",
+      "time": "2027-01-01T05:14:09.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/gutenberg#68568",
+      "source": "github",
+      "teams": [
+        "core-editor"
+      ],
+      "type": "pull",
+      "title": "Media and Text: Add aspect ratio support",
+      "url": "https://github.com/WordPress/gutenberg/pull/68568",
+      "time": "2027-01-01T05:09:57.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13318,21 +13378,6 @@
       "time": "2026-12-31T18:53:59.000Z",
       "status": "open",
       "ask": "join",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#89233",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "E2E Tests: Convert gen-ultrahdr-fixture to TypeScript",
-      "url": "https://github.com/WordPress/gutenberg/pull/89233",
-      "time": "2026-12-31T18:47:16.000Z",
-      "status": "open",
-      "ask": "none",
       "personas": [],
       "confidence": 1
     },
@@ -13436,51 +13481,6 @@
       "title": "enable a11y test for ValidatedContentEditableControl",
       "url": "https://github.com/WordPress/gutenberg/pull/89229",
       "time": "2026-12-31T14:57:43.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#89158",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Media Editor: Add Crop to content",
-      "url": "https://github.com/WordPress/gutenberg/pull/89158",
-      "time": "2026-12-31T14:20:21.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#81596",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "issue",
-      "title": "Storybook: Resolve accessibility issues flagged in Storybook",
-      "url": "https://github.com/WordPress/gutenberg/issues/81596",
-      "time": "2026-12-31T13:59:48.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/gutenberg#89228",
-      "source": "github",
-      "teams": [
-        "core-editor"
-      ],
-      "type": "pull",
-      "title": "Footnotes block: Fix reference and return links across page breaks",
-      "url": "https://github.com/WordPress/gutenberg/pull/89228",
-      "time": "2026-12-31T13:53:45.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -14162,21 +14162,6 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/openverse#6016",
-      "source": "github",
-      "teams": [
-        "openverse"
-      ],
-      "type": "pull",
-      "title": "Update dependency apache-airflow to v3.4.1",
-      "url": "https://github.com/WordPress/openverse/pull/6016",
-      "time": "2027-01-01T00:30:37.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
       "id": "github:WordPress/openverse#255",
       "source": "github",
       "teams": [
@@ -14185,7 +14170,7 @@
       "type": "issue",
       "title": "Dependency Dashboard",
       "url": "https://github.com/WordPress/openverse/issues/255",
-      "time": "2027-01-01T00:30:28.000Z",
+      "time": "2027-01-01T06:20:16.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -14198,9 +14183,54 @@
         "openverse"
       ],
       "type": "pull",
-      "title": "Update cgr.dev/chainguard/minio:latest Docker digest to a1f7191",
+      "title": "Update cgr.dev/chainguard/minio:latest Docker digest to 474964d",
       "url": "https://github.com/WordPress/openverse/pull/6015",
-      "time": "2027-01-01T00:28:49.000Z",
+      "time": "2027-01-01T06:18:59.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/openverse#6013",
+      "source": "github",
+      "teams": [
+        "openverse"
+      ],
+      "type": "pull",
+      "title": "Update dependency glob@>=9 <14.0.6 to v15 [SECURITY]",
+      "url": "https://github.com/WordPress/openverse/pull/6013",
+      "time": "2027-01-01T06:18:58.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/openverse#6017",
+      "source": "github",
+      "teams": [
+        "openverse"
+      ],
+      "type": "pull",
+      "title": "Limit token requests by client ID instead of IP address",
+      "url": "https://github.com/WordPress/openverse/pull/6017",
+      "time": "2027-01-01T05:25:49.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/openverse#6016",
+      "source": "github",
+      "teams": [
+        "openverse"
+      ],
+      "type": "pull",
+      "title": "Update dependency apache-airflow to v3.4.1",
+      "url": "https://github.com/WordPress/openverse/pull/6016",
+      "time": "2027-01-01T00:30:37.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -14246,21 +14276,6 @@
       "title": "Proposal: Integrate Medio — Indian meme-voice library — as an audio source",
       "url": "https://github.com/WordPress/openverse/issues/6014",
       "time": "2026-12-31T12:16:42.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/openverse#6013",
-      "source": "github",
-      "teams": [
-        "openverse"
-      ],
-      "type": "pull",
-      "title": "Update dependency glob@>=9 <14.0.6 to v15 [SECURITY]",
-      "url": "https://github.com/WordPress/openverse/pull/6013",
-      "time": "2026-12-31T12:15:59.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -14366,21 +14381,6 @@
       "title": "Removal of the ingestion server",
       "url": "https://github.com/WordPress/openverse/issues/3925",
       "time": "2026-12-30T17:21:54.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/openverse#5991",
-      "source": "github",
-      "teams": [
-        "openverse"
-      ],
-      "type": "pull",
-      "title": "Use new_source_suggestion.yml template in Sources page suggestion link",
-      "url": "https://github.com/WordPress/openverse/pull/5991",
-      "time": "2026-12-28T16:42:08.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
