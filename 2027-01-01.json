@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T00:40:12.078Z",
+  "generatedAt": "2027-01-01T03:23:23.482Z",
   "items": [
     {
       "id": "make:core:127815",
@@ -10269,6 +10269,20 @@
       "ask": "none",
       "personas": [],
       "confidence": 1,
+      "time": "2027-01-01T01:11:03.000Z",
+      "id": "trac:core:changeset:66173",
+      "type": "commit",
+      "title": "[66173] Comments: Introduce a comment type registration API.  Plugins have ...",
+      "url": "https://core.trac.wordpress.org/changeset/66173"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
       "time": "2027-01-01T00:10:09.000Z",
       "id": "trac:core:changeset:66172",
       "type": "commit",
@@ -11605,21 +11619,6 @@
       "type": "commit",
       "title": "[66138] Tests: Cover the invalid user setting fallback in wp_default_editor(). ...",
       "url": "https://core.trac.wordpress.org/changeset/66138"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-12-27T10:47:28.000Z",
-      "id": "trac:core:ticket:67253",
-      "type": "ticket",
-      "title": "#67253 Script Loader: Add Content Security Policy nonce support to script tags",
-      "status": "created",
-      "url": "https://core.trac.wordpress.org/ticket/67253"
     },
     {
       "source": "trac",
@@ -13038,6 +13037,66 @@
       "url": "https://meta.trac.wordpress.org/changeset/15848"
     },
     {
+      "id": "github:WordPress/wordpress-develop#17300",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Comments: Add and enforce capabilities for comment types",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/17300",
+      "time": "2027-01-01T01:58:43.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#17301",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Comments: Allow comment types to register a display callback",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/17301",
+      "time": "2027-01-01T01:52:40.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#17299",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Comments: Add a REST API endpoint for comment types",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/17299",
+      "time": "2027-01-01T01:52:38.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#17297",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "HTTP API: Validate all A/AAAA records and pin resolved IPs for safe requests",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/17297",
+      "time": "2027-01-01T00:58:49.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/wordpress-develop#17010",
       "source": "github",
       "teams": [
@@ -13062,36 +13121,6 @@
       "title": "Plugins: Refresh the focus loop after switching plugin details tabs",
       "url": "https://github.com/WordPress/wordpress-develop/pull/17298",
       "time": "2026-12-31T21:35:17.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#17297",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "HTTP API: Validate all A/AAAA records and pin resolved IPs for safe requests",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/17297",
-      "time": "2026-12-31T21:09:23.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#12311",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Comments: Introduce a register_comment_type() API",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/12311",
-      "time": "2026-12-31T20:42:14.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13173,21 +13202,6 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#17292",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Update copyright year to 2027 in `license.txt` and `bundled themes`.",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/17292",
-      "time": "2026-12-31T17:57:33.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
       "id": "github:WordPress/wordpress-develop#17291",
       "source": "github",
       "teams": [
@@ -13248,15 +13262,15 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-develop#17287",
+      "id": "github:WordPress/gutenberg#89234",
       "source": "github",
       "teams": [
-        "core"
+        "core-editor"
       ],
       "type": "pull",
-      "title": "Application Passwords: Show a message when a request fails without one",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/17287",
-      "time": "2026-12-31T11:00:00.000Z",
+      "title": "Audio and Video: Preserve boolean playback settings when converting shortcodes",
+      "url": "https://github.com/WordPress/gutenberg/pull/89234",
+      "time": "2027-01-01T02:58:32.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13473,15 +13487,15 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/gutenberg#60989",
+      "id": "github:WordPress/performance#2844",
       "source": "github",
       "teams": [
-        "core-editor"
+        "core-performance"
       ],
-      "type": "issue",
-      "title": "Add page-break support to Footnotes block",
-      "url": "https://github.com/WordPress/gutenberg/issues/60989",
-      "time": "2026-12-31T13:53:11.000Z",
+      "type": "pull",
+      "title": "Image Placeholders: Fix inverted transparency check in the Imagick editor",
+      "url": "https://github.com/WordPress/performance/pull/2844",
+      "time": "2027-01-01T01:16:56.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13527,21 +13541,6 @@
       "title": "Modern Image Formats: Download original images at sizes where modern formats are larger",
       "url": "https://github.com/WordPress/performance/pull/2834",
       "time": "2026-12-31T17:23:26.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/performance#2844",
-      "source": "github",
-      "teams": [
-        "core-performance"
-      ],
-      "type": "pull",
-      "title": "Image Placeholders: Fix inverted transparency check in the Imagick editor",
-      "url": "https://github.com/WordPress/performance/pull/2844",
-      "time": "2026-12-31T17:09:33.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
