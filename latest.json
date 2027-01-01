@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T21:19:00.714Z",
+  "generatedAt": "2027-01-01T00:40:12.078Z",
   "items": [
     {
       "id": "make:core:127815",
@@ -1909,6 +1909,20 @@
       "confidence": 1
     },
     {
+      "id": "make:polyglots:80409",
+      "source": "make",
+      "teams": [
+        "polyglots"
+      ],
+      "type": "post",
+      "title": "PTE Request for uMOVA Motivator for LearnPress",
+      "url": "https://make.wordpress.org/polyglots/2026/12/31/pte-request-for-umova-motivator-for-learnpress/",
+      "time": "2026-12-31T21:46:23Z",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "make:polyglots:80399",
       "source": "make",
       "teams": [
@@ -2310,20 +2324,6 @@
       "title": "I am the plugin author…",
       "url": "https://make.wordpress.org/polyglots/2026/12/30/i-am-the-plugin-author-275/",
       "time": "2026-12-30T12:13:09Z",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "make:polyglots:80231",
-      "source": "make",
-      "teams": [
-        "polyglots"
-      ],
-      "type": "post",
-      "title": "Hello Polyglots, I am the…",
-      "url": "https://make.wordpress.org/polyglots/2026/12/30/hello-polyglots-i-am-the-686/",
-      "time": "2026-12-30T10:11:07Z",
       "ask": "none",
       "personas": [],
       "confidence": 1
@@ -10269,6 +10269,35 @@
       "ask": "none",
       "personas": [],
       "confidence": 1,
+      "time": "2027-01-01T00:10:09.000Z",
+      "id": "trac:core:changeset:66172",
+      "type": "commit",
+      "title": "[66172] Happy New Year! 🐐  Update copyright year to 2027 in `license.txt` and ...",
+      "url": "https://core.trac.wordpress.org/changeset/66172"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
+      "time": "2026-12-31T21:29:45.000Z",
+      "id": "trac:core:ticket:67295",
+      "type": "ticket",
+      "title": "#67295 Plugins: Keep keyboard focus inside the plugin details dialog after ...",
+      "status": "created",
+      "url": "https://core.trac.wordpress.org/ticket/67295"
+    },
+    {
+      "source": "trac",
+      "teams": [
+        "core"
+      ],
+      "ask": "none",
+      "personas": [],
+      "confidence": 1,
       "time": "2026-12-31T19:56:03.000Z",
       "id": "trac:core:ticket:67294",
       "type": "ticket",
@@ -11591,35 +11620,6 @@
       "title": "#67253 Script Loader: Add Content Security Policy nonce support to script tags",
       "status": "created",
       "url": "https://core.trac.wordpress.org/ticket/67253"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-12-26T23:57:34.000Z",
-      "id": "trac:core:ticket:67206",
-      "type": "ticket",
-      "title": "#67206 Site Health: Tidy the wording of the outdated PHP version label",
-      "status": "closed",
-      "url": "https://core.trac.wordpress.org/ticket/67206#comment:4"
-    },
-    {
-      "source": "trac",
-      "teams": [
-        "core"
-      ],
-      "ask": "none",
-      "personas": [],
-      "confidence": 1,
-      "time": "2026-12-26T23:57:33.000Z",
-      "id": "trac:core:changeset:66137",
-      "type": "commit",
-      "title": "[66137] Site Health: Tidy the wording of the outdated PHP version label.  ...",
-      "url": "https://core.trac.wordpress.org/changeset/66137"
     },
     {
       "source": "trac",
@@ -13038,6 +13038,36 @@
       "url": "https://meta.trac.wordpress.org/changeset/15848"
     },
     {
+      "id": "github:WordPress/wordpress-develop#17010",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "REST API: Fix the pagination links of terms and users for a very large page",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/17010",
+      "time": "2026-12-31T21:57:29.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/wordpress-develop#17298",
+      "source": "github",
+      "teams": [
+        "core"
+      ],
+      "type": "pull",
+      "title": "Plugins: Refresh the focus loop after switching plugin details tabs",
+      "url": "https://github.com/WordPress/wordpress-develop/pull/17298",
+      "time": "2026-12-31T21:35:17.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/wordpress-develop#17297",
       "source": "github",
       "teams": [
@@ -13227,36 +13257,6 @@
       "title": "Application Passwords: Show a message when a request fails without one",
       "url": "https://github.com/WordPress/wordpress-develop/pull/17287",
       "time": "2026-12-31T11:00:00.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#14267",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Editor: Fix custom duotone colors in global styles and style variations",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/14267",
-      "time": "2026-12-31T10:52:21.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/wordpress-develop#17241",
-      "source": "github",
-      "teams": [
-        "core"
-      ],
-      "type": "pull",
-      "title": "Code Modernization: Add return types to arrow functions",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/17241",
-      "time": "2026-12-31T10:49:43.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -13938,6 +13938,21 @@
       "confidence": 1
     },
     {
+      "id": "github:WordPress/wordpress-playground#5054",
+      "source": "github",
+      "teams": [
+        "playground"
+      ],
+      "type": "pull",
+      "title": "Remember the WordPress language preference for new Playground sites",
+      "url": "https://github.com/WordPress/wordpress-playground/pull/5054",
+      "time": "2026-12-31T21:54:33.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
       "id": "github:WordPress/wordpress-playground#5053",
       "source": "github",
       "teams": [
@@ -13946,7 +13961,7 @@
       "type": "pull",
       "title": "FS Journal: Preserve rename operations when an existing file is modified",
       "url": "https://github.com/WordPress/wordpress-playground/pull/5053",
-      "time": "2026-12-31T21:18:11.000Z",
+      "time": "2026-12-31T21:26:31.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -14148,15 +14163,15 @@
       "confidence": 1
     },
     {
-      "id": "github:WordPress/wordpress-playground#2042",
+      "id": "github:WordPress/openverse#6016",
       "source": "github",
       "teams": [
-        "playground"
+        "openverse"
       ],
-      "type": "issue",
-      "title": "Show error message when using invalid plugin or theme slugs",
-      "url": "https://github.com/WordPress/wordpress-playground/issues/2042",
-      "time": "2026-12-29T19:32:11.000Z",
+      "type": "pull",
+      "title": "Update dependency apache-airflow to v3.4.1",
+      "url": "https://github.com/WordPress/openverse/pull/6016",
+      "time": "2027-01-01T00:30:37.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -14171,7 +14186,22 @@
       "type": "issue",
       "title": "Dependency Dashboard",
       "url": "https://github.com/WordPress/openverse/issues/255",
-      "time": "2026-12-31T18:13:02.000Z",
+      "time": "2027-01-01T00:30:28.000Z",
+      "status": "open",
+      "ask": "none",
+      "personas": [],
+      "confidence": 1
+    },
+    {
+      "id": "github:WordPress/openverse#6015",
+      "source": "github",
+      "teams": [
+        "openverse"
+      ],
+      "type": "pull",
+      "title": "Update cgr.dev/chainguard/minio:latest Docker digest to a1f7191",
+      "url": "https://github.com/WordPress/openverse/pull/6015",
+      "time": "2027-01-01T00:28:49.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -14352,36 +14382,6 @@
       "title": "Use new_source_suggestion.yml template in Sources page suggestion link",
       "url": "https://github.com/WordPress/openverse/pull/5991",
       "time": "2026-12-28T16:42:08.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/openverse#5871",
-      "source": "github",
-      "teams": [
-        "openverse"
-      ],
-      "type": "pull",
-      "title": "Add regression tests for decorative license icon alt text",
-      "url": "https://github.com/WordPress/openverse/pull/5871",
-      "time": "2026-12-28T08:17:43.000Z",
-      "status": "open",
-      "ask": "none",
-      "personas": [],
-      "confidence": 1
-    },
-    {
-      "id": "github:WordPress/openverse#5996",
-      "source": "github",
-      "teams": [
-        "openverse"
-      ],
-      "type": "pull",
-      "title": "Derive Playwright default feature flag states from feature-flags.json",
-      "url": "https://github.com/WordPress/openverse/pull/5996",
-      "time": "2026-12-28T05:48:57.000Z",
       "status": "open",
       "ask": "none",
       "personas": [],
@@ -14615,20 +14615,6 @@
   ],
   "meetings": [
     {
-      "team": "accessibility",
-      "title": "Accessibility: Accessibility Team Meeting",
-      "startsAt": "2026-12-31T15:00:00Z",
-      "channel": "accessibility",
-      "url": "https://make.wordpress.org/accessibility/"
-    },
-    {
-      "team": "tv",
-      "title": "TV: WordPress.tv Team Weekly Chat",
-      "startsAt": "2026-12-31T15:00:00Z",
-      "channel": "wptv",
-      "url": "https://make.wordpress.org/tv/"
-    },
-    {
       "team": "photos",
       "title": "Photos: Photo Directory Team Meeting",
       "startsAt": "2027-01-01T13:00:00Z",
@@ -14704,13 +14690,6 @@
       "url": "https://make.wordpress.org/polyglots/"
     },
     {
-      "team": "hosting",
-      "title": "Hosting: Hosting Team Meeting (APAC/EMEA)",
-      "startsAt": "2027-01-06T09:00:00Z",
-      "channel": "hosting",
-      "url": "https://make.wordpress.org/hosting/"
-    },
-    {
       "team": "core",
       "title": "Core: Core Development Weekly Chat (1500 UTC)",
       "startsAt": "2027-01-06T15:00:00Z",
@@ -14745,11 +14724,32 @@
       "url": "https://make.wordpress.org/core/"
     },
     {
-      "team": "hosting",
-      "title": "Hosting: Hosting Team Meeting (AMER)",
-      "startsAt": "2027-01-06T18:00:00Z",
-      "channel": "hosting",
-      "url": "https://make.wordpress.org/hosting/"
+      "team": "core-dev-blog",
+      "title": "core: Developer Blog Editorial Group",
+      "startsAt": "2027-01-07T15:00:00Z",
+      "channel": "core-dev-blog",
+      "url": "https://make.wordpress.org/core/"
+    },
+    {
+      "team": "core-test",
+      "title": "Test: Test Team Voice Chat",
+      "startsAt": "2027-01-07T15:00:00Z",
+      "channel": "core-test",
+      "url": "https://make.wordpress.org/test/"
+    },
+    {
+      "team": "tv",
+      "title": "TV: WordPress.tv Team Weekly Chat",
+      "startsAt": "2027-01-07T15:00:00Z",
+      "channel": "wptv",
+      "url": "https://make.wordpress.org/tv/"
+    },
+    {
+      "team": "core-ai",
+      "title": "Core AI: AI Team Office Hours (bi-weekly)",
+      "startsAt": "2027-01-07T17:00:00Z",
+      "channel": "core-ai",
+      "url": "https://make.wordpress.org/ai/"
     }
   ],
   "tickets": []
